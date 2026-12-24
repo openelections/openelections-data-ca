@@ -1548,7 +1548,7 @@ def parse_mendocino_pdf(ref, county, path):
     mset = ref.contests.get(county, set())
     # Precinct header: "<6+ digit id> <name ...>  N of M registered voters = T%"
     precinct_re = re.compile(
-        r"^(\d{3,}\s+\S.*?)\s+\d+\s+of\s+\d+\s+registered\s+voters", re.I)
+        r"^(\d{3,}\s+\S.*?)\s+[\d,]+\s+of\s+[\d,]+\s+registered\s+voters", re.I)
     num_re = re.compile(r"^[\d,]+(?:\.\d+)?%?$")
 
     pdf = pdfplumber.open(path)
