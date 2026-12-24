@@ -1,0 +1,385 @@
+county,precinct,office,district,candidate,party,votes,early_voting,election_day,mail
+Trinity,Consolidation 1,Governor,,Xavier Becerra,Democratic,162,5,0,157
+Trinity,Consolidation 1,Governor,,Steve Hilton,Republican,182,9,0,173
+Trinity,Consolidation 1,Lieutenant Governor,,Fiona Ma,Democratic,164,5,0,159
+Trinity,Consolidation 1,Lieutenant Governor,,Gloria Romero,Republican,177,9,0,168
+Trinity,Consolidation 1,Secretary of State,,Shirley N. Weber,Democratic,160,5,0,155
+Trinity,Consolidation 1,Secretary of State,,Donald P. (Don) Wagner,Republican,180,9,0,171
+Trinity,Consolidation 1,Controller,,Herb W Morgan,Republican,187,9,0,178
+Trinity,Consolidation 1,Controller,,Malia M. Cohen,Democratic,153,5,0,148
+Trinity,Consolidation 1,Treasurer,,Eleni Kounalakis,Democratic,157,5,0,152
+Trinity,Consolidation 1,Treasurer,,Jennifer Hawks,Republican,183,9,0,174
+Trinity,Consolidation 1,Attorney General,,Michael E. Gates,Republican,181,8,0,173
+Trinity,Consolidation 1,Attorney General,,Rob Bonta,Democratic,158,5,0,153
+Trinity,Consolidation 1,Insurance Commissioner,,Ben Allen,Democratic,121,7,0,114
+Trinity,Consolidation 1,Insurance Commissioner,,Jane Kim,Democratic,147,4,0,143
+Trinity,Consolidation 1,Board of Equalization,2,John Pimentel,Democratic,121,8,0,113
+Trinity,Consolidation 1,Board of Equalization,2,Sally J. Lieber,Democratic,135,4,0,131
+Trinity,Consolidation 1,U.S. House,2,Robin Littau,Republican,170,7,0,163
+Trinity,Consolidation 1,U.S. House,2,Jared Huffman,Democratic,173,7,0,166
+Trinity,Consolidation 1,State Senate,2,Damon Connolly,Democratic,161,5,0,156
+Trinity,Consolidation 1,State Senate,2,Tief Gibbs,Republican,182,9,0,173
+Trinity,Consolidation 1,State Assembly,2,Michael Greer,Republican,179,9,0,170
+Trinity,Consolidation 1,State Assembly,2,Chris Rogers,Democratic,162,5,0,157
+Trinity,Consolidation 1,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,135,4,0,131
+Trinity,Consolidation 1,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,143,8,0,135
+Trinity,Consolidation 2,Governor,,Xavier Becerra,Democratic,193,3,0,190
+Trinity,Consolidation 2,Governor,,Steve Hilton,Republican,220,3,0,217
+Trinity,Consolidation 2,Lieutenant Governor,,Fiona Ma,Democratic,193,3,0,190
+Trinity,Consolidation 2,Lieutenant Governor,,Gloria Romero,Republican,221,3,0,218
+Trinity,Consolidation 2,Secretary of State,,Shirley N. Weber,Democratic,193,3,0,190
+Trinity,Consolidation 2,Secretary of State,,Donald P. (Don) Wagner,Republican,217,3,0,214
+Trinity,Consolidation 2,Controller,,Herb W Morgan,Republican,215,3,0,212
+Trinity,Consolidation 2,Controller,,Malia M. Cohen,Democratic,194,3,0,191
+Trinity,Consolidation 2,Treasurer,,Eleni Kounalakis,Democratic,189,3,0,186
+Trinity,Consolidation 2,Treasurer,,Jennifer Hawks,Republican,218,3,0,215
+Trinity,Consolidation 2,Attorney General,,Michael E. Gates,Republican,218,3,0,215
+Trinity,Consolidation 2,Attorney General,,Rob Bonta,Democratic,191,3,0,188
+Trinity,Consolidation 2,Insurance Commissioner,,Ben Allen,Democratic,121,3,0,118
+Trinity,Consolidation 2,Insurance Commissioner,,Jane Kim,Democratic,198,3,0,195
+Trinity,Consolidation 2,Board of Equalization,2,John Pimentel,Democratic,137,3,0,134
+Trinity,Consolidation 2,Board of Equalization,2,Sally J. Lieber,Democratic,166,2,0,164
+Trinity,Consolidation 2,U.S. House,2,Robin Littau,Republican,215,3,0,212
+Trinity,Consolidation 2,U.S. House,2,Jared Huffman,Democratic,196,3,0,193
+Trinity,Consolidation 2,State Senate,2,Damon Connolly,Democratic,192,3,0,189
+Trinity,Consolidation 2,State Senate,2,Tief Gibbs,Republican,219,3,0,216
+Trinity,Consolidation 2,State Assembly,2,Michael Greer,Republican,219,3,0,216
+Trinity,Consolidation 2,State Assembly,2,Chris Rogers,Democratic,189,3,0,186
+Trinity,Consolidation 2,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,137,1,0,136
+Trinity,Consolidation 2,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,187,4,0,183
+Trinity,Consolidation 3,Governor,,Xavier Becerra,Democratic,128,5,0,123
+Trinity,Consolidation 3,Governor,,Steve Hilton,Republican,125,7,0,118
+Trinity,Consolidation 3,Lieutenant Governor,,Fiona Ma,Democratic,132,5,0,127
+Trinity,Consolidation 3,Lieutenant Governor,,Gloria Romero,Republican,121,7,0,114
+Trinity,Consolidation 3,Secretary of State,,Shirley N. Weber,Democratic,133,5,0,128
+Trinity,Consolidation 3,Secretary of State,,Donald P. (Don) Wagner,Republican,118,7,0,111
+Trinity,Consolidation 3,Controller,,Herb W Morgan,Republican,119,6,0,113
+Trinity,Consolidation 3,Controller,,Malia M. Cohen,Democratic,130,6,0,124
+Trinity,Consolidation 3,Treasurer,,Eleni Kounalakis,Democratic,132,6,0,126
+Trinity,Consolidation 3,Treasurer,,Jennifer Hawks,Republican,116,6,0,110
+Trinity,Consolidation 3,Attorney General,,Michael E. Gates,Republican,121,7,0,114
+Trinity,Consolidation 3,Attorney General,,Rob Bonta,Democratic,128,5,0,123
+Trinity,Consolidation 3,Insurance Commissioner,,Ben Allen,Democratic,91,8,0,83
+Trinity,Consolidation 3,Insurance Commissioner,,Jane Kim,Democratic,112,3,0,109
+Trinity,Consolidation 3,Board of Equalization,2,John Pimentel,Democratic,78,3,0,75
+Trinity,Consolidation 3,Board of Equalization,2,Sally J. Lieber,Democratic,113,4,0,109
+Trinity,Consolidation 3,U.S. House,2,Robin Littau,Republican,119,7,0,112
+Trinity,Consolidation 3,U.S. House,2,Jared Huffman,Democratic,132,5,0,127
+Trinity,Consolidation 3,State Senate,2,Damon Connolly,Democratic,129,5,0,124
+Trinity,Consolidation 3,State Senate,2,Tief Gibbs,Republican,121,7,0,114
+Trinity,Consolidation 3,State Assembly,2,Michael Greer,Republican,119,7,0,112
+Trinity,Consolidation 3,State Assembly,2,Chris Rogers,Democratic,131,5,0,126
+Trinity,Consolidation 3,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,88,2,0,86
+Trinity,Consolidation 3,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,109,7,0,102
+Trinity,Consolidation 4,Governor,,Xavier Becerra,Democratic,52,1,0,51
+Trinity,Consolidation 4,Governor,,Steve Hilton,Republican,72,0,0,72
+Trinity,Consolidation 4,Lieutenant Governor,,Fiona Ma,Democratic,51,1,0,50
+Trinity,Consolidation 4,Lieutenant Governor,,Gloria Romero,Republican,73,0,0,73
+Trinity,Consolidation 4,Secretary of State,,Shirley N. Weber,Democratic,54,1,0,53
+Trinity,Consolidation 4,Secretary of State,,Donald P. (Don) Wagner,Republican,70,0,0,70
+Trinity,Consolidation 4,Controller,,Herb W Morgan,Republican,71,0,0,71
+Trinity,Consolidation 4,Controller,,Malia M. Cohen,Democratic,53,1,0,52
+Trinity,Consolidation 4,Treasurer,,Eleni Kounalakis,Democratic,50,1,0,49
+Trinity,Consolidation 4,Treasurer,,Jennifer Hawks,Republican,74,0,0,74
+Trinity,Consolidation 4,Attorney General,,Michael E. Gates,Republican,72,0,0,72
+Trinity,Consolidation 4,Attorney General,,Rob Bonta,Democratic,52,1,0,51
+Trinity,Consolidation 4,Insurance Commissioner,,Ben Allen,Democratic,39,1,0,38
+Trinity,Consolidation 4,Insurance Commissioner,,Jane Kim,Democratic,40,0,0,40
+Trinity,Consolidation 4,Board of Equalization,2,John Pimentel,Democratic,25,1,0,24
+Trinity,Consolidation 4,Board of Equalization,2,Sally J. Lieber,Democratic,47,0,0,47
+Trinity,Consolidation 4,U.S. House,2,Robin Littau,Republican,70,0,0,70
+Trinity,Consolidation 4,U.S. House,2,Jared Huffman,Democratic,56,1,0,55
+Trinity,Consolidation 4,State Senate,2,Damon Connolly,Democratic,54,1,0,53
+Trinity,Consolidation 4,State Senate,2,Tief Gibbs,Republican,71,0,0,71
+Trinity,Consolidation 4,State Assembly,2,Michael Greer,Republican,72,0,0,72
+Trinity,Consolidation 4,State Assembly,2,Chris Rogers,Democratic,54,1,0,53
+Trinity,Consolidation 4,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,38,0,0,38
+Trinity,Consolidation 4,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,50,0,0,50
+Trinity,Consolidation 5,Governor,,Xavier Becerra,Democratic,29,0,0,29
+Trinity,Consolidation 5,Governor,,Steve Hilton,Republican,5,0,0,5
+Trinity,Consolidation 5,Lieutenant Governor,,Fiona Ma,Democratic,29,0,0,29
+Trinity,Consolidation 5,Lieutenant Governor,,Gloria Romero,Republican,5,0,0,5
+Trinity,Consolidation 5,Secretary of State,,Shirley N. Weber,Democratic,30,0,0,30
+Trinity,Consolidation 5,Secretary of State,,Donald P. (Don) Wagner,Republican,4,0,0,4
+Trinity,Consolidation 5,Controller,,Herb W Morgan,Republican,4,0,0,4
+Trinity,Consolidation 5,Controller,,Malia M. Cohen,Democratic,30,0,0,30
+Trinity,Consolidation 5,Treasurer,,Eleni Kounalakis,Democratic,29,0,0,29
+Trinity,Consolidation 5,Treasurer,,Jennifer Hawks,Republican,4,0,0,4
+Trinity,Consolidation 5,Attorney General,,Michael E. Gates,Republican,3,0,0,3
+Trinity,Consolidation 5,Attorney General,,Rob Bonta,Democratic,30,0,0,30
+Trinity,Consolidation 5,Insurance Commissioner,,Ben Allen,Democratic,10,0,0,10
+Trinity,Consolidation 5,Insurance Commissioner,,Jane Kim,Democratic,21,0,0,21
+Trinity,Consolidation 5,Board of Equalization,2,John Pimentel,Democratic,10,0,0,10
+Trinity,Consolidation 5,Board of Equalization,2,Sally J. Lieber,Democratic,21,0,0,21
+Trinity,Consolidation 5,U.S. House,2,Robin Littau,Republican,5,0,0,5
+Trinity,Consolidation 5,U.S. House,2,Jared Huffman,Democratic,28,0,0,28
+Trinity,Consolidation 5,State Senate,2,Damon Connolly,Democratic,31,0,0,31
+Trinity,Consolidation 5,State Senate,2,Tief Gibbs,Republican,4,0,0,4
+Trinity,Consolidation 5,State Assembly,2,Michael Greer,Republican,4,0,0,4
+Trinity,Consolidation 5,State Assembly,2,Chris Rogers,Democratic,29,0,0,29
+Trinity,Consolidation 5,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,16,0,0,16
+Trinity,Consolidation 5,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,10,0,0,10
+Trinity,Consolidation 6,Governor,,Xavier Becerra,Democratic,271,6,16,249
+Trinity,Consolidation 6,Governor,,Steve Hilton,Republican,398,8,39,351
+Trinity,Consolidation 6,Lieutenant Governor,,Fiona Ma,Democratic,274,6,14,254
+Trinity,Consolidation 6,Lieutenant Governor,,Gloria Romero,Republican,390,7,41,342
+Trinity,Consolidation 6,Secretary of State,,Shirley N. Weber,Democratic,290,6,17,267
+Trinity,Consolidation 6,Secretary of State,,Donald P. (Don) Wagner,Republican,373,8,37,328
+Trinity,Consolidation 6,Controller,,Herb W Morgan,Republican,377,8,39,330
+Trinity,Consolidation 6,Controller,,Malia M. Cohen,Democratic,288,6,16,266
+Trinity,Consolidation 6,Treasurer,,Eleni Kounalakis,Democratic,270,6,16,248
+Trinity,Consolidation 6,Treasurer,,Jennifer Hawks,Republican,389,8,39,342
+Trinity,Consolidation 6,Attorney General,,Michael E. Gates,Republican,394,8,41,345
+Trinity,Consolidation 6,Attorney General,,Rob Bonta,Democratic,270,6,14,250
+Trinity,Consolidation 6,Insurance Commissioner,,Ben Allen,Democratic,211,7,13,191
+Trinity,Consolidation 6,Insurance Commissioner,,Jane Kim,Democratic,306,5,26,275
+Trinity,Consolidation 6,Board of Equalization,2,John Pimentel,Democratic,244,7,22,215
+Trinity,Consolidation 6,Board of Equalization,2,Sally J. Lieber,Democratic,252,4,18,230
+Trinity,Consolidation 6,U.S. House,2,Robin Littau,Republican,376,8,41,327
+Trinity,Consolidation 6,U.S. House,2,Jared Huffman,Democratic,298,6,15,277
+Trinity,Consolidation 6,State Senate,2,Damon Connolly,Democratic,281,6,17,258
+Trinity,Consolidation 6,State Senate,2,Tief Gibbs,Republican,384,8,38,338
+Trinity,Consolidation 6,State Assembly,2,Michael Greer,Republican,387,8,38,341
+Trinity,Consolidation 6,State Assembly,2,Chris Rogers,Democratic,280,6,17,257
+Trinity,Consolidation 6,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,236,5,10,221
+Trinity,Consolidation 6,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,280,5,30,245
+Trinity,Consolidation 7,Governor,,Xavier Becerra,Democratic,554,6,28,520
+Trinity,Consolidation 7,Governor,,Steve Hilton,Republican,619,10,47,562
+Trinity,Consolidation 7,Lieutenant Governor,,Fiona Ma,Democratic,559,6,28,525
+Trinity,Consolidation 7,Lieutenant Governor,,Gloria Romero,Republican,604,10,46,548
+Trinity,Consolidation 7,Secretary of State,,Shirley N. Weber,Democratic,560,6,30,524
+Trinity,Consolidation 7,Secretary of State,,Donald P. (Don) Wagner,Republican,602,10,44,548
+Trinity,Consolidation 7,Controller,,Herb W Morgan,Republican,598,10,44,544
+Trinity,Consolidation 7,Controller,,Malia M. Cohen,Democratic,563,6,31,526
+Trinity,Consolidation 7,Treasurer,,Eleni Kounalakis,Democratic,538,6,26,506
+Trinity,Consolidation 7,Treasurer,,Jennifer Hawks,Republican,611,10,46,555
+Trinity,Consolidation 7,Attorney General,,Michael E. Gates,Republican,614,10,47,557
+Trinity,Consolidation 7,Attorney General,,Rob Bonta,Democratic,538,6,26,506
+Trinity,Consolidation 7,Insurance Commissioner,,Ben Allen,Democratic,408,5,42,361
+Trinity,Consolidation 7,Insurance Commissioner,,Jane Kim,Democratic,544,9,21,514
+Trinity,Consolidation 7,Board of Equalization,2,John Pimentel,Democratic,425,8,37,380
+Trinity,Consolidation 7,Board of Equalization,2,Sally J. Lieber,Democratic,498,6,25,467
+Trinity,Consolidation 7,U.S. House,2,Robin Littau,Republican,577,9,44,524
+Trinity,Consolidation 7,U.S. House,2,Jared Huffman,Democratic,586,6,31,549
+Trinity,Consolidation 7,State Senate,2,Damon Connolly,Democratic,554,6,28,520
+Trinity,Consolidation 7,State Senate,2,Tief Gibbs,Republican,609,10,46,553
+Trinity,Consolidation 7,State Assembly,2,Michael Greer,Republican,611,9,46,556
+Trinity,Consolidation 7,State Assembly,2,Chris Rogers,Democratic,553,6,28,519
+Trinity,Consolidation 7,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,420,5,21,394
+Trinity,Consolidation 7,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,542,10,43,489
+Trinity,Consolidation 8,Governor,,Xavier Becerra,Democratic,328,3,45,280
+Trinity,Consolidation 8,Governor,,Steve Hilton,Republican,352,0,58,294
+Trinity,Consolidation 8,Lieutenant Governor,,Fiona Ma,Democratic,329,3,45,281
+Trinity,Consolidation 8,Lieutenant Governor,,Gloria Romero,Republican,351,0,57,294
+Trinity,Consolidation 8,Secretary of State,,Shirley N. Weber,Democratic,336,3,46,287
+Trinity,Consolidation 8,Secretary of State,,Donald P. (Don) Wagner,Republican,341,0,55,286
+Trinity,Consolidation 8,Controller,,Herb W Morgan,Republican,347,0,57,290
+Trinity,Consolidation 8,Controller,,Malia M. Cohen,Democratic,327,3,41,283
+Trinity,Consolidation 8,Treasurer,,Eleni Kounalakis,Democratic,322,3,41,278
+Trinity,Consolidation 8,Treasurer,,Jennifer Hawks,Republican,350,0,59,291
+Trinity,Consolidation 8,Attorney General,,Michael E. Gates,Republican,356,0,59,297
+Trinity,Consolidation 8,Attorney General,,Rob Bonta,Democratic,327,3,44,280
+Trinity,Consolidation 8,Insurance Commissioner,,Ben Allen,Democratic,231,0,43,188
+Trinity,Consolidation 8,Insurance Commissioner,,Jane Kim,Democratic,324,3,40,281
+Trinity,Consolidation 8,Board of Equalization,2,John Pimentel,Democratic,269,2,45,222
+Trinity,Consolidation 8,Board of Equalization,2,Sally J. Lieber,Democratic,270,1,36,233
+Trinity,Consolidation 8,U.S. House,2,Robin Littau,Republican,345,0,55,290
+Trinity,Consolidation 8,U.S. House,2,Jared Huffman,Democratic,335,3,46,286
+Trinity,Consolidation 8,State Senate,2,Damon Connolly,Democratic,332,3,43,286
+Trinity,Consolidation 8,State Senate,2,Tief Gibbs,Republican,348,0,58,290
+Trinity,Consolidation 8,State Assembly,2,Michael Greer,Republican,353,0,58,295
+Trinity,Consolidation 8,State Assembly,2,Chris Rogers,Democratic,325,3,42,280
+Trinity,Consolidation 8,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,280,2,36,242
+Trinity,Consolidation 8,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,288,1,46,241
+Trinity,Consolidation 9,Governor,,Xavier Becerra,Democratic,197,3,10,184
+Trinity,Consolidation 9,Governor,,Steve Hilton,Republican,110,3,9,98
+Trinity,Consolidation 9,Lieutenant Governor,,Fiona Ma,Democratic,195,3,9,183
+Trinity,Consolidation 9,Lieutenant Governor,,Gloria Romero,Republican,109,3,10,96
+Trinity,Consolidation 9,Secretary of State,,Shirley N. Weber,Democratic,194,3,9,182
+Trinity,Consolidation 9,Secretary of State,,Donald P. (Don) Wagner,Republican,109,3,10,96
+Trinity,Consolidation 9,Controller,,Herb W Morgan,Republican,114,2,10,102
+Trinity,Consolidation 9,Controller,,Malia M. Cohen,Democratic,189,4,9,176
+Trinity,Consolidation 9,Treasurer,,Eleni Kounalakis,Democratic,196,4,8,184
+Trinity,Consolidation 9,Treasurer,,Jennifer Hawks,Republican,107,2,11,94
+Trinity,Consolidation 9,Attorney General,,Michael E. Gates,Republican,110,3,10,97
+Trinity,Consolidation 9,Attorney General,,Rob Bonta,Democratic,195,3,9,183
+Trinity,Consolidation 9,Insurance Commissioner,,Ben Allen,Democratic,95,3,2,90
+Trinity,Consolidation 9,Insurance Commissioner,,Jane Kim,Democratic,172,3,9,160
+Trinity,Consolidation 9,Board of Equalization,2,John Pimentel,Democratic,76,2,4,70
+Trinity,Consolidation 9,Board of Equalization,2,Sally J. Lieber,Democratic,178,4,8,166
+Trinity,Consolidation 9,U.S. House,2,Robin Littau,Republican,97,2,8,87
+Trinity,Consolidation 9,U.S. House,2,Jared Huffman,Democratic,208,4,11,193
+Trinity,Consolidation 9,State Senate,2,Damon Connolly,Democratic,198,3,9,186
+Trinity,Consolidation 9,State Senate,2,Tief Gibbs,Republican,104,3,10,91
+Trinity,Consolidation 9,State Assembly,2,Michael Greer,Republican,107,3,10,94
+Trinity,Consolidation 9,State Assembly,2,Chris Rogers,Democratic,194,3,9,182
+Trinity,Consolidation 9,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,140,1,6,133
+Trinity,Consolidation 9,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,98,4,11,83
+Trinity,Consolidation 10,Governor,,Xavier Becerra,Democratic,5,1,0,4
+Trinity,Consolidation 10,Governor,,Steve Hilton,Republican,4,0,0,4
+Trinity,Consolidation 10,Lieutenant Governor,,Fiona Ma,Democratic,5,1,0,4
+Trinity,Consolidation 10,Lieutenant Governor,,Gloria Romero,Republican,4,0,0,4
+Trinity,Consolidation 10,Secretary of State,,Shirley N. Weber,Democratic,6,1,0,5
+Trinity,Consolidation 10,Secretary of State,,Donald P. (Don) Wagner,Republican,3,0,0,3
+Trinity,Consolidation 10,Controller,,Herb W Morgan,Republican,3,0,0,3
+Trinity,Consolidation 10,Controller,,Malia M. Cohen,Democratic,5,1,0,4
+Trinity,Consolidation 10,Treasurer,,Eleni Kounalakis,Democratic,5,1,0,4
+Trinity,Consolidation 10,Treasurer,,Jennifer Hawks,Republican,3,0,0,3
+Trinity,Consolidation 10,Attorney General,,Michael E. Gates,Republican,1,0,0,1
+Trinity,Consolidation 10,Attorney General,,Rob Bonta,Democratic,8,1,0,7
+Trinity,Consolidation 10,Insurance Commissioner,,Ben Allen,Democratic,2,0,0,2
+Trinity,Consolidation 10,Insurance Commissioner,,Jane Kim,Democratic,6,1,0,5
+Trinity,Consolidation 10,Board of Equalization,2,John Pimentel,Democratic,3,0,0,3
+Trinity,Consolidation 10,Board of Equalization,2,Sally J. Lieber,Democratic,5,1,0,4
+Trinity,Consolidation 10,U.S. House,2,Robin Littau,Republican,4,0,0,4
+Trinity,Consolidation 10,U.S. House,2,Jared Huffman,Democratic,5,1,0,4
+Trinity,Consolidation 10,State Senate,2,Damon Connolly,Democratic,5,1,0,4
+Trinity,Consolidation 10,State Senate,2,Tief Gibbs,Republican,4,0,0,4
+Trinity,Consolidation 10,State Assembly,2,Michael Greer,Republican,4,0,0,4
+Trinity,Consolidation 10,State Assembly,2,Chris Rogers,Democratic,5,1,0,4
+Trinity,Consolidation 10,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,3,1,0,2
+Trinity,Consolidation 10,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,4,0,0,4
+Trinity,Consolidation 11,Governor,,Xavier Becerra,Democratic,98,2,0,96
+Trinity,Consolidation 11,Governor,,Steve Hilton,Republican,112,0,0,112
+Trinity,Consolidation 11,Lieutenant Governor,,Fiona Ma,Democratic,100,2,0,98
+Trinity,Consolidation 11,Lieutenant Governor,,Gloria Romero,Republican,107,0,0,107
+Trinity,Consolidation 11,Secretary of State,,Shirley N. Weber,Democratic,102,2,0,100
+Trinity,Consolidation 11,Secretary of State,,Donald P. (Don) Wagner,Republican,107,0,0,107
+Trinity,Consolidation 11,Controller,,Herb W Morgan,Republican,107,0,0,107
+Trinity,Consolidation 11,Controller,,Malia M. Cohen,Democratic,102,2,0,100
+Trinity,Consolidation 11,Treasurer,,Eleni Kounalakis,Democratic,100,2,0,98
+Trinity,Consolidation 11,Treasurer,,Jennifer Hawks,Republican,106,0,0,106
+Trinity,Consolidation 11,Attorney General,,Michael E. Gates,Republican,111,0,0,111
+Trinity,Consolidation 11,Attorney General,,Rob Bonta,Democratic,97,2,0,95
+Trinity,Consolidation 11,Insurance Commissioner,,Ben Allen,Democratic,72,1,0,71
+Trinity,Consolidation 11,Insurance Commissioner,,Jane Kim,Democratic,98,0,0,98
+Trinity,Consolidation 11,Board of Equalization,2,John Pimentel,Democratic,76,0,0,76
+Trinity,Consolidation 11,Board of Equalization,2,Sally J. Lieber,Democratic,90,1,0,89
+Trinity,Consolidation 11,U.S. House,2,Robin Littau,Republican,105,0,0,105
+Trinity,Consolidation 11,U.S. House,2,Jared Huffman,Democratic,103,2,0,101
+Trinity,Consolidation 11,State Senate,2,Damon Connolly,Democratic,103,2,0,101
+Trinity,Consolidation 11,State Senate,2,Tief Gibbs,Republican,104,0,0,104
+Trinity,Consolidation 11,State Assembly,2,Michael Greer,Republican,106,0,0,106
+Trinity,Consolidation 11,State Assembly,2,Chris Rogers,Democratic,101,2,0,99
+Trinity,Consolidation 11,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,68,1,0,67
+Trinity,Consolidation 11,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,96,0,0,96
+Trinity,Consolidation 12,Governor,,Xavier Becerra,Democratic,12,0,0,12
+Trinity,Consolidation 12,Governor,,Steve Hilton,Republican,30,0,0,30
+Trinity,Consolidation 12,Lieutenant Governor,,Fiona Ma,Democratic,12,0,0,12
+Trinity,Consolidation 12,Lieutenant Governor,,Gloria Romero,Republican,29,0,0,29
+Trinity,Consolidation 12,Secretary of State,,Shirley N. Weber,Democratic,16,0,0,16
+Trinity,Consolidation 12,Secretary of State,,Donald P. (Don) Wagner,Republican,25,0,0,25
+Trinity,Consolidation 12,Controller,,Herb W Morgan,Republican,25,0,0,25
+Trinity,Consolidation 12,Controller,,Malia M. Cohen,Democratic,15,0,0,15
+Trinity,Consolidation 12,Treasurer,,Eleni Kounalakis,Democratic,12,0,0,12
+Trinity,Consolidation 12,Treasurer,,Jennifer Hawks,Republican,28,0,0,28
+Trinity,Consolidation 12,Attorney General,,Michael E. Gates,Republican,28,0,0,28
+Trinity,Consolidation 12,Attorney General,,Rob Bonta,Democratic,13,0,0,13
+Trinity,Consolidation 12,Insurance Commissioner,,Ben Allen,Democratic,12,0,0,12
+Trinity,Consolidation 12,Insurance Commissioner,,Jane Kim,Democratic,16,0,0,16
+Trinity,Consolidation 12,Board of Equalization,2,John Pimentel,Democratic,14,0,0,14
+Trinity,Consolidation 12,Board of Equalization,2,Sally J. Lieber,Democratic,11,0,0,11
+Trinity,Consolidation 12,U.S. House,2,Robin Littau,Republican,21,0,0,21
+Trinity,Consolidation 12,U.S. House,2,Jared Huffman,Democratic,19,0,0,19
+Trinity,Consolidation 12,State Senate,2,Damon Connolly,Democratic,16,0,0,16
+Trinity,Consolidation 12,State Senate,2,Tief Gibbs,Republican,25,0,0,25
+Trinity,Consolidation 12,State Assembly,2,Michael Greer,Republican,28,0,0,28
+Trinity,Consolidation 12,State Assembly,2,Chris Rogers,Democratic,12,0,0,12
+Trinity,Consolidation 12,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,7,0,0,7
+Trinity,Consolidation 12,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,19,0,0,19
+Trinity,Consolidation 13,Governor,,Xavier Becerra,Democratic,80,0,0,80
+Trinity,Consolidation 13,Governor,,Steve Hilton,Republican,186,0,0,186
+Trinity,Consolidation 13,Lieutenant Governor,,Fiona Ma,Democratic,83,0,0,83
+Trinity,Consolidation 13,Lieutenant Governor,,Gloria Romero,Republican,184,0,0,184
+Trinity,Consolidation 13,Secretary of State,,Shirley N. Weber,Democratic,84,0,0,84
+Trinity,Consolidation 13,Secretary of State,,Donald P. (Don) Wagner,Republican,182,0,0,182
+Trinity,Consolidation 13,Controller,,Herb W Morgan,Republican,178,0,0,178
+Trinity,Consolidation 13,Controller,,Malia M. Cohen,Democratic,88,0,0,88
+Trinity,Consolidation 13,Treasurer,,Eleni Kounalakis,Democratic,83,0,0,83
+Trinity,Consolidation 13,Treasurer,,Jennifer Hawks,Republican,183,0,0,183
+Trinity,Consolidation 13,Attorney General,,Michael E. Gates,Republican,184,0,0,184
+Trinity,Consolidation 13,Attorney General,,Rob Bonta,Democratic,83,0,0,83
+Trinity,Consolidation 13,Insurance Commissioner,,Ben Allen,Democratic,75,0,0,75
+Trinity,Consolidation 13,Insurance Commissioner,,Jane Kim,Democratic,112,0,0,112
+Trinity,Consolidation 13,Board of Equalization,2,John Pimentel,Democratic,85,0,0,85
+Trinity,Consolidation 13,Board of Equalization,2,Sally J. Lieber,Democratic,99,0,0,99
+Trinity,Consolidation 13,U.S. House,2,Robin Littau,Republican,184,0,0,184
+Trinity,Consolidation 13,U.S. House,2,Jared Huffman,Democratic,82,0,0,82
+Trinity,Consolidation 13,State Senate,2,Damon Connolly,Democratic,81,0,0,81
+Trinity,Consolidation 13,State Senate,2,Tief Gibbs,Republican,186,0,0,186
+Trinity,Consolidation 13,State Assembly,2,Michael Greer,Republican,183,0,0,183
+Trinity,Consolidation 13,State Assembly,2,Chris Rogers,Democratic,82,0,0,82
+Trinity,Consolidation 13,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,65,0,0,65
+Trinity,Consolidation 13,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,143,0,0,143
+Trinity,Consolidation 14,Governor,,Xavier Becerra,Democratic,5,0,0,5
+Trinity,Consolidation 14,Governor,,Steve Hilton,Republican,2,0,0,2
+Trinity,Consolidation 14,Lieutenant Governor,,Fiona Ma,Democratic,5,0,0,5
+Trinity,Consolidation 14,Lieutenant Governor,,Gloria Romero,Republican,2,0,0,2
+Trinity,Consolidation 14,Secretary of State,,Shirley N. Weber,Democratic,5,0,0,5
+Trinity,Consolidation 14,Secretary of State,,Donald P. (Don) Wagner,Republican,2,0,0,2
+Trinity,Consolidation 14,Controller,,Herb W Morgan,Republican,2,0,0,2
+Trinity,Consolidation 14,Controller,,Malia M. Cohen,Democratic,5,0,0,5
+Trinity,Consolidation 14,Treasurer,,Eleni Kounalakis,Democratic,5,0,0,5
+Trinity,Consolidation 14,Treasurer,,Jennifer Hawks,Republican,2,0,0,2
+Trinity,Consolidation 14,Attorney General,,Michael E. Gates,Republican,2,0,0,2
+Trinity,Consolidation 14,Attorney General,,Rob Bonta,Democratic,5,0,0,5
+Trinity,Consolidation 14,Insurance Commissioner,,Ben Allen,Democratic,0,0,0,0
+Trinity,Consolidation 14,Insurance Commissioner,,Jane Kim,Democratic,6,0,0,6
+Trinity,Consolidation 14,Board of Equalization,2,John Pimentel,Democratic,1,0,0,1
+Trinity,Consolidation 14,Board of Equalization,2,Sally J. Lieber,Democratic,5,0,0,5
+Trinity,Consolidation 14,U.S. House,2,Robin Littau,Republican,2,0,0,2
+Trinity,Consolidation 14,U.S. House,2,Jared Huffman,Democratic,5,0,0,5
+Trinity,Consolidation 14,State Senate,2,Damon Connolly,Democratic,5,0,0,5
+Trinity,Consolidation 14,State Senate,2,Tief Gibbs,Republican,2,0,0,2
+Trinity,Consolidation 14,State Assembly,2,Michael Greer,Republican,2,0,0,2
+Trinity,Consolidation 14,State Assembly,2,Chris Rogers,Democratic,5,0,0,5
+Trinity,Consolidation 14,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,5,0,0,5
+Trinity,Consolidation 14,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,2,0,0,2
+Trinity,Consolidation 15,Governor,,Xavier Becerra,Democratic,5,0,0,5
+Trinity,Consolidation 15,Governor,,Steve Hilton,Republican,16,2,0,14
+Trinity,Consolidation 15,Lieutenant Governor,,Fiona Ma,Democratic,5,0,0,5
+Trinity,Consolidation 15,Lieutenant Governor,,Gloria Romero,Republican,16,2,0,14
+Trinity,Consolidation 15,Secretary of State,,Shirley N. Weber,Democratic,5,0,0,5
+Trinity,Consolidation 15,Secretary of State,,Donald P. (Don) Wagner,Republican,16,2,0,14
+Trinity,Consolidation 15,Controller,,Herb W Morgan,Republican,16,2,0,14
+Trinity,Consolidation 15,Controller,,Malia M. Cohen,Democratic,5,0,0,5
+Trinity,Consolidation 15,Treasurer,,Eleni Kounalakis,Democratic,5,0,0,5
+Trinity,Consolidation 15,Treasurer,,Jennifer Hawks,Republican,16,2,0,14
+Trinity,Consolidation 15,Attorney General,,Michael E. Gates,Republican,16,2,0,14
+Trinity,Consolidation 15,Attorney General,,Rob Bonta,Democratic,5,0,0,5
+Trinity,Consolidation 15,Insurance Commissioner,,Ben Allen,Democratic,3,1,0,2
+Trinity,Consolidation 15,Insurance Commissioner,,Jane Kim,Democratic,9,0,0,9
+Trinity,Consolidation 15,Board of Equalization,2,John Pimentel,Democratic,6,0,0,6
+Trinity,Consolidation 15,Board of Equalization,2,Sally J. Lieber,Democratic,5,0,0,5
+Trinity,Consolidation 15,U.S. House,2,Robin Littau,Republican,16,2,0,14
+Trinity,Consolidation 15,U.S. House,2,Jared Huffman,Democratic,5,0,0,5
+Trinity,Consolidation 15,State Senate,2,Damon Connolly,Democratic,5,0,0,5
+Trinity,Consolidation 15,State Senate,2,Tief Gibbs,Republican,16,2,0,14
+Trinity,Consolidation 15,State Assembly,2,Michael Greer,Republican,16,2,0,14
+Trinity,Consolidation 15,State Assembly,2,Chris Rogers,Democratic,5,0,0,5
+Trinity,Consolidation 15,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,4,0,0,4
+Trinity,Consolidation 15,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,7,0,0,7
+Trinity,Consolidation 16,Governor,,Xavier Becerra,Democratic,104,0,0,104
+Trinity,Consolidation 16,Governor,,Steve Hilton,Republican,67,3,0,64
+Trinity,Consolidation 16,Lieutenant Governor,,Fiona Ma,Democratic,106,0,0,106
+Trinity,Consolidation 16,Lieutenant Governor,,Gloria Romero,Republican,62,3,0,59
+Trinity,Consolidation 16,Secretary of State,,Shirley N. Weber,Democratic,106,0,0,106
+Trinity,Consolidation 16,Secretary of State,,Donald P. (Don) Wagner,Republican,63,3,0,60
+Trinity,Consolidation 16,Controller,,Herb W Morgan,Republican,60,3,0,57
+Trinity,Consolidation 16,Controller,,Malia M. Cohen,Democratic,109,0,0,109
+Trinity,Consolidation 16,Treasurer,,Eleni Kounalakis,Democratic,105,0,0,105
+Trinity,Consolidation 16,Treasurer,,Jennifer Hawks,Republican,62,3,0,59
+Trinity,Consolidation 16,Attorney General,,Michael E. Gates,Republican,65,3,0,62
+Trinity,Consolidation 16,Attorney General,,Rob Bonta,Democratic,104,0,0,104
+Trinity,Consolidation 16,Insurance Commissioner,,Ben Allen,Democratic,59,3,0,56
+Trinity,Consolidation 16,Insurance Commissioner,,Jane Kim,Democratic,76,0,0,76
+Trinity,Consolidation 16,Board of Equalization,2,John Pimentel,Democratic,48,1,0,47
+Trinity,Consolidation 16,Board of Equalization,2,Sally J. Lieber,Democratic,87,2,0,85
+Trinity,Consolidation 16,U.S. House,2,Robin Littau,Republican,57,3,0,54
+Trinity,Consolidation 16,U.S. House,2,Jared Huffman,Democratic,114,0,0,114
+Trinity,Consolidation 16,State Senate,2,Damon Connolly,Democratic,110,0,0,110
+Trinity,Consolidation 16,State Senate,2,Tief Gibbs,Republican,61,3,0,58
+Trinity,Consolidation 16,State Assembly,2,Michael Greer,Republican,63,3,0,60
+Trinity,Consolidation 16,State Assembly,2,Chris Rogers,Democratic,107,0,0,107
+Trinity,Consolidation 16,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,69,0,0,69
+Trinity,Consolidation 16,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,61,3,0,58

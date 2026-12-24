@@ -1,0 +1,277 @@
+county,precinct,office,district,candidate,party,votes,election_day,mail
+Mono,01,Governor,,Steve Hilton,Republican,192,62,130
+Mono,01,Governor,,Xavier Becerra,Democratic,123,14,109
+Mono,03,Governor,,Steve Hilton,Republican,175,39,136
+Mono,03,Governor,,Xavier Becerra,Democratic,107,16,91
+Mono,04,Governor,,Steve Hilton,Republican,305,67,238
+Mono,04,Governor,,Xavier Becerra,Democratic,207,21,186
+Mono,05,Governor,,Steve Hilton,Republican,121,44,77
+Mono,05,Governor,,Xavier Becerra,Democratic,181,25,156
+Mono,06,Governor,,Steve Hilton,Republican,55,2,53
+Mono,06,Governor,,Xavier Becerra,Democratic,167,7,160
+Mono,07,Governor,,Steve Hilton,Republican,266,59,207
+Mono,07,Governor,,Xavier Becerra,Democratic,381,50,331
+Mono,08,Governor,,Steve Hilton,Republican,30,10,20
+Mono,08,Governor,,Xavier Becerra,Democratic,85,14,71
+Mono,09,Governor,,Steve Hilton,Republican,226,38,188
+Mono,09,Governor,,Xavier Becerra,Democratic,409,50,359
+Mono,10,Governor,,Steve Hilton,Republican,174,44,130
+Mono,10,Governor,,Xavier Becerra,Democratic,410,71,339
+Mono,11,Governor,,Steve Hilton,Republican,66,1,65
+Mono,11,Governor,,Xavier Becerra,Democratic,185,4,181
+Mono,12,Governor,,Steve Hilton,Republican,212,49,163
+Mono,12,Governor,,Xavier Becerra,Democratic,629,130,499
+Mono,13,Governor,,Steve Hilton,Republican,144,27,117
+Mono,13,Governor,,Xavier Becerra,Democratic,297,26,271
+Mono,01,Lieutenant Governor,,Gloria Romero,Republican,188,59,129
+Mono,01,Lieutenant Governor,,Fiona Ma,Democratic,128,17,111
+Mono,03,Lieutenant Governor,,Gloria Romero,Republican,180,39,141
+Mono,03,Lieutenant Governor,,Fiona Ma,Democratic,101,16,85
+Mono,04,Lieutenant Governor,,Gloria Romero,Republican,306,65,241
+Mono,04,Lieutenant Governor,,Fiona Ma,Democratic,203,22,181
+Mono,05,Lieutenant Governor,,Gloria Romero,Republican,124,43,81
+Mono,05,Lieutenant Governor,,Fiona Ma,Democratic,178,24,154
+Mono,06,Lieutenant Governor,,Gloria Romero,Republican,49,1,48
+Mono,06,Lieutenant Governor,,Fiona Ma,Democratic,170,9,161
+Mono,07,Lieutenant Governor,,Gloria Romero,Republican,268,59,209
+Mono,07,Lieutenant Governor,,Fiona Ma,Democratic,375,47,328
+Mono,08,Lieutenant Governor,,Gloria Romero,Republican,23,9,14
+Mono,08,Lieutenant Governor,,Fiona Ma,Democratic,91,15,76
+Mono,09,Lieutenant Governor,,Gloria Romero,Republican,212,36,176
+Mono,09,Lieutenant Governor,,Fiona Ma,Democratic,414,50,364
+Mono,10,Lieutenant Governor,,Gloria Romero,Republican,173,44,129
+Mono,10,Lieutenant Governor,,Fiona Ma,Democratic,401,67,334
+Mono,11,Lieutenant Governor,,Gloria Romero,Republican,69,1,68
+Mono,11,Lieutenant Governor,,Fiona Ma,Democratic,185,4,181
+Mono,12,Lieutenant Governor,,Gloria Romero,Republican,200,48,152
+Mono,12,Lieutenant Governor,,Fiona Ma,Democratic,628,129,499
+Mono,13,Lieutenant Governor,,Gloria Romero,Republican,139,27,112
+Mono,13,Lieutenant Governor,,Fiona Ma,Democratic,301,26,275
+Mono,01,Secretary of State,,Donald P. (Don) Wagner,Republican,185,58,127
+Mono,01,Secretary of State,,Shirley N. Weber,Democratic,131,18,113
+Mono,03,Secretary of State,,Donald P. (Don) Wagner,Republican,168,37,131
+Mono,03,Secretary of State,,Shirley N. Weber,Democratic,111,18,93
+Mono,04,Secretary of State,,Donald P. (Don) Wagner,Republican,300,68,232
+Mono,04,Secretary of State,,Shirley N. Weber,Democratic,206,20,186
+Mono,05,Secretary of State,,Donald P. (Don) Wagner,Republican,123,44,79
+Mono,05,Secretary of State,,Shirley N. Weber,Democratic,179,23,156
+Mono,06,Secretary of State,,Donald P. (Don) Wagner,Republican,49,1,48
+Mono,06,Secretary of State,,Shirley N. Weber,Democratic,170,9,161
+Mono,07,Secretary of State,,Donald P. (Don) Wagner,Republican,257,57,200
+Mono,07,Secretary of State,,Shirley N. Weber,Democratic,384,51,333
+Mono,08,Secretary of State,,Donald P. (Don) Wagner,Republican,30,11,19
+Mono,08,Secretary of State,,Shirley N. Weber,Democratic,83,13,70
+Mono,09,Secretary of State,,Donald P. (Don) Wagner,Republican,206,31,175
+Mono,09,Secretary of State,,Shirley N. Weber,Democratic,421,55,366
+Mono,10,Secretary of State,,Donald P. (Don) Wagner,Republican,157,38,119
+Mono,10,Secretary of State,,Shirley N. Weber,Democratic,416,75,341
+Mono,11,Secretary of State,,Donald P. (Don) Wagner,Republican,65,1,64
+Mono,11,Secretary of State,,Shirley N. Weber,Democratic,191,4,187
+Mono,12,Secretary of State,,Donald P. (Don) Wagner,Republican,189,45,144
+Mono,12,Secretary of State,,Shirley N. Weber,Democratic,642,134,508
+Mono,13,Secretary of State,,Donald P. (Don) Wagner,Republican,139,26,113
+Mono,13,Secretary of State,,Shirley N. Weber,Democratic,300,27,273
+Mono,01,Controller,,Malia M. Cohen,Democratic,131,16,115
+Mono,01,Controller,,Herb W Morgan,Republican,187,60,127
+Mono,03,Controller,,Malia M. Cohen,Democratic,111,20,91
+Mono,03,Controller,,Herb W Morgan,Republican,167,35,132
+Mono,04,Controller,,Malia M. Cohen,Democratic,205,24,181
+Mono,04,Controller,,Herb W Morgan,Republican,298,64,234
+Mono,05,Controller,,Malia M. Cohen,Democratic,182,24,158
+Mono,05,Controller,,Herb W Morgan,Republican,119,43,76
+Mono,06,Controller,,Malia M. Cohen,Democratic,168,8,160
+Mono,06,Controller,,Herb W Morgan,Republican,49,2,47
+Mono,07,Controller,,Malia M. Cohen,Democratic,373,48,325
+Mono,07,Controller,,Herb W Morgan,Republican,260,59,201
+Mono,08,Controller,,Malia M. Cohen,Democratic,88,15,73
+Mono,08,Controller,,Herb W Morgan,Republican,23,8,15
+Mono,09,Controller,,Malia M. Cohen,Democratic,412,46,366
+Mono,09,Controller,,Herb W Morgan,Republican,211,38,173
+Mono,10,Controller,,Malia M. Cohen,Democratic,397,70,327
+Mono,10,Controller,,Herb W Morgan,Republican,168,40,128
+Mono,11,Controller,,Malia M. Cohen,Democratic,187,4,183
+Mono,11,Controller,,Herb W Morgan,Republican,70,1,69
+Mono,12,Controller,,Malia M. Cohen,Democratic,620,124,496
+Mono,12,Controller,,Herb W Morgan,Republican,193,52,141
+Mono,13,Controller,,Malia M. Cohen,Democratic,294,25,269
+Mono,13,Controller,,Herb W Morgan,Republican,142,27,115
+Mono,01,Treasurer,,Jennifer Hawks,Republican,194,61,133
+Mono,01,Treasurer,,Eleni Kounalakis,Democratic,121,15,106
+Mono,03,Treasurer,,Jennifer Hawks,Republican,169,36,133
+Mono,03,Treasurer,,Eleni Kounalakis,Democratic,104,18,86
+Mono,04,Treasurer,,Jennifer Hawks,Republican,301,68,233
+Mono,04,Treasurer,,Eleni Kounalakis,Democratic,199,20,179
+Mono,05,Treasurer,,Jennifer Hawks,Republican,129,45,84
+Mono,05,Treasurer,,Eleni Kounalakis,Democratic,167,21,146
+Mono,06,Treasurer,,Jennifer Hawks,Republican,50,1,49
+Mono,06,Treasurer,,Eleni Kounalakis,Democratic,167,9,158
+Mono,07,Treasurer,,Jennifer Hawks,Republican,255,55,200
+Mono,07,Treasurer,,Eleni Kounalakis,Democratic,370,50,320
+Mono,08,Treasurer,,Jennifer Hawks,Republican,27,10,17
+Mono,08,Treasurer,,Eleni Kounalakis,Democratic,81,13,68
+Mono,09,Treasurer,,Jennifer Hawks,Republican,211,35,176
+Mono,09,Treasurer,,Eleni Kounalakis,Democratic,406,47,359
+Mono,10,Treasurer,,Jennifer Hawks,Republican,164,43,121
+Mono,10,Treasurer,,Eleni Kounalakis,Democratic,399,67,332
+Mono,11,Treasurer,,Jennifer Hawks,Republican,65,1,64
+Mono,11,Treasurer,,Eleni Kounalakis,Democratic,186,4,182
+Mono,12,Treasurer,,Jennifer Hawks,Republican,191,49,142
+Mono,12,Treasurer,,Eleni Kounalakis,Democratic,619,125,494
+Mono,13,Treasurer,,Jennifer Hawks,Republican,138,25,113
+Mono,13,Treasurer,,Eleni Kounalakis,Democratic,296,25,271
+Mono,01,Attorney General,,Rob Bonta,Democratic,118,15,103
+Mono,01,Attorney General,,Michael E. Gates,Republican,198,61,137
+Mono,03,Attorney General,,Rob Bonta,Democratic,105,14,91
+Mono,03,Attorney General,,Michael E. Gates,Republican,169,39,130
+Mono,04,Attorney General,,Rob Bonta,Democratic,197,21,176
+Mono,04,Attorney General,,Michael E. Gates,Republican,309,67,242
+Mono,05,Attorney General,,Rob Bonta,Democratic,175,25,150
+Mono,05,Attorney General,,Michael E. Gates,Republican,121,42,79
+Mono,06,Attorney General,,Rob Bonta,Democratic,166,9,157
+Mono,06,Attorney General,,Michael E. Gates,Republican,50,1,49
+Mono,07,Attorney General,,Rob Bonta,Democratic,373,48,325
+Mono,07,Attorney General,,Michael E. Gates,Republican,258,59,199
+Mono,08,Attorney General,,Rob Bonta,Democratic,84,13,71
+Mono,08,Attorney General,,Michael E. Gates,Republican,28,10,18
+Mono,09,Attorney General,,Rob Bonta,Democratic,403,49,354
+Mono,09,Attorney General,,Michael E. Gates,Republican,220,36,184
+Mono,10,Attorney General,,Rob Bonta,Democratic,399,73,326
+Mono,10,Attorney General,,Michael E. Gates,Republican,163,37,126
+Mono,11,Attorney General,,Rob Bonta,Democratic,185,4,181
+Mono,11,Attorney General,,Michael E. Gates,Republican,68,1,67
+Mono,12,Attorney General,,Rob Bonta,Democratic,626,131,495
+Mono,12,Attorney General,,Michael E. Gates,Republican,191,46,145
+Mono,13,Attorney General,,Rob Bonta,Democratic,292,27,265
+Mono,13,Attorney General,,Michael E. Gates,Republican,143,24,119
+Mono,01,Insurance Commissioner,,Jane Kim,Democratic,130,24,106
+Mono,01,Insurance Commissioner,,Ben Allen,Democratic,123,37,86
+Mono,03,Insurance Commissioner,,Jane Kim,Democratic,104,25,79
+Mono,03,Insurance Commissioner,,Ben Allen,Democratic,101,16,85
+Mono,04,Insurance Commissioner,,Jane Kim,Democratic,175,24,151
+Mono,04,Insurance Commissioner,,Ben Allen,Democratic,195,32,163
+Mono,05,Insurance Commissioner,,Jane Kim,Democratic,123,17,106
+Mono,05,Insurance Commissioner,,Ben Allen,Democratic,108,24,84
+Mono,06,Insurance Commissioner,,Jane Kim,Democratic,113,6,107
+Mono,06,Insurance Commissioner,,Ben Allen,Democratic,76,4,72
+Mono,07,Insurance Commissioner,,Jane Kim,Democratic,264,32,232
+Mono,07,Insurance Commissioner,,Ben Allen,Democratic,221,46,175
+Mono,08,Insurance Commissioner,,Jane Kim,Democratic,46,9,37
+Mono,08,Insurance Commissioner,,Ben Allen,Democratic,50,6,44
+Mono,09,Insurance Commissioner,,Jane Kim,Democratic,265,41,224
+Mono,09,Insurance Commissioner,,Ben Allen,Democratic,244,30,214
+Mono,10,Insurance Commissioner,,Jane Kim,Democratic,229,42,187
+Mono,10,Insurance Commissioner,,Ben Allen,Democratic,245,47,198
+Mono,11,Insurance Commissioner,,Jane Kim,Democratic,112,1,111
+Mono,11,Insurance Commissioner,,Ben Allen,Democratic,102,3,99
+Mono,12,Insurance Commissioner,,Jane Kim,Democratic,374,71,303
+Mono,12,Insurance Commissioner,,Ben Allen,Democratic,328,76,252
+Mono,13,Insurance Commissioner,,Jane Kim,Democratic,173,25,148
+Mono,13,Insurance Commissioner,,Ben Allen,Democratic,179,18,161
+Mono,01,Board of Equalization,1,Shannon Grove,Republican,188,58,130
+Mono,01,Board of Equalization,1,Nelson Esparza,Democratic,123,18,105
+Mono,03,Board of Equalization,1,Shannon Grove,Republican,170,36,134
+Mono,03,Board of Equalization,1,Nelson Esparza,Democratic,101,16,85
+Mono,04,Board of Equalization,1,Shannon Grove,Republican,303,66,237
+Mono,04,Board of Equalization,1,Nelson Esparza,Democratic,194,20,174
+Mono,05,Board of Equalization,1,Shannon Grove,Republican,120,44,76
+Mono,05,Board of Equalization,1,Nelson Esparza,Democratic,173,24,149
+Mono,06,Board of Equalization,1,Shannon Grove,Republican,51,1,50
+Mono,06,Board of Equalization,1,Nelson Esparza,Democratic,165,9,156
+Mono,07,Board of Equalization,1,Shannon Grove,Republican,248,59,189
+Mono,07,Board of Equalization,1,Nelson Esparza,Democratic,372,48,324
+Mono,08,Board of Equalization,1,Shannon Grove,Republican,27,9,18
+Mono,08,Board of Equalization,1,Nelson Esparza,Democratic,82,13,69
+Mono,09,Board of Equalization,1,Shannon Grove,Republican,222,38,184
+Mono,09,Board of Equalization,1,Nelson Esparza,Democratic,388,45,343
+Mono,10,Board of Equalization,1,Shannon Grove,Republican,162,38,124
+Mono,10,Board of Equalization,1,Nelson Esparza,Democratic,384,70,314
+Mono,11,Board of Equalization,1,Shannon Grove,Republican,70,1,69
+Mono,11,Board of Equalization,1,Nelson Esparza,Democratic,179,4,175
+Mono,12,Board of Equalization,1,Shannon Grove,Republican,187,45,142
+Mono,12,Board of Equalization,1,Nelson Esparza,Democratic,606,124,482
+Mono,13,Board of Equalization,1,Shannon Grove,Republican,144,25,119
+Mono,13,Board of Equalization,1,Nelson Esparza,Democratic,280,24,256
+Mono,01,State Senate,4,Jaron Brandon,Democratic,123,16,107
+Mono,01,State Senate,4,Alexandra Duarte,Republican,191,60,131
+Mono,03,State Senate,4,Jaron Brandon,Democratic,103,13,90
+Mono,03,State Senate,4,Alexandra Duarte,Republican,171,39,132
+Mono,04,State Senate,4,Jaron Brandon,Democratic,194,19,175
+Mono,04,State Senate,4,Alexandra Duarte,Republican,302,65,237
+Mono,05,State Senate,4,Jaron Brandon,Democratic,179,25,154
+Mono,05,State Senate,4,Alexandra Duarte,Republican,118,43,75
+Mono,06,State Senate,4,Jaron Brandon,Democratic,160,9,151
+Mono,06,State Senate,4,Alexandra Duarte,Republican,53,1,52
+Mono,07,State Senate,4,Jaron Brandon,Democratic,383,47,336
+Mono,07,State Senate,4,Alexandra Duarte,Republican,252,58,194
+Mono,08,State Senate,4,Jaron Brandon,Democratic,86,14,72
+Mono,08,State Senate,4,Alexandra Duarte,Republican,24,9,15
+Mono,09,State Senate,4,Jaron Brandon,Democratic,412,49,363
+Mono,09,State Senate,4,Alexandra Duarte,Republican,212,37,175
+Mono,10,State Senate,4,Jaron Brandon,Democratic,401,66,335
+Mono,10,State Senate,4,Alexandra Duarte,Republican,160,41,119
+Mono,11,State Senate,4,Jaron Brandon,Democratic,187,4,183
+Mono,11,State Senate,4,Alexandra Duarte,Republican,68,1,67
+Mono,12,State Senate,4,Jaron Brandon,Democratic,619,125,494
+Mono,12,State Senate,4,Alexandra Duarte,Republican,185,46,139
+Mono,13,State Senate,4,Jaron Brandon,Democratic,300,25,275
+Mono,13,State Senate,4,Alexandra Duarte,Republican,138,27,111
+Mono,01,U.S. House,5,Tom McClintock,Republican,188,60,128
+Mono,01,U.S. House,5,Michael Masuda,Democratic,126,16,110
+Mono,03,U.S. House,5,Tom McClintock,Republican,165,35,130
+Mono,03,U.S. House,5,Michael Masuda,Democratic,109,17,92
+Mono,04,U.S. House,5,Tom McClintock,Republican,287,64,223
+Mono,04,U.S. House,5,Michael Masuda,Democratic,208,20,188
+Mono,05,U.S. House,5,Tom McClintock,Republican,112,44,68
+Mono,05,U.S. House,5,Michael Masuda,Democratic,187,24,163
+Mono,06,U.S. House,5,Tom McClintock,Republican,51,2,49
+Mono,06,U.S. House,5,Michael Masuda,Democratic,165,7,158
+Mono,07,U.S. House,5,Tom McClintock,Republican,245,55,190
+Mono,07,U.S. House,5,Michael Masuda,Democratic,389,49,340
+Mono,08,U.S. House,5,Tom McClintock,Republican,27,9,18
+Mono,08,U.S. House,5,Michael Masuda,Democratic,87,15,72
+Mono,09,U.S. House,5,Tom McClintock,Republican,196,30,166
+Mono,09,U.S. House,5,Michael Masuda,Democratic,429,52,377
+Mono,10,U.S. House,5,Tom McClintock,Republican,153,36,117
+Mono,10,U.S. House,5,Michael Masuda,Democratic,412,72,340
+Mono,11,U.S. House,5,Tom McClintock,Republican,63,1,62
+Mono,11,U.S. House,5,Michael Masuda,Democratic,193,4,189
+Mono,12,U.S. House,5,Tom McClintock,Republican,172,44,128
+Mono,12,U.S. House,5,Michael Masuda,Democratic,641,130,511
+Mono,13,U.S. House,5,Tom McClintock,Republican,131,25,106
+Mono,13,U.S. House,5,Michael Masuda,Democratic,310,27,283
+Mono,01,State Assembly,8,David Jariustokaeutulelei Tangipa,Republican,218,65,153
+Mono,03,State Assembly,8,David Jariustokaeutulelei Tangipa,Republican,186,38,148
+Mono,04,State Assembly,8,David Jariustokaeutulelei Tangipa,Republican,332,66,266
+Mono,05,State Assembly,8,David Jariustokaeutulelei Tangipa,Republican,142,47,95
+Mono,06,State Assembly,8,David Jariustokaeutulelei Tangipa,Republican,81,1,80
+Mono,07,State Assembly,8,David Jariustokaeutulelei Tangipa,Republican,310,62,248
+Mono,08,State Assembly,8,David Jariustokaeutulelei Tangipa,Republican,44,13,31
+Mono,09,State Assembly,8,David Jariustokaeutulelei Tangipa,Republican,280,45,235
+Mono,10,State Assembly,8,David Jariustokaeutulelei Tangipa,Republican,238,59,179
+Mono,11,State Assembly,8,David Jariustokaeutulelei Tangipa,Republican,95,1,94
+Mono,12,State Assembly,8,David Jariustokaeutulelei Tangipa,Republican,303,77,226
+Mono,13,State Assembly,8,David Jariustokaeutulelei Tangipa,Republican,194,29,165
+Mono,01,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,162,48,114
+Mono,01,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,111,18,93
+Mono,03,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,139,27,112
+Mono,03,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,99,22,77
+Mono,04,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,246,40,206
+Mono,04,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,168,24,144
+Mono,05,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,106,31,75
+Mono,05,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,146,22,124
+Mono,06,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,60,5,55
+Mono,06,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,132,3,129
+Mono,07,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,243,48,195
+Mono,07,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,265,38,227
+Mono,08,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,19,6,13
+Mono,08,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,73,10,63
+Mono,09,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,180,41,139
+Mono,09,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,292,26,266
+Mono,10,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,155,33,122
+Mono,10,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,295,47,248
+Mono,11,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,76,1,75
+Mono,11,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,125,2,123
+Mono,12,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,210,50,160
+Mono,12,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,445,85,360
+Mono,13,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,137,13,124
+Mono,13,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,216,26,190

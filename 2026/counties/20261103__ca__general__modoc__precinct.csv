@@ -1,0 +1,463 @@
+county,precinct,office,district,candidate,party,votes,election_day,provisional,mail
+Modoc,Fort Bidwell,Governor,,Steve Hilton,Republican,48,0,2,46
+Modoc,Fort Bidwell,Governor,,Xavier Becerra,Democratic,28,0,0,28
+Modoc,Fort Bidwell,Lieutenant Governor,,Gloria Romero,Republican,47,0,2,45
+Modoc,Fort Bidwell,Lieutenant Governor,,Fiona Ma,Democratic,27,0,0,27
+Modoc,Fort Bidwell,Secretary of State,,Donald P. (Don) Wagner,Republican,48,0,2,46
+Modoc,Fort Bidwell,Secretary of State,,Shirley N. Weber,Democratic,29,0,0,29
+Modoc,Fort Bidwell,Controller,,Malia M. Cohen,Democratic,29,0,0,29
+Modoc,Fort Bidwell,Controller,,Herb W Morgan,Republican,48,0,2,46
+Modoc,Fort Bidwell,Treasurer,,Jennifer Hawks,Republican,48,0,2,46
+Modoc,Fort Bidwell,Treasurer,,Eleni Kounalakis,Democratic,28,0,0,28
+Modoc,Fort Bidwell,Attorney General,,Rob Bonta,Democratic,29,0,0,29
+Modoc,Fort Bidwell,Attorney General,,Michael E. Gates,Republican,47,0,2,45
+Modoc,Fort Bidwell,Insurance Commissioner,,Jane Kim,Democratic,34,0,0,34
+Modoc,Fort Bidwell,Insurance Commissioner,,Ben Allen,Democratic,26,0,0,26
+Modoc,Fort Bidwell,Board of Equalization,1,Shannon Grove,Republican,48,0,2,46
+Modoc,Fort Bidwell,Board of Equalization,1,Nelson Esparza,Democratic,26,0,0,26
+Modoc,Fort Bidwell,U.S. House,2,Jared Huffman,Democratic,28,0,0,28
+Modoc,Fort Bidwell,U.S. House,2,Robin Littau,Republican,46,0,1,45
+Modoc,Fort Bidwell,State Assembly,1,Heather Hadwick,Republican,55,0,2,53
+Modoc,Fort Bidwell,State Assembly,1,Dianna Margaret James,Democratic,19,0,0,19
+Modoc,Fort Bidwell,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,40,0,0,40
+Modoc,Fort Bidwell,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,20,0,0,20
+Modoc,Lake City,Governor,,Steve Hilton,Republican,69,0,4,65
+Modoc,Lake City,Governor,,Xavier Becerra,Democratic,26,0,0,26
+Modoc,Lake City,Lieutenant Governor,,Gloria Romero,Republican,66,0,4,62
+Modoc,Lake City,Lieutenant Governor,,Fiona Ma,Democratic,29,0,0,29
+Modoc,Lake City,Secretary of State,,Donald P. (Don) Wagner,Republican,66,0,4,62
+Modoc,Lake City,Secretary of State,,Shirley N. Weber,Democratic,27,0,0,27
+Modoc,Lake City,Controller,,Malia M. Cohen,Democratic,32,0,0,32
+Modoc,Lake City,Controller,,Herb W Morgan,Republican,61,0,4,57
+Modoc,Lake City,Treasurer,,Jennifer Hawks,Republican,66,0,4,62
+Modoc,Lake City,Treasurer,,Eleni Kounalakis,Democratic,28,0,0,28
+Modoc,Lake City,Attorney General,,Rob Bonta,Democratic,24,0,0,24
+Modoc,Lake City,Attorney General,,Michael E. Gates,Republican,70,0,4,66
+Modoc,Lake City,Insurance Commissioner,,Jane Kim,Democratic,39,0,1,38
+Modoc,Lake City,Insurance Commissioner,,Ben Allen,Democratic,35,0,2,33
+Modoc,Lake City,Board of Equalization,1,Shannon Grove,Republican,67,0,4,63
+Modoc,Lake City,Board of Equalization,1,Nelson Esparza,Democratic,25,0,0,25
+Modoc,Lake City,U.S. House,2,Jared Huffman,Democratic,28,0,0,28
+Modoc,Lake City,U.S. House,2,Robin Littau,Republican,66,0,4,62
+Modoc,Lake City,State Assembly,1,Heather Hadwick,Republican,72,0,4,68
+Modoc,Lake City,State Assembly,1,Dianna Margaret James,Democratic,23,0,0,23
+Modoc,Lake City,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,53,0,4,49
+Modoc,Lake City,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,25,0,0,25
+Modoc,Cedarville,Governor,,Steve Hilton,Republican,178,32,0,146
+Modoc,Cedarville,Governor,,Xavier Becerra,Democratic,105,5,0,100
+Modoc,Cedarville,Lieutenant Governor,,Gloria Romero,Republican,170,32,0,138
+Modoc,Cedarville,Lieutenant Governor,,Fiona Ma,Democratic,104,5,0,99
+Modoc,Cedarville,Secretary of State,,Donald P. (Don) Wagner,Republican,174,33,0,141
+Modoc,Cedarville,Secretary of State,,Shirley N. Weber,Democratic,104,4,0,100
+Modoc,Cedarville,Controller,,Malia M. Cohen,Democratic,103,5,0,98
+Modoc,Cedarville,Controller,,Herb W Morgan,Republican,174,31,0,143
+Modoc,Cedarville,Treasurer,,Jennifer Hawks,Republican,176,32,0,144
+Modoc,Cedarville,Treasurer,,Eleni Kounalakis,Democratic,102,5,0,97
+Modoc,Cedarville,Attorney General,,Rob Bonta,Democratic,99,5,0,94
+Modoc,Cedarville,Attorney General,,Michael E. Gates,Republican,181,32,0,149
+Modoc,Cedarville,Insurance Commissioner,,Jane Kim,Democratic,102,13,0,89
+Modoc,Cedarville,Insurance Commissioner,,Ben Allen,Democratic,109,18,0,91
+Modoc,Cedarville,Board of Equalization,1,Shannon Grove,Republican,181,30,0,151
+Modoc,Cedarville,Board of Equalization,1,Nelson Esparza,Democratic,95,6,0,89
+Modoc,Cedarville,U.S. House,2,Jared Huffman,Democratic,108,4,0,104
+Modoc,Cedarville,U.S. House,2,Robin Littau,Republican,173,33,0,140
+Modoc,Cedarville,State Assembly,1,Heather Hadwick,Republican,212,33,0,179
+Modoc,Cedarville,State Assembly,1,Dianna Margaret James,Democratic,69,4,0,65
+Modoc,Cedarville,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,131,28,0,103
+Modoc,Cedarville,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,90,6,0,84
+Modoc,Eagleville,Governor,,Steve Hilton,Republican,43,0,0,43
+Modoc,Eagleville,Governor,,Xavier Becerra,Democratic,21,0,0,21
+Modoc,Eagleville,Lieutenant Governor,,Gloria Romero,Republican,36,0,0,36
+Modoc,Eagleville,Lieutenant Governor,,Fiona Ma,Democratic,25,0,0,25
+Modoc,Eagleville,Secretary of State,,Donald P. (Don) Wagner,Republican,40,0,0,40
+Modoc,Eagleville,Secretary of State,,Shirley N. Weber,Democratic,22,0,0,22
+Modoc,Eagleville,Controller,,Malia M. Cohen,Democratic,20,0,0,20
+Modoc,Eagleville,Controller,,Herb W Morgan,Republican,43,0,0,43
+Modoc,Eagleville,Treasurer,,Jennifer Hawks,Republican,42,0,0,42
+Modoc,Eagleville,Treasurer,,Eleni Kounalakis,Democratic,22,0,0,22
+Modoc,Eagleville,Attorney General,,Rob Bonta,Democratic,22,0,0,22
+Modoc,Eagleville,Attorney General,,Michael E. Gates,Republican,42,0,0,42
+Modoc,Eagleville,Insurance Commissioner,,Jane Kim,Democratic,22,0,0,22
+Modoc,Eagleville,Insurance Commissioner,,Ben Allen,Democratic,18,0,0,18
+Modoc,Eagleville,Board of Equalization,1,Shannon Grove,Republican,41,0,0,41
+Modoc,Eagleville,Board of Equalization,1,Nelson Esparza,Democratic,21,0,0,21
+Modoc,Eagleville,U.S. House,2,Jared Huffman,Democratic,21,0,0,21
+Modoc,Eagleville,U.S. House,2,Robin Littau,Republican,42,0,0,42
+Modoc,Eagleville,State Assembly,1,Heather Hadwick,Republican,47,0,0,47
+Modoc,Eagleville,State Assembly,1,Dianna Margaret James,Democratic,17,0,0,17
+Modoc,Eagleville,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,32,0,0,32
+Modoc,Eagleville,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,21,0,0,21
+Modoc,Dry Creek,Governor,,Steve Hilton,Republican,90,0,0,90
+Modoc,Dry Creek,Governor,,Xavier Becerra,Democratic,25,0,0,25
+Modoc,Dry Creek,Lieutenant Governor,,Gloria Romero,Republican,84,0,0,84
+Modoc,Dry Creek,Lieutenant Governor,,Fiona Ma,Democratic,29,0,0,29
+Modoc,Dry Creek,Secretary of State,,Donald P. (Don) Wagner,Republican,88,0,0,88
+Modoc,Dry Creek,Secretary of State,,Shirley N. Weber,Democratic,27,0,0,27
+Modoc,Dry Creek,Controller,,Malia M. Cohen,Democratic,27,0,0,27
+Modoc,Dry Creek,Controller,,Herb W Morgan,Republican,88,0,0,88
+Modoc,Dry Creek,Treasurer,,Jennifer Hawks,Republican,90,0,0,90
+Modoc,Dry Creek,Treasurer,,Eleni Kounalakis,Democratic,25,0,0,25
+Modoc,Dry Creek,Attorney General,,Rob Bonta,Democratic,25,0,0,25
+Modoc,Dry Creek,Attorney General,,Michael E. Gates,Republican,90,0,0,90
+Modoc,Dry Creek,Insurance Commissioner,,Jane Kim,Democratic,33,0,0,33
+Modoc,Dry Creek,Insurance Commissioner,,Ben Allen,Democratic,35,0,0,35
+Modoc,Dry Creek,Board of Equalization,1,Shannon Grove,Republican,89,0,0,89
+Modoc,Dry Creek,Board of Equalization,1,Nelson Esparza,Democratic,26,0,0,26
+Modoc,Dry Creek,U.S. House,2,Jared Huffman,Democratic,24,0,0,24
+Modoc,Dry Creek,U.S. House,2,Robin Littau,Republican,90,0,0,90
+Modoc,Dry Creek,State Assembly,1,Heather Hadwick,Republican,91,0,0,91
+Modoc,Dry Creek,State Assembly,1,Dianna Margaret James,Democratic,19,0,0,19
+Modoc,Dry Creek,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,77,0,0,77
+Modoc,Dry Creek,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,22,0,0,22
+Modoc,Willow Ranch - Stateline,Governor,,Steve Hilton,Republican,42,0,0,42
+Modoc,Willow Ranch - Stateline,Governor,,Xavier Becerra,Democratic,25,0,0,25
+Modoc,Willow Ranch - Stateline,Lieutenant Governor,,Gloria Romero,Republican,41,0,0,41
+Modoc,Willow Ranch - Stateline,Lieutenant Governor,,Fiona Ma,Democratic,23,0,0,23
+Modoc,Willow Ranch - Stateline,Secretary of State,,Donald P. (Don) Wagner,Republican,40,0,0,40
+Modoc,Willow Ranch - Stateline,Secretary of State,,Shirley N. Weber,Democratic,26,0,0,26
+Modoc,Willow Ranch - Stateline,Controller,,Malia M. Cohen,Democratic,28,0,0,28
+Modoc,Willow Ranch - Stateline,Controller,,Herb W Morgan,Republican,38,0,0,38
+Modoc,Willow Ranch - Stateline,Treasurer,,Jennifer Hawks,Republican,40,0,0,40
+Modoc,Willow Ranch - Stateline,Treasurer,,Eleni Kounalakis,Democratic,24,0,0,24
+Modoc,Willow Ranch - Stateline,Attorney General,,Rob Bonta,Democratic,23,0,0,23
+Modoc,Willow Ranch - Stateline,Attorney General,,Michael E. Gates,Republican,41,0,0,41
+Modoc,Willow Ranch - Stateline,Insurance Commissioner,,Jane Kim,Democratic,38,0,0,38
+Modoc,Willow Ranch - Stateline,Insurance Commissioner,,Ben Allen,Democratic,11,0,0,11
+Modoc,Willow Ranch - Stateline,Board of Equalization,1,Shannon Grove,Republican,40,0,0,40
+Modoc,Willow Ranch - Stateline,Board of Equalization,1,Nelson Esparza,Democratic,25,0,0,25
+Modoc,Willow Ranch - Stateline,U.S. House,2,Jared Huffman,Democratic,26,0,0,26
+Modoc,Willow Ranch - Stateline,U.S. House,2,Robin Littau,Republican,39,0,0,39
+Modoc,Willow Ranch - Stateline,State Assembly,1,Heather Hadwick,Republican,45,0,0,45
+Modoc,Willow Ranch - Stateline,State Assembly,1,Dianna Margaret James,Democratic,21,0,0,21
+Modoc,Willow Ranch - Stateline,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,26,0,0,26
+Modoc,Willow Ranch - Stateline,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,24,0,0,24
+Modoc,Davis Creek,Governor,,Steve Hilton,Republican,39,0,0,39
+Modoc,Davis Creek,Governor,,Xavier Becerra,Democratic,10,0,0,10
+Modoc,Davis Creek,Lieutenant Governor,,Gloria Romero,Republican,38,0,0,38
+Modoc,Davis Creek,Lieutenant Governor,,Fiona Ma,Democratic,11,0,0,11
+Modoc,Davis Creek,Secretary of State,,Donald P. (Don) Wagner,Republican,37,0,0,37
+Modoc,Davis Creek,Secretary of State,,Shirley N. Weber,Democratic,12,0,0,12
+Modoc,Davis Creek,Controller,,Malia M. Cohen,Democratic,11,0,0,11
+Modoc,Davis Creek,Controller,,Herb W Morgan,Republican,38,0,0,38
+Modoc,Davis Creek,Treasurer,,Jennifer Hawks,Republican,38,0,0,38
+Modoc,Davis Creek,Treasurer,,Eleni Kounalakis,Democratic,10,0,0,10
+Modoc,Davis Creek,Attorney General,,Rob Bonta,Democratic,10,0,0,10
+Modoc,Davis Creek,Attorney General,,Michael E. Gates,Republican,37,0,0,37
+Modoc,Davis Creek,Insurance Commissioner,,Jane Kim,Democratic,21,0,0,21
+Modoc,Davis Creek,Insurance Commissioner,,Ben Allen,Democratic,14,0,0,14
+Modoc,Davis Creek,Board of Equalization,1,Shannon Grove,Republican,37,0,0,37
+Modoc,Davis Creek,Board of Equalization,1,Nelson Esparza,Democratic,10,0,0,10
+Modoc,Davis Creek,U.S. House,2,Jared Huffman,Democratic,12,0,0,12
+Modoc,Davis Creek,U.S. House,2,Robin Littau,Republican,36,0,0,36
+Modoc,Davis Creek,State Assembly,1,Heather Hadwick,Republican,35,0,0,35
+Modoc,Davis Creek,State Assembly,1,Dianna Margaret James,Democratic,13,0,0,13
+Modoc,Davis Creek,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,27,0,0,27
+Modoc,Davis Creek,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,13,0,0,13
+Modoc,North Fork,Governor,,Steve Hilton,Republican,286,20,2,264
+Modoc,North Fork,Governor,,Xavier Becerra,Democratic,77,1,1,75
+Modoc,North Fork,Lieutenant Governor,,Gloria Romero,Republican,268,18,2,248
+Modoc,North Fork,Lieutenant Governor,,Fiona Ma,Democratic,81,2,1,78
+Modoc,North Fork,Secretary of State,,Donald P. (Don) Wagner,Republican,275,19,2,254
+Modoc,North Fork,Secretary of State,,Shirley N. Weber,Democratic,81,1,1,79
+Modoc,North Fork,Controller,,Malia M. Cohen,Democratic,77,2,1,74
+Modoc,North Fork,Controller,,Herb W Morgan,Republican,280,19,1,260
+Modoc,North Fork,Treasurer,,Jennifer Hawks,Republican,279,20,2,257
+Modoc,North Fork,Treasurer,,Eleni Kounalakis,Democratic,74,1,1,72
+Modoc,North Fork,Attorney General,,Rob Bonta,Democratic,77,1,0,76
+Modoc,North Fork,Attorney General,,Michael E. Gates,Republican,284,20,3,261
+Modoc,North Fork,Insurance Commissioner,,Jane Kim,Democratic,117,5,1,111
+Modoc,North Fork,Insurance Commissioner,,Ben Allen,Democratic,111,6,2,103
+Modoc,North Fork,Board of Equalization,1,Shannon Grove,Republican,281,19,2,260
+Modoc,North Fork,Board of Equalization,1,Nelson Esparza,Democratic,71,1,1,69
+Modoc,North Fork,U.S. House,2,Jared Huffman,Democratic,82,2,1,79
+Modoc,North Fork,U.S. House,2,Robin Littau,Republican,274,19,2,253
+Modoc,North Fork,State Assembly,1,Heather Hadwick,Republican,291,21,2,268
+Modoc,North Fork,State Assembly,1,Dianna Margaret James,Democratic,64,0,1,63
+Modoc,North Fork,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,204,9,3,192
+Modoc,North Fork,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,87,8,0,79
+Modoc,Alturas B,Governor,,Steve Hilton,Republican,150,22,0,128
+Modoc,Alturas B,Governor,,Xavier Becerra,Democratic,42,1,0,41
+Modoc,Alturas B,Lieutenant Governor,,Gloria Romero,Republican,143,21,0,122
+Modoc,Alturas B,Lieutenant Governor,,Fiona Ma,Democratic,44,1,0,43
+Modoc,Alturas B,Secretary of State,,Donald P. (Don) Wagner,Republican,140,22,0,118
+Modoc,Alturas B,Secretary of State,,Shirley N. Weber,Democratic,47,1,0,46
+Modoc,Alturas B,Controller,,Malia M. Cohen,Democratic,49,1,0,48
+Modoc,Alturas B,Controller,,Herb W Morgan,Republican,140,22,0,118
+Modoc,Alturas B,Treasurer,,Jennifer Hawks,Republican,145,22,0,123
+Modoc,Alturas B,Treasurer,,Eleni Kounalakis,Democratic,41,1,0,40
+Modoc,Alturas B,Attorney General,,Rob Bonta,Democratic,40,1,0,39
+Modoc,Alturas B,Attorney General,,Michael E. Gates,Republican,146,22,0,124
+Modoc,Alturas B,Insurance Commissioner,,Jane Kim,Democratic,60,5,0,55
+Modoc,Alturas B,Insurance Commissioner,,Ben Allen,Democratic,76,9,0,67
+Modoc,Alturas B,Board of Equalization,1,Shannon Grove,Republican,139,22,0,117
+Modoc,Alturas B,Board of Equalization,1,Nelson Esparza,Democratic,46,1,0,45
+Modoc,Alturas B,U.S. House,2,Jared Huffman,Democratic,52,1,0,51
+Modoc,Alturas B,U.S. House,2,Robin Littau,Republican,134,22,0,112
+Modoc,Alturas B,State Assembly,1,Heather Hadwick,Republican,146,22,0,124
+Modoc,Alturas B,State Assembly,1,Dianna Margaret James,Democratic,41,1,0,40
+Modoc,Alturas B,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,109,14,0,95
+Modoc,Alturas B,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,58,5,0,53
+Modoc,Alturas C,Governor,,Steve Hilton,Republican,165,11,4,150
+Modoc,Alturas C,Governor,,Xavier Becerra,Democratic,89,1,1,87
+Modoc,Alturas C,Lieutenant Governor,,Gloria Romero,Republican,159,10,3,146
+Modoc,Alturas C,Lieutenant Governor,,Fiona Ma,Democratic,88,2,1,85
+Modoc,Alturas C,Secretary of State,,Donald P. (Don) Wagner,Republican,163,10,4,149
+Modoc,Alturas C,Secretary of State,,Shirley N. Weber,Democratic,93,2,1,90
+Modoc,Alturas C,Controller,,Malia M. Cohen,Democratic,99,2,1,96
+Modoc,Alturas C,Controller,,Herb W Morgan,Republican,155,9,4,142
+Modoc,Alturas C,Treasurer,,Jennifer Hawks,Republican,167,11,4,152
+Modoc,Alturas C,Treasurer,,Eleni Kounalakis,Democratic,86,1,1,84
+Modoc,Alturas C,Attorney General,,Rob Bonta,Democratic,83,1,1,81
+Modoc,Alturas C,Attorney General,,Michael E. Gates,Republican,169,11,4,154
+Modoc,Alturas C,Insurance Commissioner,,Jane Kim,Democratic,101,6,2,93
+Modoc,Alturas C,Insurance Commissioner,,Ben Allen,Democratic,92,2,2,88
+Modoc,Alturas C,Board of Equalization,1,Shannon Grove,Republican,170,11,4,155
+Modoc,Alturas C,Board of Equalization,1,Nelson Esparza,Democratic,85,1,1,83
+Modoc,Alturas C,U.S. House,2,Jared Huffman,Democratic,95,1,1,93
+Modoc,Alturas C,U.S. House,2,Robin Littau,Republican,160,11,4,145
+Modoc,Alturas C,State Assembly,1,Heather Hadwick,Republican,186,10,4,172
+Modoc,Alturas C,State Assembly,1,Dianna Margaret James,Democratic,69,2,1,66
+Modoc,Alturas C,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,131,7,2,122
+Modoc,Alturas C,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,83,2,2,79
+Modoc,Alturas D,Governor,,Steve Hilton,Republican,266,24,4,238
+Modoc,Alturas D,Governor,,Xavier Becerra,Democratic,133,11,3,119
+Modoc,Alturas D,Lieutenant Governor,,Gloria Romero,Republican,239,20,3,216
+Modoc,Alturas D,Lieutenant Governor,,Fiona Ma,Democratic,142,10,3,129
+Modoc,Alturas D,Secretary of State,,Donald P. (Don) Wagner,Republican,244,24,4,216
+Modoc,Alturas D,Secretary of State,,Shirley N. Weber,Democratic,151,11,2,138
+Modoc,Alturas D,Controller,,Malia M. Cohen,Democratic,154,9,3,142
+Modoc,Alturas D,Controller,,Herb W Morgan,Republican,236,25,4,207
+Modoc,Alturas D,Treasurer,,Jennifer Hawks,Republican,250,24,4,222
+Modoc,Alturas D,Treasurer,,Eleni Kounalakis,Democratic,145,11,3,131
+Modoc,Alturas D,Attorney General,,Rob Bonta,Democratic,138,11,3,124
+Modoc,Alturas D,Attorney General,,Michael E. Gates,Republican,254,24,4,226
+Modoc,Alturas D,Insurance Commissioner,,Jane Kim,Democratic,165,15,6,144
+Modoc,Alturas D,Insurance Commissioner,,Ben Allen,Democratic,131,7,0,124
+Modoc,Alturas D,Board of Equalization,1,Shannon Grove,Republican,256,28,4,224
+Modoc,Alturas D,Board of Equalization,1,Nelson Esparza,Democratic,133,7,3,123
+Modoc,Alturas D,U.S. House,2,Jared Huffman,Democratic,154,9,3,142
+Modoc,Alturas D,U.S. House,2,Robin Littau,Republican,238,26,4,208
+Modoc,Alturas D,State Assembly,1,Heather Hadwick,Republican,279,29,5,245
+Modoc,Alturas D,State Assembly,1,Dianna Margaret James,Democratic,115,5,1,109
+Modoc,Alturas D,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,181,14,4,163
+Modoc,Alturas D,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,147,13,2,132
+Modoc,Parker Creek,Governor,,Steve Hilton,Republican,81,0,0,81
+Modoc,Parker Creek,Governor,,Xavier Becerra,Democratic,12,0,0,12
+Modoc,Parker Creek,Lieutenant Governor,,Gloria Romero,Republican,73,0,0,73
+Modoc,Parker Creek,Lieutenant Governor,,Fiona Ma,Democratic,13,0,0,13
+Modoc,Parker Creek,Secretary of State,,Donald P. (Don) Wagner,Republican,76,0,0,76
+Modoc,Parker Creek,Secretary of State,,Shirley N. Weber,Democratic,16,0,0,16
+Modoc,Parker Creek,Controller,,Malia M. Cohen,Democratic,15,0,0,15
+Modoc,Parker Creek,Controller,,Herb W Morgan,Republican,75,0,0,75
+Modoc,Parker Creek,Treasurer,,Jennifer Hawks,Republican,79,0,0,79
+Modoc,Parker Creek,Treasurer,,Eleni Kounalakis,Democratic,12,0,0,12
+Modoc,Parker Creek,Attorney General,,Rob Bonta,Democratic,14,0,0,14
+Modoc,Parker Creek,Attorney General,,Michael E. Gates,Republican,78,0,0,78
+Modoc,Parker Creek,Insurance Commissioner,,Jane Kim,Democratic,18,0,0,18
+Modoc,Parker Creek,Insurance Commissioner,,Ben Allen,Democratic,35,0,0,35
+Modoc,Parker Creek,Board of Equalization,1,Shannon Grove,Republican,80,0,0,80
+Modoc,Parker Creek,Board of Equalization,1,Nelson Esparza,Democratic,10,0,0,10
+Modoc,Parker Creek,U.S. House,2,Jared Huffman,Democratic,16,0,0,16
+Modoc,Parker Creek,U.S. House,2,Robin Littau,Republican,76,0,0,76
+Modoc,Parker Creek,State Assembly,1,Heather Hadwick,Republican,80,0,0,80
+Modoc,Parker Creek,State Assembly,1,Dianna Margaret James,Democratic,11,0,0,11
+Modoc,Parker Creek,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,51,0,0,51
+Modoc,Parker Creek,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,24,0,0,24
+Modoc,South Fork,Governor,,Steve Hilton,Republican,52,0,0,52
+Modoc,South Fork,Governor,,Xavier Becerra,Democratic,8,0,0,8
+Modoc,South Fork,Lieutenant Governor,,Gloria Romero,Republican,45,0,0,45
+Modoc,South Fork,Lieutenant Governor,,Fiona Ma,Democratic,15,0,0,15
+Modoc,South Fork,Secretary of State,,Donald P. (Don) Wagner,Republican,48,0,0,48
+Modoc,South Fork,Secretary of State,,Shirley N. Weber,Democratic,11,0,0,11
+Modoc,South Fork,Controller,,Malia M. Cohen,Democratic,11,0,0,11
+Modoc,South Fork,Controller,,Herb W Morgan,Republican,48,0,0,48
+Modoc,South Fork,Treasurer,,Jennifer Hawks,Republican,49,0,0,49
+Modoc,South Fork,Treasurer,,Eleni Kounalakis,Democratic,9,0,0,9
+Modoc,South Fork,Attorney General,,Rob Bonta,Democratic,11,0,0,11
+Modoc,South Fork,Attorney General,,Michael E. Gates,Republican,48,0,0,48
+Modoc,South Fork,Insurance Commissioner,,Jane Kim,Democratic,17,0,0,17
+Modoc,South Fork,Insurance Commissioner,,Ben Allen,Democratic,27,0,0,27
+Modoc,South Fork,Board of Equalization,1,Shannon Grove,Republican,49,0,0,49
+Modoc,South Fork,Board of Equalization,1,Nelson Esparza,Democratic,8,0,0,8
+Modoc,South Fork,U.S. House,2,Jared Huffman,Democratic,13,0,0,13
+Modoc,South Fork,U.S. House,2,Robin Littau,Republican,45,0,0,45
+Modoc,South Fork,State Assembly,1,Heather Hadwick,Republican,53,0,0,53
+Modoc,South Fork,State Assembly,1,Dianna Margaret James,Democratic,7,0,0,7
+Modoc,South Fork,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,34,0,0,34
+Modoc,South Fork,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,15,0,0,15
+Modoc,Hot Springs,Governor,,Steve Hilton,Republican,177,14,1,162
+Modoc,Hot Springs,Governor,,Xavier Becerra,Democratic,38,0,0,38
+Modoc,Hot Springs,Lieutenant Governor,,Gloria Romero,Republican,166,12,0,154
+Modoc,Hot Springs,Lieutenant Governor,,Fiona Ma,Democratic,39,0,1,38
+Modoc,Hot Springs,Secretary of State,,Donald P. (Don) Wagner,Republican,172,14,0,158
+Modoc,Hot Springs,Secretary of State,,Shirley N. Weber,Democratic,38,0,0,38
+Modoc,Hot Springs,Controller,,Malia M. Cohen,Democratic,41,0,0,41
+Modoc,Hot Springs,Controller,,Herb W Morgan,Republican,171,13,1,157
+Modoc,Hot Springs,Treasurer,,Jennifer Hawks,Republican,175,14,0,161
+Modoc,Hot Springs,Treasurer,,Eleni Kounalakis,Democratic,37,0,1,36
+Modoc,Hot Springs,Attorney General,,Rob Bonta,Democratic,39,0,1,38
+Modoc,Hot Springs,Attorney General,,Michael E. Gates,Republican,174,14,0,160
+Modoc,Hot Springs,Insurance Commissioner,,Jane Kim,Democratic,84,1,1,82
+Modoc,Hot Springs,Insurance Commissioner,,Ben Allen,Democratic,65,5,0,60
+Modoc,Hot Springs,Board of Equalization,1,Shannon Grove,Republican,175,14,1,160
+Modoc,Hot Springs,Board of Equalization,1,Nelson Esparza,Democratic,34,0,0,34
+Modoc,Hot Springs,U.S. House,2,Jared Huffman,Democratic,43,1,0,42
+Modoc,Hot Springs,U.S. House,2,Robin Littau,Republican,162,13,1,148
+Modoc,Hot Springs,State Assembly,1,Heather Hadwick,Republican,178,13,0,165
+Modoc,Hot Springs,State Assembly,1,Dianna Margaret James,Democratic,29,0,0,29
+Modoc,Hot Springs,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,119,8,0,111
+Modoc,Hot Springs,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,57,3,1,53
+Modoc,Cal Pines A,Governor,,Steve Hilton,Republican,120,17,1,102
+Modoc,Cal Pines A,Governor,,Xavier Becerra,Democratic,53,9,0,44
+Modoc,Cal Pines A,Lieutenant Governor,,Gloria Romero,Republican,107,14,1,92
+Modoc,Cal Pines A,Lieutenant Governor,,Fiona Ma,Democratic,59,11,0,48
+Modoc,Cal Pines A,Secretary of State,,Donald P. (Don) Wagner,Republican,114,15,1,98
+Modoc,Cal Pines A,Secretary of State,,Shirley N. Weber,Democratic,58,11,0,47
+Modoc,Cal Pines A,Controller,,Malia M. Cohen,Democratic,58,11,0,47
+Modoc,Cal Pines A,Controller,,Herb W Morgan,Republican,115,15,1,99
+Modoc,Cal Pines A,Treasurer,,Jennifer Hawks,Republican,115,15,1,99
+Modoc,Cal Pines A,Treasurer,,Eleni Kounalakis,Democratic,52,10,0,42
+Modoc,Cal Pines A,Attorney General,,Rob Bonta,Democratic,50,9,0,41
+Modoc,Cal Pines A,Attorney General,,Michael E. Gates,Republican,120,16,1,103
+Modoc,Cal Pines A,Insurance Commissioner,,Jane Kim,Democratic,73,15,1,57
+Modoc,Cal Pines A,Insurance Commissioner,,Ben Allen,Democratic,57,9,0,48
+Modoc,Cal Pines A,Board of Equalization,1,Shannon Grove,Republican,118,14,1,103
+Modoc,Cal Pines A,Board of Equalization,1,Nelson Esparza,Democratic,52,11,0,41
+Modoc,Cal Pines A,U.S. House,2,Jared Huffman,Democratic,59,10,0,49
+Modoc,Cal Pines A,U.S. House,2,Robin Littau,Republican,109,15,1,93
+Modoc,Cal Pines A,State Assembly,1,Heather Hadwick,Republican,131,16,1,114
+Modoc,Cal Pines A,State Assembly,1,Dianna Margaret James,Democratic,39,9,0,30
+Modoc,Cal Pines A,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,85,16,1,68
+Modoc,Cal Pines A,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,51,7,0,44
+Modoc,Canby,Governor,,Steve Hilton,Republican,68,0,2,66
+Modoc,Canby,Governor,,Xavier Becerra,Democratic,30,0,0,30
+Modoc,Canby,Lieutenant Governor,,Gloria Romero,Republican,59,0,1,58
+Modoc,Canby,Lieutenant Governor,,Fiona Ma,Democratic,32,0,0,32
+Modoc,Canby,Secretary of State,,Donald P. (Don) Wagner,Republican,63,0,2,61
+Modoc,Canby,Secretary of State,,Shirley N. Weber,Democratic,34,0,0,34
+Modoc,Canby,Controller,,Malia M. Cohen,Democratic,33,0,0,33
+Modoc,Canby,Controller,,Herb W Morgan,Republican,62,0,2,60
+Modoc,Canby,Treasurer,,Jennifer Hawks,Republican,63,0,2,61
+Modoc,Canby,Treasurer,,Eleni Kounalakis,Democratic,33,0,0,33
+Modoc,Canby,Attorney General,,Rob Bonta,Democratic,32,0,0,32
+Modoc,Canby,Attorney General,,Michael E. Gates,Republican,64,0,2,62
+Modoc,Canby,Insurance Commissioner,,Jane Kim,Democratic,27,0,0,27
+Modoc,Canby,Insurance Commissioner,,Ben Allen,Democratic,29,0,0,29
+Modoc,Canby,Board of Equalization,1,Shannon Grove,Republican,62,0,1,61
+Modoc,Canby,Board of Equalization,1,Nelson Esparza,Democratic,33,0,0,33
+Modoc,Canby,U.S. House,2,Jared Huffman,Democratic,33,0,0,33
+Modoc,Canby,U.S. House,2,Robin Littau,Republican,62,0,1,61
+Modoc,Canby,State Assembly,1,Heather Hadwick,Republican,64,0,2,62
+Modoc,Canby,State Assembly,1,Dianna Margaret James,Democratic,30,0,0,30
+Modoc,Canby,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,39,0,0,39
+Modoc,Canby,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,31,0,0,31
+Modoc,Cal Pines B,Governor,,Steve Hilton,Republican,20,4,0,16
+Modoc,Cal Pines B,Governor,,Xavier Becerra,Democratic,16,0,0,16
+Modoc,Cal Pines B,Lieutenant Governor,,Gloria Romero,Republican,20,4,0,16
+Modoc,Cal Pines B,Lieutenant Governor,,Fiona Ma,Democratic,11,0,0,11
+Modoc,Cal Pines B,Secretary of State,,Donald P. (Don) Wagner,Republican,20,4,0,16
+Modoc,Cal Pines B,Secretary of State,,Shirley N. Weber,Democratic,13,0,0,13
+Modoc,Cal Pines B,Controller,,Malia M. Cohen,Democratic,12,0,0,12
+Modoc,Cal Pines B,Controller,,Herb W Morgan,Republican,21,4,0,17
+Modoc,Cal Pines B,Treasurer,,Jennifer Hawks,Republican,20,4,0,16
+Modoc,Cal Pines B,Treasurer,,Eleni Kounalakis,Democratic,13,0,0,13
+Modoc,Cal Pines B,Attorney General,,Rob Bonta,Democratic,16,0,0,16
+Modoc,Cal Pines B,Attorney General,,Michael E. Gates,Republican,20,4,0,16
+Modoc,Cal Pines B,Insurance Commissioner,,Jane Kim,Democratic,22,0,0,22
+Modoc,Cal Pines B,Insurance Commissioner,,Ben Allen,Democratic,4,2,0,2
+Modoc,Cal Pines B,Board of Equalization,1,Shannon Grove,Republican,21,4,0,17
+Modoc,Cal Pines B,Board of Equalization,1,Nelson Esparza,Democratic,15,0,0,15
+Modoc,Cal Pines B,U.S. House,2,Jared Huffman,Democratic,16,0,0,16
+Modoc,Cal Pines B,U.S. House,2,Robin Littau,Republican,20,4,0,16
+Modoc,Cal Pines B,State Assembly,1,Heather Hadwick,Republican,22,4,0,18
+Modoc,Cal Pines B,State Assembly,1,Dianna Margaret James,Democratic,13,0,0,13
+Modoc,Cal Pines B,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,21,3,0,18
+Modoc,Cal Pines B,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,7,1,0,6
+Modoc,Adin,Governor,,Steve Hilton,Republican,126,0,2,124
+Modoc,Adin,Governor,,Xavier Becerra,Democratic,25,0,0,25
+Modoc,Adin,Lieutenant Governor,,Gloria Romero,Republican,121,0,2,119
+Modoc,Adin,Lieutenant Governor,,Fiona Ma,Democratic,25,0,0,25
+Modoc,Adin,Secretary of State,,Donald P. (Don) Wagner,Republican,120,0,2,118
+Modoc,Adin,Secretary of State,,Shirley N. Weber,Democratic,27,0,0,27
+Modoc,Adin,Controller,,Malia M. Cohen,Democratic,27,0,0,27
+Modoc,Adin,Controller,,Herb W Morgan,Republican,119,0,2,117
+Modoc,Adin,Treasurer,,Jennifer Hawks,Republican,120,0,2,118
+Modoc,Adin,Treasurer,,Eleni Kounalakis,Democratic,24,0,0,24
+Modoc,Adin,Attorney General,,Rob Bonta,Democratic,26,0,0,26
+Modoc,Adin,Attorney General,,Michael E. Gates,Republican,120,0,2,118
+Modoc,Adin,Insurance Commissioner,,Jane Kim,Democratic,32,0,2,30
+Modoc,Adin,Insurance Commissioner,,Ben Allen,Democratic,45,0,0,45
+Modoc,Adin,Board of Equalization,1,Shannon Grove,Republican,124,0,2,122
+Modoc,Adin,Board of Equalization,1,Nelson Esparza,Democratic,20,0,0,20
+Modoc,Adin,U.S. House,2,Jared Huffman,Democratic,28,0,0,28
+Modoc,Adin,U.S. House,2,Robin Littau,Republican,119,0,2,117
+Modoc,Adin,State Assembly,1,Heather Hadwick,Republican,129,0,2,127
+Modoc,Adin,State Assembly,1,Dianna Margaret James,Democratic,20,0,0,20
+Modoc,Adin,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,81,0,2,79
+Modoc,Adin,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,27,0,0,27
+Modoc,Lookout,Governor,,Steve Hilton,Republican,123,0,0,123
+Modoc,Lookout,Governor,,Xavier Becerra,Democratic,19,0,0,19
+Modoc,Lookout,Lieutenant Governor,,Gloria Romero,Republican,115,0,0,115
+Modoc,Lookout,Lieutenant Governor,,Fiona Ma,Democratic,25,0,0,25
+Modoc,Lookout,Secretary of State,,Donald P. (Don) Wagner,Republican,115,0,0,115
+Modoc,Lookout,Secretary of State,,Shirley N. Weber,Democratic,26,0,0,26
+Modoc,Lookout,Controller,,Malia M. Cohen,Democratic,27,0,0,27
+Modoc,Lookout,Controller,,Herb W Morgan,Republican,114,0,0,114
+Modoc,Lookout,Treasurer,,Jennifer Hawks,Republican,115,0,0,115
+Modoc,Lookout,Treasurer,,Eleni Kounalakis,Democratic,26,0,0,26
+Modoc,Lookout,Attorney General,,Rob Bonta,Democratic,26,0,0,26
+Modoc,Lookout,Attorney General,,Michael E. Gates,Republican,113,0,0,113
+Modoc,Lookout,Insurance Commissioner,,Jane Kim,Democratic,49,0,0,49
+Modoc,Lookout,Insurance Commissioner,,Ben Allen,Democratic,29,0,0,29
+Modoc,Lookout,Board of Equalization,1,Shannon Grove,Republican,117,0,0,117
+Modoc,Lookout,Board of Equalization,1,Nelson Esparza,Democratic,24,0,0,24
+Modoc,Lookout,U.S. House,2,Jared Huffman,Democratic,26,0,0,26
+Modoc,Lookout,U.S. House,2,Robin Littau,Republican,114,0,0,114
+Modoc,Lookout,State Assembly,1,Heather Hadwick,Republican,113,0,0,113
+Modoc,Lookout,State Assembly,1,Dianna Margaret James,Democratic,25,0,0,25
+Modoc,Lookout,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,81,0,0,81
+Modoc,Lookout,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,32,0,0,32
+Modoc,Little Hot Spring,Governor,,Steve Hilton,Republican,39,0,0,39
+Modoc,Little Hot Spring,Governor,,Xavier Becerra,Democratic,11,0,0,11
+Modoc,Little Hot Spring,Lieutenant Governor,,Gloria Romero,Republican,35,0,0,35
+Modoc,Little Hot Spring,Lieutenant Governor,,Fiona Ma,Democratic,12,0,0,12
+Modoc,Little Hot Spring,Secretary of State,,Donald P. (Don) Wagner,Republican,37,0,0,37
+Modoc,Little Hot Spring,Secretary of State,,Shirley N. Weber,Democratic,12,0,0,12
+Modoc,Little Hot Spring,Controller,,Malia M. Cohen,Democratic,12,0,0,12
+Modoc,Little Hot Spring,Controller,,Herb W Morgan,Republican,37,0,0,37
+Modoc,Little Hot Spring,Treasurer,,Jennifer Hawks,Republican,36,0,0,36
+Modoc,Little Hot Spring,Treasurer,,Eleni Kounalakis,Democratic,12,0,0,12
+Modoc,Little Hot Spring,Attorney General,,Rob Bonta,Democratic,13,0,0,13
+Modoc,Little Hot Spring,Attorney General,,Michael E. Gates,Republican,36,0,0,36
+Modoc,Little Hot Spring,Insurance Commissioner,,Jane Kim,Democratic,12,0,0,12
+Modoc,Little Hot Spring,Insurance Commissioner,,Ben Allen,Democratic,15,0,0,15
+Modoc,Little Hot Spring,Board of Equalization,1,Shannon Grove,Republican,35,0,0,35
+Modoc,Little Hot Spring,Board of Equalization,1,Nelson Esparza,Democratic,12,0,0,12
+Modoc,Little Hot Spring,U.S. House,2,Jared Huffman,Democratic,13,0,0,13
+Modoc,Little Hot Spring,U.S. House,2,Robin Littau,Republican,35,0,0,35
+Modoc,Little Hot Spring,State Assembly,1,Heather Hadwick,Republican,37,0,0,37
+Modoc,Little Hot Spring,State Assembly,1,Dianna Margaret James,Democratic,11,0,0,11
+Modoc,Little Hot Spring,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,30,0,0,30
+Modoc,Little Hot Spring,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,11,0,0,11
+Modoc,Newell,Governor,,Steve Hilton,Republican,182,39,3,140
+Modoc,Newell,Governor,,Xavier Becerra,Democratic,54,4,0,50
+Modoc,Newell,Lieutenant Governor,,Gloria Romero,Republican,174,38,3,133
+Modoc,Newell,Lieutenant Governor,,Fiona Ma,Democratic,58,5,0,53
+Modoc,Newell,Secretary of State,,Donald P. (Don) Wagner,Republican,178,39,3,136
+Modoc,Newell,Secretary of State,,Shirley N. Weber,Democratic,54,4,0,50
+Modoc,Newell,Controller,,Malia M. Cohen,Democratic,54,4,0,50
+Modoc,Newell,Controller,,Herb W Morgan,Republican,179,39,3,137
+Modoc,Newell,Treasurer,,Jennifer Hawks,Republican,180,39,3,138
+Modoc,Newell,Treasurer,,Eleni Kounalakis,Democratic,53,4,0,49
+Modoc,Newell,Attorney General,,Rob Bonta,Democratic,53,3,0,50
+Modoc,Newell,Attorney General,,Michael E. Gates,Republican,180,40,3,137
+Modoc,Newell,Insurance Commissioner,,Jane Kim,Democratic,93,15,2,76
+Modoc,Newell,Insurance Commissioner,,Ben Allen,Democratic,69,15,1,53
+Modoc,Newell,Board of Equalization,1,Shannon Grove,Republican,178,38,3,137
+Modoc,Newell,Board of Equalization,1,Nelson Esparza,Democratic,53,4,0,49
+Modoc,Newell,U.S. House,2,Jared Huffman,Democratic,65,8,0,57
+Modoc,Newell,U.S. House,2,Robin Littau,Republican,166,35,3,128
+Modoc,Newell,State Assembly,1,Heather Hadwick,Republican,186,39,3,144
+Modoc,Newell,State Assembly,1,Dianna Margaret James,Democratic,45,4,0,41
+Modoc,Newell,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,139,26,2,111
+Modoc,Newell,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,60,9,1,50

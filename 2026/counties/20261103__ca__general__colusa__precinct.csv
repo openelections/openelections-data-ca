@@ -1,0 +1,400 @@
+county,precinct,office,district,candidate,party,votes
+Colusa,105,Governor,,Steve Hilton,Republican,320
+Colusa,105,Governor,,Xavier Becerra,Democratic,280
+Colusa,106,Governor,,Steve Hilton,Republican,332
+Colusa,106,Governor,,Xavier Becerra,Democratic,365
+Colusa,202,Governor,,Steve Hilton,Republican,70
+Colusa,202,Governor,,Xavier Becerra,Democratic,21
+Colusa,203,Governor,,Steve Hilton,Republican,120
+Colusa,203,Governor,,Xavier Becerra,Democratic,76
+Colusa,213,Governor,,Steve Hilton,Republican,307
+Colusa,213,Governor,,Xavier Becerra,Democratic,279
+Colusa,214,Governor,,Steve Hilton,Republican,399
+Colusa,214,Governor,,Xavier Becerra,Democratic,219
+Colusa,301,Governor,,Steve Hilton,Republican,139
+Colusa,301,Governor,,Xavier Becerra,Democratic,50
+Colusa,323,Governor,,Steve Hilton,Republican,108
+Colusa,323,Governor,,Xavier Becerra,Democratic,185
+Colusa,324,Governor,,Steve Hilton,Republican,147
+Colusa,324,Governor,,Xavier Becerra,Democratic,302
+Colusa,401,Governor,,Steve Hilton,Republican,334
+Colusa,401,Governor,,Xavier Becerra,Democratic,120
+Colusa,405,Governor,,Steve Hilton,Republican,70
+Colusa,405,Governor,,Xavier Becerra,Democratic,17
+Colusa,406,Governor,,Steve Hilton,Republican,92
+Colusa,406,Governor,,Xavier Becerra,Democratic,35
+Colusa,407,Governor,,Steve Hilton,Republican,35
+Colusa,407,Governor,,Xavier Becerra,Democratic,19
+Colusa,408,Governor,,Steve Hilton,Republican,86
+Colusa,408,Governor,,Xavier Becerra,Democratic,33
+Colusa,427,Governor,,Steve Hilton,Republican,55
+Colusa,427,Governor,,Xavier Becerra,Democratic,236
+Colusa,500,Governor,,Steve Hilton,Republican,329
+Colusa,500,Governor,,Xavier Becerra,Democratic,138
+Colusa,505,Governor,,Steve Hilton,Republican,87
+Colusa,505,Governor,,Xavier Becerra,Democratic,28
+Colusa,512,Governor,,Steve Hilton,Republican,198
+Colusa,512,Governor,,Xavier Becerra,Democratic,191
+Colusa,513,Governor,,Steve Hilton,Republican,231
+Colusa,513,Governor,,Xavier Becerra,Democratic,130
+Colusa,105,Lieutenant Governor,,Gloria Romero,Republican,317
+Colusa,105,Lieutenant Governor,,Fiona Ma,Democratic,275
+Colusa,106,Lieutenant Governor,,Gloria Romero,Republican,343
+Colusa,106,Lieutenant Governor,,Fiona Ma,Democratic,349
+Colusa,202,Lieutenant Governor,,Gloria Romero,Republican,74
+Colusa,202,Lieutenant Governor,,Fiona Ma,Democratic,17
+Colusa,203,Lieutenant Governor,,Gloria Romero,Republican,109
+Colusa,203,Lieutenant Governor,,Fiona Ma,Democratic,82
+Colusa,213,Lieutenant Governor,,Gloria Romero,Republican,314
+Colusa,213,Lieutenant Governor,,Fiona Ma,Democratic,265
+Colusa,214,Lieutenant Governor,,Gloria Romero,Republican,397
+Colusa,214,Lieutenant Governor,,Fiona Ma,Democratic,211
+Colusa,301,Lieutenant Governor,,Gloria Romero,Republican,133
+Colusa,301,Lieutenant Governor,,Fiona Ma,Democratic,52
+Colusa,323,Lieutenant Governor,,Gloria Romero,Republican,114
+Colusa,323,Lieutenant Governor,,Fiona Ma,Democratic,180
+Colusa,324,Lieutenant Governor,,Gloria Romero,Republican,149
+Colusa,324,Lieutenant Governor,,Fiona Ma,Democratic,298
+Colusa,401,Lieutenant Governor,,Gloria Romero,Republican,326
+Colusa,401,Lieutenant Governor,,Fiona Ma,Democratic,121
+Colusa,405,Lieutenant Governor,,Gloria Romero,Republican,70
+Colusa,405,Lieutenant Governor,,Fiona Ma,Democratic,16
+Colusa,406,Lieutenant Governor,,Gloria Romero,Republican,93
+Colusa,406,Lieutenant Governor,,Fiona Ma,Democratic,31
+Colusa,407,Lieutenant Governor,,Gloria Romero,Republican,32
+Colusa,407,Lieutenant Governor,,Fiona Ma,Democratic,20
+Colusa,408,Lieutenant Governor,,Gloria Romero,Republican,86
+Colusa,408,Lieutenant Governor,,Fiona Ma,Democratic,32
+Colusa,427,Lieutenant Governor,,Gloria Romero,Republican,66
+Colusa,427,Lieutenant Governor,,Fiona Ma,Democratic,221
+Colusa,500,Lieutenant Governor,,Gloria Romero,Republican,326
+Colusa,500,Lieutenant Governor,,Fiona Ma,Democratic,135
+Colusa,505,Lieutenant Governor,,Gloria Romero,Republican,84
+Colusa,505,Lieutenant Governor,,Fiona Ma,Democratic,30
+Colusa,512,Lieutenant Governor,,Gloria Romero,Republican,209
+Colusa,512,Lieutenant Governor,,Fiona Ma,Democratic,177
+Colusa,513,Lieutenant Governor,,Gloria Romero,Republican,229
+Colusa,513,Lieutenant Governor,,Fiona Ma,Democratic,122
+Colusa,105,Secretary of State,,Donald P. (Don) Wagner,Republican,311
+Colusa,105,Secretary of State,,Shirley N. Weber,Democratic,279
+Colusa,106,Secretary of State,,Donald P. (Don) Wagner,Republican,329
+Colusa,106,Secretary of State,,Shirley N. Weber,Democratic,357
+Colusa,202,Secretary of State,,Donald P. (Don) Wagner,Republican,68
+Colusa,202,Secretary of State,,Shirley N. Weber,Democratic,23
+Colusa,203,Secretary of State,,Donald P. (Don) Wagner,Republican,116
+Colusa,203,Secretary of State,,Shirley N. Weber,Democratic,72
+Colusa,213,Secretary of State,,Donald P. (Don) Wagner,Republican,285
+Colusa,213,Secretary of State,,Shirley N. Weber,Democratic,289
+Colusa,214,Secretary of State,,Donald P. (Don) Wagner,Republican,377
+Colusa,214,Secretary of State,,Shirley N. Weber,Democratic,226
+Colusa,301,Secretary of State,,Donald P. (Don) Wagner,Republican,135
+Colusa,301,Secretary of State,,Shirley N. Weber,Democratic,50
+Colusa,323,Secretary of State,,Donald P. (Don) Wagner,Republican,101
+Colusa,323,Secretary of State,,Shirley N. Weber,Democratic,191
+Colusa,324,Secretary of State,,Donald P. (Don) Wagner,Republican,128
+Colusa,324,Secretary of State,,Shirley N. Weber,Democratic,312
+Colusa,401,Secretary of State,,Donald P. (Don) Wagner,Republican,322
+Colusa,401,Secretary of State,,Shirley N. Weber,Democratic,122
+Colusa,405,Secretary of State,,Donald P. (Don) Wagner,Republican,69
+Colusa,405,Secretary of State,,Shirley N. Weber,Democratic,17
+Colusa,406,Secretary of State,,Donald P. (Don) Wagner,Republican,84
+Colusa,406,Secretary of State,,Shirley N. Weber,Democratic,33
+Colusa,407,Secretary of State,,Donald P. (Don) Wagner,Republican,31
+Colusa,407,Secretary of State,,Shirley N. Weber,Democratic,20
+Colusa,408,Secretary of State,,Donald P. (Don) Wagner,Republican,83
+Colusa,408,Secretary of State,,Shirley N. Weber,Democratic,33
+Colusa,427,Secretary of State,,Donald P. (Don) Wagner,Republican,52
+Colusa,427,Secretary of State,,Shirley N. Weber,Democratic,235
+Colusa,500,Secretary of State,,Donald P. (Don) Wagner,Republican,310
+Colusa,500,Secretary of State,,Shirley N. Weber,Democratic,140
+Colusa,505,Secretary of State,,Donald P. (Don) Wagner,Republican,84
+Colusa,505,Secretary of State,,Shirley N. Weber,Democratic,29
+Colusa,512,Secretary of State,,Donald P. (Don) Wagner,Republican,180
+Colusa,512,Secretary of State,,Shirley N. Weber,Democratic,200
+Colusa,513,Secretary of State,,Donald P. (Don) Wagner,Republican,223
+Colusa,513,Secretary of State,,Shirley N. Weber,Democratic,129
+Colusa,105,Controller,,Malia M. Cohen,Democratic,278
+Colusa,105,Controller,,Herb W Morgan,Republican,311
+Colusa,106,Controller,,Malia M. Cohen,Democratic,363
+Colusa,106,Controller,,Herb W Morgan,Republican,317
+Colusa,202,Controller,,Malia M. Cohen,Democratic,22
+Colusa,202,Controller,,Herb W Morgan,Republican,69
+Colusa,203,Controller,,Malia M. Cohen,Democratic,73
+Colusa,203,Controller,,Herb W Morgan,Republican,117
+Colusa,213,Controller,,Malia M. Cohen,Democratic,279
+Colusa,213,Controller,,Herb W Morgan,Republican,296
+Colusa,214,Controller,,Malia M. Cohen,Democratic,210
+Colusa,214,Controller,,Herb W Morgan,Republican,393
+Colusa,301,Controller,,Malia M. Cohen,Democratic,48
+Colusa,301,Controller,,Herb W Morgan,Republican,133
+Colusa,323,Controller,,Malia M. Cohen,Democratic,185
+Colusa,323,Controller,,Herb W Morgan,Republican,105
+Colusa,324,Controller,,Malia M. Cohen,Democratic,304
+Colusa,324,Controller,,Herb W Morgan,Republican,139
+Colusa,401,Controller,,Malia M. Cohen,Democratic,119
+Colusa,401,Controller,,Herb W Morgan,Republican,322
+Colusa,405,Controller,,Malia M. Cohen,Democratic,17
+Colusa,405,Controller,,Herb W Morgan,Republican,70
+Colusa,406,Controller,,Malia M. Cohen,Democratic,28
+Colusa,406,Controller,,Herb W Morgan,Republican,94
+Colusa,407,Controller,,Malia M. Cohen,Democratic,20
+Colusa,407,Controller,,Herb W Morgan,Republican,32
+Colusa,408,Controller,,Malia M. Cohen,Democratic,33
+Colusa,408,Controller,,Herb W Morgan,Republican,84
+Colusa,427,Controller,,Malia M. Cohen,Democratic,232
+Colusa,427,Controller,,Herb W Morgan,Republican,51
+Colusa,500,Controller,,Malia M. Cohen,Democratic,134
+Colusa,500,Controller,,Herb W Morgan,Republican,324
+Colusa,505,Controller,,Malia M. Cohen,Democratic,29
+Colusa,505,Controller,,Herb W Morgan,Republican,84
+Colusa,512,Controller,,Malia M. Cohen,Democratic,197
+Colusa,512,Controller,,Herb W Morgan,Republican,181
+Colusa,513,Controller,,Malia M. Cohen,Democratic,126
+Colusa,513,Controller,,Herb W Morgan,Republican,217
+Colusa,105,Treasurer,,Jennifer Hawks,Republican,318
+Colusa,105,Treasurer,,Eleni Kounalakis,Democratic,274
+Colusa,106,Treasurer,,Jennifer Hawks,Republican,328
+Colusa,106,Treasurer,,Eleni Kounalakis,Democratic,359
+Colusa,202,Treasurer,,Jennifer Hawks,Republican,74
+Colusa,202,Treasurer,,Eleni Kounalakis,Democratic,18
+Colusa,203,Treasurer,,Jennifer Hawks,Republican,116
+Colusa,203,Treasurer,,Eleni Kounalakis,Democratic,74
+Colusa,213,Treasurer,,Jennifer Hawks,Republican,301
+Colusa,213,Treasurer,,Eleni Kounalakis,Democratic,270
+Colusa,214,Treasurer,,Jennifer Hawks,Republican,394
+Colusa,214,Treasurer,,Eleni Kounalakis,Democratic,205
+Colusa,301,Treasurer,,Jennifer Hawks,Republican,140
+Colusa,301,Treasurer,,Eleni Kounalakis,Democratic,44
+Colusa,323,Treasurer,,Jennifer Hawks,Republican,104
+Colusa,323,Treasurer,,Eleni Kounalakis,Democratic,189
+Colusa,324,Treasurer,,Jennifer Hawks,Republican,138
+Colusa,324,Treasurer,,Eleni Kounalakis,Democratic,305
+Colusa,401,Treasurer,,Jennifer Hawks,Republican,326
+Colusa,401,Treasurer,,Eleni Kounalakis,Democratic,117
+Colusa,405,Treasurer,,Jennifer Hawks,Republican,70
+Colusa,405,Treasurer,,Eleni Kounalakis,Democratic,15
+Colusa,406,Treasurer,,Jennifer Hawks,Republican,92
+Colusa,406,Treasurer,,Eleni Kounalakis,Democratic,32
+Colusa,407,Treasurer,,Jennifer Hawks,Republican,33
+Colusa,407,Treasurer,,Eleni Kounalakis,Democratic,19
+Colusa,408,Treasurer,,Jennifer Hawks,Republican,90
+Colusa,408,Treasurer,,Eleni Kounalakis,Democratic,28
+Colusa,427,Treasurer,,Jennifer Hawks,Republican,57
+Colusa,427,Treasurer,,Eleni Kounalakis,Democratic,229
+Colusa,500,Treasurer,,Jennifer Hawks,Republican,320
+Colusa,500,Treasurer,,Eleni Kounalakis,Democratic,135
+Colusa,505,Treasurer,,Jennifer Hawks,Republican,87
+Colusa,505,Treasurer,,Eleni Kounalakis,Democratic,25
+Colusa,512,Treasurer,,Jennifer Hawks,Republican,186
+Colusa,512,Treasurer,,Eleni Kounalakis,Democratic,186
+Colusa,513,Treasurer,,Jennifer Hawks,Republican,224
+Colusa,513,Treasurer,,Eleni Kounalakis,Democratic,122
+Colusa,105,Attorney General,,Rob Bonta,Democratic,274
+Colusa,105,Attorney General,,Michael E. Gates,Republican,317
+Colusa,106,Attorney General,,Rob Bonta,Democratic,350
+Colusa,106,Attorney General,,Michael E. Gates,Republican,330
+Colusa,202,Attorney General,,Rob Bonta,Democratic,19
+Colusa,202,Attorney General,,Michael E. Gates,Republican,73
+Colusa,203,Attorney General,,Rob Bonta,Democratic,73
+Colusa,203,Attorney General,,Michael E. Gates,Republican,121
+Colusa,213,Attorney General,,Rob Bonta,Democratic,275
+Colusa,213,Attorney General,,Michael E. Gates,Republican,301
+Colusa,214,Attorney General,,Rob Bonta,Democratic,214
+Colusa,214,Attorney General,,Michael E. Gates,Republican,390
+Colusa,301,Attorney General,,Rob Bonta,Democratic,44
+Colusa,301,Attorney General,,Michael E. Gates,Republican,141
+Colusa,323,Attorney General,,Rob Bonta,Democratic,181
+Colusa,323,Attorney General,,Michael E. Gates,Republican,112
+Colusa,324,Attorney General,,Rob Bonta,Democratic,305
+Colusa,324,Attorney General,,Michael E. Gates,Republican,138
+Colusa,401,Attorney General,,Rob Bonta,Democratic,119
+Colusa,401,Attorney General,,Michael E. Gates,Republican,328
+Colusa,405,Attorney General,,Rob Bonta,Democratic,17
+Colusa,405,Attorney General,,Michael E. Gates,Republican,69
+Colusa,406,Attorney General,,Rob Bonta,Democratic,32
+Colusa,406,Attorney General,,Michael E. Gates,Republican,93
+Colusa,407,Attorney General,,Rob Bonta,Democratic,19
+Colusa,407,Attorney General,,Michael E. Gates,Republican,33
+Colusa,408,Attorney General,,Rob Bonta,Democratic,29
+Colusa,408,Attorney General,,Michael E. Gates,Republican,88
+Colusa,427,Attorney General,,Rob Bonta,Democratic,226
+Colusa,427,Attorney General,,Michael E. Gates,Republican,61
+Colusa,500,Attorney General,,Rob Bonta,Democratic,134
+Colusa,500,Attorney General,,Michael E. Gates,Republican,325
+Colusa,505,Attorney General,,Rob Bonta,Democratic,26
+Colusa,505,Attorney General,,Michael E. Gates,Republican,88
+Colusa,512,Attorney General,,Rob Bonta,Democratic,194
+Colusa,512,Attorney General,,Michael E. Gates,Republican,184
+Colusa,513,Attorney General,,Rob Bonta,Democratic,116
+Colusa,513,Attorney General,,Michael E. Gates,Republican,236
+Colusa,105,Insurance Commissioner,,Jane Kim,Democratic,223
+Colusa,105,Insurance Commissioner,,Ben Allen,Democratic,234
+Colusa,106,Insurance Commissioner,,Jane Kim,Democratic,290
+Colusa,106,Insurance Commissioner,,Ben Allen,Democratic,259
+Colusa,202,Insurance Commissioner,,Jane Kim,Democratic,30
+Colusa,202,Insurance Commissioner,,Ben Allen,Democratic,36
+Colusa,203,Insurance Commissioner,,Jane Kim,Democratic,74
+Colusa,203,Insurance Commissioner,,Ben Allen,Democratic,57
+Colusa,213,Insurance Commissioner,,Jane Kim,Democratic,253
+Colusa,213,Insurance Commissioner,,Ben Allen,Democratic,201
+Colusa,214,Insurance Commissioner,,Jane Kim,Democratic,236
+Colusa,214,Insurance Commissioner,,Ben Allen,Democratic,205
+Colusa,301,Insurance Commissioner,,Jane Kim,Democratic,70
+Colusa,301,Insurance Commissioner,,Ben Allen,Democratic,67
+Colusa,323,Insurance Commissioner,,Jane Kim,Democratic,151
+Colusa,323,Insurance Commissioner,,Ben Allen,Democratic,100
+Colusa,324,Insurance Commissioner,,Jane Kim,Democratic,210
+Colusa,324,Insurance Commissioner,,Ben Allen,Democratic,182
+Colusa,401,Insurance Commissioner,,Jane Kim,Democratic,133
+Colusa,401,Insurance Commissioner,,Ben Allen,Democratic,164
+Colusa,405,Insurance Commissioner,,Jane Kim,Democratic,22
+Colusa,405,Insurance Commissioner,,Ben Allen,Democratic,36
+Colusa,406,Insurance Commissioner,,Jane Kim,Democratic,41
+Colusa,406,Insurance Commissioner,,Ben Allen,Democratic,36
+Colusa,407,Insurance Commissioner,,Jane Kim,Democratic,17
+Colusa,407,Insurance Commissioner,,Ben Allen,Democratic,22
+Colusa,408,Insurance Commissioner,,Jane Kim,Democratic,38
+Colusa,408,Insurance Commissioner,,Ben Allen,Democratic,50
+Colusa,427,Insurance Commissioner,,Jane Kim,Democratic,152
+Colusa,427,Insurance Commissioner,,Ben Allen,Democratic,122
+Colusa,500,Insurance Commissioner,,Jane Kim,Democratic,147
+Colusa,500,Insurance Commissioner,,Ben Allen,Democratic,165
+Colusa,505,Insurance Commissioner,,Jane Kim,Democratic,48
+Colusa,505,Insurance Commissioner,,Ben Allen,Democratic,31
+Colusa,512,Insurance Commissioner,,Jane Kim,Democratic,155
+Colusa,512,Insurance Commissioner,,Ben Allen,Democratic,149
+Colusa,513,Insurance Commissioner,,Jane Kim,Democratic,130
+Colusa,513,Insurance Commissioner,,Ben Allen,Democratic,121
+Colusa,105,Board of Equalization,1,Shannon Grove,Republican,317
+Colusa,105,Board of Equalization,1,Nelson Esparza,Democratic,266
+Colusa,106,Board of Equalization,1,Shannon Grove,Republican,326
+Colusa,106,Board of Equalization,1,Nelson Esparza,Democratic,352
+Colusa,202,Board of Equalization,1,Shannon Grove,Republican,69
+Colusa,202,Board of Equalization,1,Nelson Esparza,Democratic,20
+Colusa,203,Board of Equalization,1,Shannon Grove,Republican,111
+Colusa,203,Board of Equalization,1,Nelson Esparza,Democratic,73
+Colusa,213,Board of Equalization,1,Shannon Grove,Republican,295
+Colusa,213,Board of Equalization,1,Nelson Esparza,Democratic,275
+Colusa,214,Board of Equalization,1,Shannon Grove,Republican,381
+Colusa,214,Board of Equalization,1,Nelson Esparza,Democratic,213
+Colusa,301,Board of Equalization,1,Shannon Grove,Republican,133
+Colusa,301,Board of Equalization,1,Nelson Esparza,Democratic,48
+Colusa,323,Board of Equalization,1,Shannon Grove,Republican,103
+Colusa,323,Board of Equalization,1,Nelson Esparza,Democratic,181
+Colusa,324,Board of Equalization,1,Shannon Grove,Republican,132
+Colusa,324,Board of Equalization,1,Nelson Esparza,Democratic,305
+Colusa,401,Board of Equalization,1,Shannon Grove,Republican,320
+Colusa,401,Board of Equalization,1,Nelson Esparza,Democratic,118
+Colusa,405,Board of Equalization,1,Shannon Grove,Republican,71
+Colusa,405,Board of Equalization,1,Nelson Esparza,Democratic,15
+Colusa,406,Board of Equalization,1,Shannon Grove,Republican,86
+Colusa,406,Board of Equalization,1,Nelson Esparza,Democratic,32
+Colusa,407,Board of Equalization,1,Shannon Grove,Republican,31
+Colusa,407,Board of Equalization,1,Nelson Esparza,Democratic,21
+Colusa,408,Board of Equalization,1,Shannon Grove,Republican,89
+Colusa,408,Board of Equalization,1,Nelson Esparza,Democratic,29
+Colusa,427,Board of Equalization,1,Shannon Grove,Republican,49
+Colusa,427,Board of Equalization,1,Nelson Esparza,Democratic,236
+Colusa,500,Board of Equalization,1,Shannon Grove,Republican,328
+Colusa,500,Board of Equalization,1,Nelson Esparza,Democratic,131
+Colusa,505,Board of Equalization,1,Shannon Grove,Republican,85
+Colusa,505,Board of Equalization,1,Nelson Esparza,Democratic,28
+Colusa,512,Board of Equalization,1,Shannon Grove,Republican,184
+Colusa,512,Board of Equalization,1,Nelson Esparza,Democratic,192
+Colusa,513,Board of Equalization,1,Shannon Grove,Republican,234
+Colusa,513,Board of Equalization,1,Nelson Esparza,Democratic,112
+Colusa,105,U.S. House,4,Eric Jones,Democratic,278
+Colusa,105,U.S. House,4,Mike Thompson,Democratic,201
+Colusa,106,U.S. House,4,Eric Jones,Democratic,358
+Colusa,106,U.S. House,4,Mike Thompson,Democratic,242
+Colusa,202,U.S. House,4,Eric Jones,Democratic,41
+Colusa,202,U.S. House,4,Mike Thompson,Democratic,30
+Colusa,203,U.S. House,4,Eric Jones,Democratic,98
+Colusa,203,U.S. House,4,Mike Thompson,Democratic,57
+Colusa,213,U.S. House,4,Eric Jones,Democratic,315
+Colusa,213,U.S. House,4,Mike Thompson,Democratic,172
+Colusa,214,U.S. House,4,Eric Jones,Democratic,324
+Colusa,214,U.S. House,4,Mike Thompson,Democratic,187
+Colusa,301,U.S. House,4,Eric Jones,Democratic,93
+Colusa,301,U.S. House,4,Mike Thompson,Democratic,58
+Colusa,323,U.S. House,4,Eric Jones,Democratic,166
+Colusa,323,U.S. House,4,Mike Thompson,Democratic,97
+Colusa,324,U.S. House,4,Eric Jones,Democratic,237
+Colusa,324,U.S. House,4,Mike Thompson,Democratic,161
+Colusa,401,U.S. House,4,Eric Jones,Democratic,197
+Colusa,401,U.S. House,4,Mike Thompson,Democratic,138
+Colusa,405,U.S. House,4,Eric Jones,Democratic,37
+Colusa,405,U.S. House,4,Mike Thompson,Democratic,26
+Colusa,406,U.S. House,4,Eric Jones,Democratic,55
+Colusa,406,U.S. House,4,Mike Thompson,Democratic,33
+Colusa,407,U.S. House,4,Eric Jones,Democratic,28
+Colusa,407,U.S. House,4,Mike Thompson,Democratic,11
+Colusa,408,U.S. House,4,Eric Jones,Democratic,56
+Colusa,408,U.S. House,4,Mike Thompson,Democratic,35
+Colusa,427,U.S. House,4,Eric Jones,Democratic,172
+Colusa,427,U.S. House,4,Mike Thompson,Democratic,105
+Colusa,500,U.S. House,4,Eric Jones,Democratic,230
+Colusa,500,U.S. House,4,Mike Thompson,Democratic,138
+Colusa,505,U.S. House,4,Eric Jones,Democratic,51
+Colusa,505,U.S. House,4,Mike Thompson,Democratic,28
+Colusa,512,U.S. House,4,Eric Jones,Democratic,195
+Colusa,512,U.S. House,4,Mike Thompson,Democratic,138
+Colusa,513,U.S. House,4,Eric Jones,Democratic,182
+Colusa,513,U.S. House,4,Mike Thompson,Democratic,119
+Colusa,105,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,353
+Colusa,106,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,482
+Colusa,202,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,44
+Colusa,203,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,107
+Colusa,213,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,378
+Colusa,214,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,350
+Colusa,301,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,81
+Colusa,323,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,210
+Colusa,324,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,350
+Colusa,401,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,212
+Colusa,405,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,26
+Colusa,406,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,52
+Colusa,407,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,33
+Colusa,408,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,61
+Colusa,427,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,240
+Colusa,500,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,238
+Colusa,505,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,64
+Colusa,512,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,260
+Colusa,513,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,199
+Colusa,105,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,267
+Colusa,105,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,247
+Colusa,106,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,254
+Colusa,106,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,345
+Colusa,202,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,44
+Colusa,202,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,30
+Colusa,203,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,87
+Colusa,203,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,71
+Colusa,213,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,208
+Colusa,213,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,285
+Colusa,214,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,263
+Colusa,214,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,246
+Colusa,301,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,109
+Colusa,301,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,47
+Colusa,323,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,102
+Colusa,323,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,157
+Colusa,324,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,146
+Colusa,324,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,249
+Colusa,401,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,225
+Colusa,401,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,140
+Colusa,405,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,38
+Colusa,405,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,23
+Colusa,406,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,67
+Colusa,406,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,23
+Colusa,407,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,22
+Colusa,407,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,18
+Colusa,408,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,67
+Colusa,408,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,31
+Colusa,427,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,69
+Colusa,427,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,196
+Colusa,500,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,200
+Colusa,500,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,155
+Colusa,505,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,59
+Colusa,505,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,34
+Colusa,512,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,148
+Colusa,512,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,183
+Colusa,513,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,171
+Colusa,513,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,146
