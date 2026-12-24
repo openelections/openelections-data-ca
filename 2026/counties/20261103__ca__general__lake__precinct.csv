@@ -1,0 +1,852 @@
+county,precinct,office,district,candidate,party,votes
+Lake,101 CL Old Hwy,Governor,,Xavier Becerra,Democratic,299
+Lake,101 CL Old Hwy,Governor,,Steve Hilton,Republican,219
+Lake,111 Lower Lake,Governor,,Xavier Becerra,Democratic,152
+Lake,111 Lower Lake,Governor,,Steve Hilton,Republican,176
+Lake,113 Lower Lake South,Governor,,Xavier Becerra,Democratic,183
+Lake,113 Lower Lake South,Governor,,Steve Hilton,Republican,240
+Lake,125 Morgan Valley,Governor,,Xavier Becerra,Democratic,71
+Lake,125 Morgan Valley,Governor,,Steve Hilton,Republican,68
+Lake,127 Noble Ranch,Governor,,Xavier Becerra,Democratic,38
+Lake,127 Noble Ranch,Governor,,Steve Hilton,Republican,38
+Lake,131 Hidden Valley,Governor,,Xavier Becerra,Democratic,858
+Lake,131 Hidden Valley,Governor,,Steve Hilton,Republican,750
+Lake,139 Hidden Valley,Governor,,Xavier Becerra,Democratic,365
+Lake,139 Hidden Valley,Governor,,Steve Hilton,Republican,357
+Lake,153 Coyote Valley,Governor,,Xavier Becerra,Democratic,21
+Lake,153 Coyote Valley,Governor,,Steve Hilton,Republican,54
+Lake,161 Middletown,Governor,,Xavier Becerra,Democratic,375
+Lake,161 Middletown,Governor,,Steve Hilton,Republican,351
+Lake,211 Clearlake,Governor,,Xavier Becerra,Democratic,578
+Lake,211 Clearlake,Governor,,Steve Hilton,Republican,400
+Lake,217 Clearlake,Governor,,Xavier Becerra,Democratic,232
+Lake,217 Clearlake,Governor,,Steve Hilton,Republican,148
+Lake,221 Clearlake,Governor,,Xavier Becerra,Democratic,361
+Lake,221 Clearlake,Governor,,Steve Hilton,Republican,298
+Lake,225 Clearlake,Governor,,Xavier Becerra,Democratic,436
+Lake,225 Clearlake,Governor,,Steve Hilton,Republican,228
+Lake,251 Bally Peak,Governor,,Xavier Becerra,Democratic,1
+Lake,251 Bally Peak,Governor,,Steve Hilton,Republican,4
+Lake,301 Gravelly,Governor,,Xavier Becerra,Democratic,13
+Lake,301 Gravelly,Governor,,Steve Hilton,Republican,21
+Lake,311 Upper Lake,Governor,,Xavier Becerra,Democratic,397
+Lake,311 Upper Lake,Governor,,Steve Hilton,Republican,526
+Lake,321 Nice,Governor,,Xavier Becerra,Democratic,424
+Lake,321 Nice,Governor,,Steve Hilton,Republican,345
+Lake,325 Bartlett,Governor,,Xavier Becerra,Democratic,5
+Lake,325 Bartlett,Governor,,Steve Hilton,Republican,9
+Lake,331 Lucerne,Governor,,Xavier Becerra,Democratic,539
+Lake,331 Lucerne,Governor,,Steve Hilton,Republican,410
+Lake,341 Glenhaven,Governor,,Xavier Becerra,Democratic,53
+Lake,341 Glenhaven,Governor,,Steve Hilton,Republican,27
+Lake,351 Clearlake Oaks,Governor,,Xavier Becerra,Democratic,640
+Lake,351 Clearlake Oaks,Governor,,Steve Hilton,Republican,566
+Lake,361 Sulphur Park,Governor,,Xavier Becerra,Democratic,54
+Lake,361 Sulphur Park,Governor,,Steve Hilton,Republican,65
+Lake,363 Lakeshore Park,Governor,,Xavier Becerra,Democratic,48
+Lake,363 Lakeshore Park,Governor,,Steve Hilton,Republican,42
+Lake,401 Scotts Valley,Governor,,Xavier Becerra,Democratic,282
+Lake,401 Scotts Valley,Governor,,Steve Hilton,Republican,332
+Lake,405 North Lakeport,Governor,,Xavier Becerra,Democratic,617
+Lake,405 North Lakeport,Governor,,Steve Hilton,Republican,557
+Lake,411 Lakeport,Governor,,Xavier Becerra,Democratic,510
+Lake,411 Lakeport,Governor,,Steve Hilton,Republican,434
+Lake,415 Lakeport,Governor,,Xavier Becerra,Democratic,538
+Lake,415 Lakeport,Governor,,Steve Hilton,Republican,446
+Lake,431 Finley,Governor,,Xavier Becerra,Democratic,341
+Lake,431 Finley,Governor,,Steve Hilton,Republican,412
+Lake,441 Soda Bay,Governor,,Xavier Becerra,Democratic,99
+Lake,441 Soda Bay,Governor,,Steve Hilton,Republican,94
+Lake,461 Highland Springs,Governor,,Xavier Becerra,Democratic,41
+Lake,461 Highland Springs,Governor,,Steve Hilton,Republican,30
+Lake,511 Kelseyville,Governor,,Xavier Becerra,Democratic,733
+Lake,511 Kelseyville,Governor,,Steve Hilton,Republican,650
+Lake,521 Buckingham,Governor,,Xavier Becerra,Democratic,625
+Lake,521 Buckingham,Governor,,Steve Hilton,Republican,473
+Lake,533 Clearlake Riviera,Governor,,Xavier Becerra,Democratic,672
+Lake,533 Clearlake Riviera,Governor,,Steve Hilton,Republican,566
+Lake,541 Thurston Lake,Governor,,Xavier Becerra,Democratic,43
+Lake,541 Thurston Lake,Governor,,Steve Hilton,Republican,32
+Lake,551 Cobb,Governor,,Xavier Becerra,Democratic,701
+Lake,551 Cobb,Governor,,Steve Hilton,Republican,498
+Lake,563 Whispering Pine,Governor,,Xavier Becerra,Democratic,88
+Lake,563 Whispering Pine,Governor,,Steve Hilton,Republican,75
+Lake,567 Boggs Mtn East,Governor,,Xavier Becerra,Democratic,1
+Lake,567 Boggs Mtn East,Governor,,Steve Hilton,Republican,8
+Lake,101 CL Old Hwy,Lieutenant Governor,,Fiona Ma,Democratic,288
+Lake,101 CL Old Hwy,Lieutenant Governor,,Gloria Romero,Republican,222
+Lake,111 Lower Lake,Lieutenant Governor,,Fiona Ma,Democratic,157
+Lake,111 Lower Lake,Lieutenant Governor,,Gloria Romero,Republican,170
+Lake,113 Lower Lake South,Lieutenant Governor,,Fiona Ma,Democratic,179
+Lake,113 Lower Lake South,Lieutenant Governor,,Gloria Romero,Republican,241
+Lake,125 Morgan Valley,Lieutenant Governor,,Fiona Ma,Democratic,68
+Lake,125 Morgan Valley,Lieutenant Governor,,Gloria Romero,Republican,65
+Lake,127 Noble Ranch,Lieutenant Governor,,Fiona Ma,Democratic,36
+Lake,127 Noble Ranch,Lieutenant Governor,,Gloria Romero,Republican,39
+Lake,131 Hidden Valley,Lieutenant Governor,,Fiona Ma,Democratic,853
+Lake,131 Hidden Valley,Lieutenant Governor,,Gloria Romero,Republican,726
+Lake,139 Hidden Valley,Lieutenant Governor,,Fiona Ma,Democratic,358
+Lake,139 Hidden Valley,Lieutenant Governor,,Gloria Romero,Republican,359
+Lake,153 Coyote Valley,Lieutenant Governor,,Fiona Ma,Democratic,27
+Lake,153 Coyote Valley,Lieutenant Governor,,Gloria Romero,Republican,48
+Lake,161 Middletown,Lieutenant Governor,,Fiona Ma,Democratic,376
+Lake,161 Middletown,Lieutenant Governor,,Gloria Romero,Republican,341
+Lake,211 Clearlake,Lieutenant Governor,,Fiona Ma,Democratic,570
+Lake,211 Clearlake,Lieutenant Governor,,Gloria Romero,Republican,395
+Lake,217 Clearlake,Lieutenant Governor,,Fiona Ma,Democratic,225
+Lake,217 Clearlake,Lieutenant Governor,,Gloria Romero,Republican,151
+Lake,221 Clearlake,Lieutenant Governor,,Fiona Ma,Democratic,361
+Lake,221 Clearlake,Lieutenant Governor,,Gloria Romero,Republican,290
+Lake,225 Clearlake,Lieutenant Governor,,Fiona Ma,Democratic,434
+Lake,225 Clearlake,Lieutenant Governor,,Gloria Romero,Republican,222
+Lake,251 Bally Peak,Lieutenant Governor,,Fiona Ma,Democratic,1
+Lake,251 Bally Peak,Lieutenant Governor,,Gloria Romero,Republican,4
+Lake,301 Gravelly,Lieutenant Governor,,Fiona Ma,Democratic,14
+Lake,301 Gravelly,Lieutenant Governor,,Gloria Romero,Republican,21
+Lake,311 Upper Lake,Lieutenant Governor,,Fiona Ma,Democratic,394
+Lake,311 Upper Lake,Lieutenant Governor,,Gloria Romero,Republican,515
+Lake,321 Nice,Lieutenant Governor,,Fiona Ma,Democratic,421
+Lake,321 Nice,Lieutenant Governor,,Gloria Romero,Republican,340
+Lake,325 Bartlett,Lieutenant Governor,,Fiona Ma,Democratic,6
+Lake,325 Bartlett,Lieutenant Governor,,Gloria Romero,Republican,8
+Lake,331 Lucerne,Lieutenant Governor,,Fiona Ma,Democratic,536
+Lake,331 Lucerne,Lieutenant Governor,,Gloria Romero,Republican,402
+Lake,341 Glenhaven,Lieutenant Governor,,Fiona Ma,Democratic,51
+Lake,341 Glenhaven,Lieutenant Governor,,Gloria Romero,Republican,28
+Lake,351 Clearlake Oaks,Lieutenant Governor,,Fiona Ma,Democratic,640
+Lake,351 Clearlake Oaks,Lieutenant Governor,,Gloria Romero,Republican,548
+Lake,361 Sulphur Park,Lieutenant Governor,,Fiona Ma,Democratic,52
+Lake,361 Sulphur Park,Lieutenant Governor,,Gloria Romero,Republican,66
+Lake,363 Lakeshore Park,Lieutenant Governor,,Fiona Ma,Democratic,46
+Lake,363 Lakeshore Park,Lieutenant Governor,,Gloria Romero,Republican,42
+Lake,401 Scotts Valley,Lieutenant Governor,,Fiona Ma,Democratic,273
+Lake,401 Scotts Valley,Lieutenant Governor,,Gloria Romero,Republican,334
+Lake,405 North Lakeport,Lieutenant Governor,,Fiona Ma,Democratic,623
+Lake,405 North Lakeport,Lieutenant Governor,,Gloria Romero,Republican,538
+Lake,411 Lakeport,Lieutenant Governor,,Fiona Ma,Democratic,506
+Lake,411 Lakeport,Lieutenant Governor,,Gloria Romero,Republican,432
+Lake,415 Lakeport,Lieutenant Governor,,Fiona Ma,Democratic,542
+Lake,415 Lakeport,Lieutenant Governor,,Gloria Romero,Republican,433
+Lake,431 Finley,Lieutenant Governor,,Fiona Ma,Democratic,346
+Lake,431 Finley,Lieutenant Governor,,Gloria Romero,Republican,397
+Lake,441 Soda Bay,Lieutenant Governor,,Fiona Ma,Democratic,100
+Lake,441 Soda Bay,Lieutenant Governor,,Gloria Romero,Republican,88
+Lake,461 Highland Springs,Lieutenant Governor,,Fiona Ma,Democratic,41
+Lake,461 Highland Springs,Lieutenant Governor,,Gloria Romero,Republican,28
+Lake,511 Kelseyville,Lieutenant Governor,,Fiona Ma,Democratic,734
+Lake,511 Kelseyville,Lieutenant Governor,,Gloria Romero,Republican,638
+Lake,521 Buckingham,Lieutenant Governor,,Fiona Ma,Democratic,617
+Lake,521 Buckingham,Lieutenant Governor,,Gloria Romero,Republican,468
+Lake,533 Clearlake Riviera,Lieutenant Governor,,Fiona Ma,Democratic,668
+Lake,533 Clearlake Riviera,Lieutenant Governor,,Gloria Romero,Republican,554
+Lake,541 Thurston Lake,Lieutenant Governor,,Fiona Ma,Democratic,41
+Lake,541 Thurston Lake,Lieutenant Governor,,Gloria Romero,Republican,33
+Lake,551 Cobb,Lieutenant Governor,,Fiona Ma,Democratic,694
+Lake,551 Cobb,Lieutenant Governor,,Gloria Romero,Republican,488
+Lake,563 Whispering Pine,Lieutenant Governor,,Fiona Ma,Democratic,91
+Lake,563 Whispering Pine,Lieutenant Governor,,Gloria Romero,Republican,71
+Lake,567 Boggs Mtn East,Lieutenant Governor,,Fiona Ma,Democratic,1
+Lake,567 Boggs Mtn East,Lieutenant Governor,,Gloria Romero,Republican,8
+Lake,101 CL Old Hwy,Secretary of State,,Shirley N. Weber,Democratic,298
+Lake,101 CL Old Hwy,Secretary of State,,Donald P. (Don) Wagner,Republican,222
+Lake,111 Lower Lake,Secretary of State,,Shirley N. Weber,Democratic,154
+Lake,111 Lower Lake,Secretary of State,,Donald P. (Don) Wagner,Republican,173
+Lake,113 Lower Lake South,Secretary of State,,Shirley N. Weber,Democratic,188
+Lake,113 Lower Lake South,Secretary of State,,Donald P. (Don) Wagner,Republican,234
+Lake,125 Morgan Valley,Secretary of State,,Shirley N. Weber,Democratic,72
+Lake,125 Morgan Valley,Secretary of State,,Donald P. (Don) Wagner,Republican,64
+Lake,127 Noble Ranch,Secretary of State,,Shirley N. Weber,Democratic,37
+Lake,127 Noble Ranch,Secretary of State,,Donald P. (Don) Wagner,Republican,39
+Lake,131 Hidden Valley,Secretary of State,,Shirley N. Weber,Democratic,873
+Lake,131 Hidden Valley,Secretary of State,,Donald P. (Don) Wagner,Republican,712
+Lake,139 Hidden Valley,Secretary of State,,Shirley N. Weber,Democratic,371
+Lake,139 Hidden Valley,Secretary of State,,Donald P. (Don) Wagner,Republican,350
+Lake,153 Coyote Valley,Secretary of State,,Shirley N. Weber,Democratic,23
+Lake,153 Coyote Valley,Secretary of State,,Donald P. (Don) Wagner,Republican,52
+Lake,161 Middletown,Secretary of State,,Shirley N. Weber,Democratic,385
+Lake,161 Middletown,Secretary of State,,Donald P. (Don) Wagner,Republican,331
+Lake,211 Clearlake,Secretary of State,,Shirley N. Weber,Democratic,578
+Lake,211 Clearlake,Secretary of State,,Donald P. (Don) Wagner,Republican,385
+Lake,217 Clearlake,Secretary of State,,Shirley N. Weber,Democratic,233
+Lake,217 Clearlake,Secretary of State,,Donald P. (Don) Wagner,Republican,146
+Lake,221 Clearlake,Secretary of State,,Shirley N. Weber,Democratic,370
+Lake,221 Clearlake,Secretary of State,,Donald P. (Don) Wagner,Republican,288
+Lake,225 Clearlake,Secretary of State,,Shirley N. Weber,Democratic,434
+Lake,225 Clearlake,Secretary of State,,Donald P. (Don) Wagner,Republican,226
+Lake,251 Bally Peak,Secretary of State,,Shirley N. Weber,Democratic,1
+Lake,251 Bally Peak,Secretary of State,,Donald P. (Don) Wagner,Republican,4
+Lake,301 Gravelly,Secretary of State,,Shirley N. Weber,Democratic,13
+Lake,301 Gravelly,Secretary of State,,Donald P. (Don) Wagner,Republican,21
+Lake,311 Upper Lake,Secretary of State,,Shirley N. Weber,Democratic,410
+Lake,311 Upper Lake,Secretary of State,,Donald P. (Don) Wagner,Republican,507
+Lake,321 Nice,Secretary of State,,Shirley N. Weber,Democratic,429
+Lake,321 Nice,Secretary of State,,Donald P. (Don) Wagner,Republican,331
+Lake,325 Bartlett,Secretary of State,,Shirley N. Weber,Democratic,6
+Lake,325 Bartlett,Secretary of State,,Donald P. (Don) Wagner,Republican,8
+Lake,331 Lucerne,Secretary of State,,Shirley N. Weber,Democratic,547
+Lake,331 Lucerne,Secretary of State,,Donald P. (Don) Wagner,Republican,396
+Lake,341 Glenhaven,Secretary of State,,Shirley N. Weber,Democratic,51
+Lake,341 Glenhaven,Secretary of State,,Donald P. (Don) Wagner,Republican,28
+Lake,351 Clearlake Oaks,Secretary of State,,Shirley N. Weber,Democratic,661
+Lake,351 Clearlake Oaks,Secretary of State,,Donald P. (Don) Wagner,Republican,538
+Lake,361 Sulphur Park,Secretary of State,,Shirley N. Weber,Democratic,55
+Lake,361 Sulphur Park,Secretary of State,,Donald P. (Don) Wagner,Republican,64
+Lake,363 Lakeshore Park,Secretary of State,,Shirley N. Weber,Democratic,49
+Lake,363 Lakeshore Park,Secretary of State,,Donald P. (Don) Wagner,Republican,41
+Lake,401 Scotts Valley,Secretary of State,,Shirley N. Weber,Democratic,290
+Lake,401 Scotts Valley,Secretary of State,,Donald P. (Don) Wagner,Republican,314
+Lake,405 North Lakeport,Secretary of State,,Shirley N. Weber,Democratic,620
+Lake,405 North Lakeport,Secretary of State,,Donald P. (Don) Wagner,Republican,545
+Lake,411 Lakeport,Secretary of State,,Shirley N. Weber,Democratic,514
+Lake,411 Lakeport,Secretary of State,,Donald P. (Don) Wagner,Republican,417
+Lake,415 Lakeport,Secretary of State,,Shirley N. Weber,Democratic,548
+Lake,415 Lakeport,Secretary of State,,Donald P. (Don) Wagner,Republican,422
+Lake,431 Finley,Secretary of State,,Shirley N. Weber,Democratic,349
+Lake,431 Finley,Secretary of State,,Donald P. (Don) Wagner,Republican,400
+Lake,441 Soda Bay,Secretary of State,,Shirley N. Weber,Democratic,102
+Lake,441 Soda Bay,Secretary of State,,Donald P. (Don) Wagner,Republican,88
+Lake,461 Highland Springs,Secretary of State,,Shirley N. Weber,Democratic,41
+Lake,461 Highland Springs,Secretary of State,,Donald P. (Don) Wagner,Republican,28
+Lake,511 Kelseyville,Secretary of State,,Shirley N. Weber,Democratic,741
+Lake,511 Kelseyville,Secretary of State,,Donald P. (Don) Wagner,Republican,630
+Lake,521 Buckingham,Secretary of State,,Shirley N. Weber,Democratic,621
+Lake,521 Buckingham,Secretary of State,,Donald P. (Don) Wagner,Republican,467
+Lake,533 Clearlake Riviera,Secretary of State,,Shirley N. Weber,Democratic,675
+Lake,533 Clearlake Riviera,Secretary of State,,Donald P. (Don) Wagner,Republican,552
+Lake,541 Thurston Lake,Secretary of State,,Shirley N. Weber,Democratic,42
+Lake,541 Thurston Lake,Secretary of State,,Donald P. (Don) Wagner,Republican,32
+Lake,551 Cobb,Secretary of State,,Shirley N. Weber,Democratic,704
+Lake,551 Cobb,Secretary of State,,Donald P. (Don) Wagner,Republican,478
+Lake,563 Whispering Pine,Secretary of State,,Shirley N. Weber,Democratic,88
+Lake,563 Whispering Pine,Secretary of State,,Donald P. (Don) Wagner,Republican,74
+Lake,567 Boggs Mtn East,Secretary of State,,Shirley N. Weber,Democratic,1
+Lake,567 Boggs Mtn East,Secretary of State,,Donald P. (Don) Wagner,Republican,8
+Lake,101 CL Old Hwy,Controller,,Herb W Morgan,Republican,225
+Lake,101 CL Old Hwy,Controller,,Malia M. Cohen,Democratic,290
+Lake,111 Lower Lake,Controller,,Herb W Morgan,Republican,172
+Lake,111 Lower Lake,Controller,,Malia M. Cohen,Democratic,155
+Lake,113 Lower Lake South,Controller,,Herb W Morgan,Republican,234
+Lake,113 Lower Lake South,Controller,,Malia M. Cohen,Democratic,187
+Lake,125 Morgan Valley,Controller,,Herb W Morgan,Republican,63
+Lake,125 Morgan Valley,Controller,,Malia M. Cohen,Democratic,73
+Lake,127 Noble Ranch,Controller,,Herb W Morgan,Republican,39
+Lake,127 Noble Ranch,Controller,,Malia M. Cohen,Democratic,37
+Lake,131 Hidden Valley,Controller,,Herb W Morgan,Republican,731
+Lake,131 Hidden Valley,Controller,,Malia M. Cohen,Democratic,851
+Lake,139 Hidden Valley,Controller,,Herb W Morgan,Republican,356
+Lake,139 Hidden Valley,Controller,,Malia M. Cohen,Democratic,365
+Lake,153 Coyote Valley,Controller,,Herb W Morgan,Republican,49
+Lake,153 Coyote Valley,Controller,,Malia M. Cohen,Democratic,24
+Lake,161 Middletown,Controller,,Herb W Morgan,Republican,344
+Lake,161 Middletown,Controller,,Malia M. Cohen,Democratic,371
+Lake,211 Clearlake,Controller,,Herb W Morgan,Republican,394
+Lake,211 Clearlake,Controller,,Malia M. Cohen,Democratic,568
+Lake,217 Clearlake,Controller,,Herb W Morgan,Republican,147
+Lake,217 Clearlake,Controller,,Malia M. Cohen,Democratic,232
+Lake,221 Clearlake,Controller,,Herb W Morgan,Republican,286
+Lake,221 Clearlake,Controller,,Malia M. Cohen,Democratic,373
+Lake,225 Clearlake,Controller,,Herb W Morgan,Republican,227
+Lake,225 Clearlake,Controller,,Malia M. Cohen,Democratic,430
+Lake,251 Bally Peak,Controller,,Herb W Morgan,Republican,4
+Lake,251 Bally Peak,Controller,,Malia M. Cohen,Democratic,1
+Lake,301 Gravelly,Controller,,Herb W Morgan,Republican,21
+Lake,301 Gravelly,Controller,,Malia M. Cohen,Democratic,14
+Lake,311 Upper Lake,Controller,,Herb W Morgan,Republican,508
+Lake,311 Upper Lake,Controller,,Malia M. Cohen,Democratic,403
+Lake,321 Nice,Controller,,Herb W Morgan,Republican,337
+Lake,321 Nice,Controller,,Malia M. Cohen,Democratic,424
+Lake,325 Bartlett,Controller,,Herb W Morgan,Republican,7
+Lake,325 Bartlett,Controller,,Malia M. Cohen,Democratic,7
+Lake,331 Lucerne,Controller,,Herb W Morgan,Republican,396
+Lake,331 Lucerne,Controller,,Malia M. Cohen,Democratic,541
+Lake,341 Glenhaven,Controller,,Herb W Morgan,Republican,28
+Lake,341 Glenhaven,Controller,,Malia M. Cohen,Democratic,50
+Lake,351 Clearlake Oaks,Controller,,Herb W Morgan,Republican,545
+Lake,351 Clearlake Oaks,Controller,,Malia M. Cohen,Democratic,646
+Lake,361 Sulphur Park,Controller,,Herb W Morgan,Republican,64
+Lake,361 Sulphur Park,Controller,,Malia M. Cohen,Democratic,53
+Lake,363 Lakeshore Park,Controller,,Herb W Morgan,Republican,41
+Lake,363 Lakeshore Park,Controller,,Malia M. Cohen,Democratic,48
+Lake,401 Scotts Valley,Controller,,Herb W Morgan,Republican,325
+Lake,401 Scotts Valley,Controller,,Malia M. Cohen,Democratic,277
+Lake,405 North Lakeport,Controller,,Herb W Morgan,Republican,541
+Lake,405 North Lakeport,Controller,,Malia M. Cohen,Democratic,619
+Lake,411 Lakeport,Controller,,Herb W Morgan,Republican,430
+Lake,411 Lakeport,Controller,,Malia M. Cohen,Democratic,506
+Lake,415 Lakeport,Controller,,Herb W Morgan,Republican,423
+Lake,415 Lakeport,Controller,,Malia M. Cohen,Democratic,543
+Lake,431 Finley,Controller,,Herb W Morgan,Republican,399
+Lake,431 Finley,Controller,,Malia M. Cohen,Democratic,346
+Lake,441 Soda Bay,Controller,,Herb W Morgan,Republican,89
+Lake,441 Soda Bay,Controller,,Malia M. Cohen,Democratic,100
+Lake,461 Highland Springs,Controller,,Herb W Morgan,Republican,30
+Lake,461 Highland Springs,Controller,,Malia M. Cohen,Democratic,39
+Lake,511 Kelseyville,Controller,,Herb W Morgan,Republican,641
+Lake,511 Kelseyville,Controller,,Malia M. Cohen,Democratic,729
+Lake,521 Buckingham,Controller,,Herb W Morgan,Republican,473
+Lake,521 Buckingham,Controller,,Malia M. Cohen,Democratic,610
+Lake,533 Clearlake Riviera,Controller,,Herb W Morgan,Republican,568
+Lake,533 Clearlake Riviera,Controller,,Malia M. Cohen,Democratic,656
+Lake,541 Thurston Lake,Controller,,Herb W Morgan,Republican,32
+Lake,541 Thurston Lake,Controller,,Malia M. Cohen,Democratic,43
+Lake,551 Cobb,Controller,,Herb W Morgan,Republican,483
+Lake,551 Cobb,Controller,,Malia M. Cohen,Democratic,695
+Lake,563 Whispering Pine,Controller,,Herb W Morgan,Republican,71
+Lake,563 Whispering Pine,Controller,,Malia M. Cohen,Democratic,91
+Lake,567 Boggs Mtn East,Controller,,Herb W Morgan,Republican,8
+Lake,567 Boggs Mtn East,Controller,,Malia M. Cohen,Democratic,1
+Lake,101 CL Old Hwy,Treasurer,,Eleni Kounalakis,Democratic,293
+Lake,101 CL Old Hwy,Treasurer,,Jennifer Hawks,Republican,220
+Lake,111 Lower Lake,Treasurer,,Eleni Kounalakis,Democratic,154
+Lake,111 Lower Lake,Treasurer,,Jennifer Hawks,Republican,173
+Lake,113 Lower Lake South,Treasurer,,Eleni Kounalakis,Democratic,185
+Lake,113 Lower Lake South,Treasurer,,Jennifer Hawks,Republican,237
+Lake,125 Morgan Valley,Treasurer,,Eleni Kounalakis,Democratic,69
+Lake,125 Morgan Valley,Treasurer,,Jennifer Hawks,Republican,65
+Lake,127 Noble Ranch,Treasurer,,Eleni Kounalakis,Democratic,38
+Lake,127 Noble Ranch,Treasurer,,Jennifer Hawks,Republican,38
+Lake,131 Hidden Valley,Treasurer,,Eleni Kounalakis,Democratic,841
+Lake,131 Hidden Valley,Treasurer,,Jennifer Hawks,Republican,730
+Lake,139 Hidden Valley,Treasurer,,Eleni Kounalakis,Democratic,363
+Lake,139 Hidden Valley,Treasurer,,Jennifer Hawks,Republican,356
+Lake,153 Coyote Valley,Treasurer,,Eleni Kounalakis,Democratic,26
+Lake,153 Coyote Valley,Treasurer,,Jennifer Hawks,Republican,49
+Lake,161 Middletown,Treasurer,,Eleni Kounalakis,Democratic,373
+Lake,161 Middletown,Treasurer,,Jennifer Hawks,Republican,343
+Lake,211 Clearlake,Treasurer,,Eleni Kounalakis,Democratic,567
+Lake,211 Clearlake,Treasurer,,Jennifer Hawks,Republican,394
+Lake,217 Clearlake,Treasurer,,Eleni Kounalakis,Democratic,224
+Lake,217 Clearlake,Treasurer,,Jennifer Hawks,Republican,151
+Lake,221 Clearlake,Treasurer,,Eleni Kounalakis,Democratic,362
+Lake,221 Clearlake,Treasurer,,Jennifer Hawks,Republican,290
+Lake,225 Clearlake,Treasurer,,Eleni Kounalakis,Democratic,429
+Lake,225 Clearlake,Treasurer,,Jennifer Hawks,Republican,227
+Lake,251 Bally Peak,Treasurer,,Eleni Kounalakis,Democratic,1
+Lake,251 Bally Peak,Treasurer,,Jennifer Hawks,Republican,4
+Lake,301 Gravelly,Treasurer,,Eleni Kounalakis,Democratic,14
+Lake,301 Gravelly,Treasurer,,Jennifer Hawks,Republican,21
+Lake,311 Upper Lake,Treasurer,,Eleni Kounalakis,Democratic,391
+Lake,311 Upper Lake,Treasurer,,Jennifer Hawks,Republican,521
+Lake,321 Nice,Treasurer,,Eleni Kounalakis,Democratic,415
+Lake,321 Nice,Treasurer,,Jennifer Hawks,Republican,344
+Lake,325 Bartlett,Treasurer,,Eleni Kounalakis,Democratic,6
+Lake,325 Bartlett,Treasurer,,Jennifer Hawks,Republican,8
+Lake,331 Lucerne,Treasurer,,Eleni Kounalakis,Democratic,528
+Lake,331 Lucerne,Treasurer,,Jennifer Hawks,Republican,415
+Lake,341 Glenhaven,Treasurer,,Eleni Kounalakis,Democratic,51
+Lake,341 Glenhaven,Treasurer,,Jennifer Hawks,Republican,28
+Lake,351 Clearlake Oaks,Treasurer,,Eleni Kounalakis,Democratic,629
+Lake,351 Clearlake Oaks,Treasurer,,Jennifer Hawks,Republican,555
+Lake,361 Sulphur Park,Treasurer,,Eleni Kounalakis,Democratic,53
+Lake,361 Sulphur Park,Treasurer,,Jennifer Hawks,Republican,64
+Lake,363 Lakeshore Park,Treasurer,,Eleni Kounalakis,Democratic,46
+Lake,363 Lakeshore Park,Treasurer,,Jennifer Hawks,Republican,41
+Lake,401 Scotts Valley,Treasurer,,Eleni Kounalakis,Democratic,269
+Lake,401 Scotts Valley,Treasurer,,Jennifer Hawks,Republican,329
+Lake,405 North Lakeport,Treasurer,,Eleni Kounalakis,Democratic,600
+Lake,405 North Lakeport,Treasurer,,Jennifer Hawks,Republican,558
+Lake,411 Lakeport,Treasurer,,Eleni Kounalakis,Democratic,502
+Lake,411 Lakeport,Treasurer,,Jennifer Hawks,Republican,428
+Lake,415 Lakeport,Treasurer,,Eleni Kounalakis,Democratic,527
+Lake,415 Lakeport,Treasurer,,Jennifer Hawks,Republican,435
+Lake,431 Finley,Treasurer,,Eleni Kounalakis,Democratic,342
+Lake,431 Finley,Treasurer,,Jennifer Hawks,Republican,399
+Lake,441 Soda Bay,Treasurer,,Eleni Kounalakis,Democratic,99
+Lake,441 Soda Bay,Treasurer,,Jennifer Hawks,Republican,88
+Lake,461 Highland Springs,Treasurer,,Eleni Kounalakis,Democratic,40
+Lake,461 Highland Springs,Treasurer,,Jennifer Hawks,Republican,29
+Lake,511 Kelseyville,Treasurer,,Eleni Kounalakis,Democratic,712
+Lake,511 Kelseyville,Treasurer,,Jennifer Hawks,Republican,653
+Lake,521 Buckingham,Treasurer,,Eleni Kounalakis,Democratic,615
+Lake,521 Buckingham,Treasurer,,Jennifer Hawks,Republican,471
+Lake,533 Clearlake Riviera,Treasurer,,Eleni Kounalakis,Democratic,662
+Lake,533 Clearlake Riviera,Treasurer,,Jennifer Hawks,Republican,561
+Lake,541 Thurston Lake,Treasurer,,Eleni Kounalakis,Democratic,42
+Lake,541 Thurston Lake,Treasurer,,Jennifer Hawks,Republican,31
+Lake,551 Cobb,Treasurer,,Eleni Kounalakis,Democratic,695
+Lake,551 Cobb,Treasurer,,Jennifer Hawks,Republican,476
+Lake,563 Whispering Pine,Treasurer,,Eleni Kounalakis,Democratic,85
+Lake,563 Whispering Pine,Treasurer,,Jennifer Hawks,Republican,76
+Lake,567 Boggs Mtn East,Treasurer,,Eleni Kounalakis,Democratic,1
+Lake,567 Boggs Mtn East,Treasurer,,Jennifer Hawks,Republican,8
+Lake,101 CL Old Hwy,Attorney General,,Michael E. Gates,Republican,225
+Lake,101 CL Old Hwy,Attorney General,,Rob Bonta,Democratic,289
+Lake,111 Lower Lake,Attorney General,,Michael E. Gates,Republican,176
+Lake,111 Lower Lake,Attorney General,,Rob Bonta,Democratic,149
+Lake,113 Lower Lake South,Attorney General,,Michael E. Gates,Republican,233
+Lake,113 Lower Lake South,Attorney General,,Rob Bonta,Democratic,189
+Lake,125 Morgan Valley,Attorney General,,Michael E. Gates,Republican,67
+Lake,125 Morgan Valley,Attorney General,,Rob Bonta,Democratic,68
+Lake,127 Noble Ranch,Attorney General,,Michael E. Gates,Republican,38
+Lake,127 Noble Ranch,Attorney General,,Rob Bonta,Democratic,38
+Lake,131 Hidden Valley,Attorney General,,Michael E. Gates,Republican,745
+Lake,131 Hidden Valley,Attorney General,,Rob Bonta,Democratic,834
+Lake,139 Hidden Valley,Attorney General,,Michael E. Gates,Republican,368
+Lake,139 Hidden Valley,Attorney General,,Rob Bonta,Democratic,356
+Lake,153 Coyote Valley,Attorney General,,Michael E. Gates,Republican,51
+Lake,153 Coyote Valley,Attorney General,,Rob Bonta,Democratic,24
+Lake,161 Middletown,Attorney General,,Michael E. Gates,Republican,344
+Lake,161 Middletown,Attorney General,,Rob Bonta,Democratic,369
+Lake,211 Clearlake,Attorney General,,Michael E. Gates,Republican,401
+Lake,211 Clearlake,Attorney General,,Rob Bonta,Democratic,567
+Lake,217 Clearlake,Attorney General,,Michael E. Gates,Republican,154
+Lake,217 Clearlake,Attorney General,,Rob Bonta,Democratic,224
+Lake,221 Clearlake,Attorney General,,Michael E. Gates,Republican,301
+Lake,221 Clearlake,Attorney General,,Rob Bonta,Democratic,354
+Lake,225 Clearlake,Attorney General,,Michael E. Gates,Republican,229
+Lake,225 Clearlake,Attorney General,,Rob Bonta,Democratic,429
+Lake,251 Bally Peak,Attorney General,,Michael E. Gates,Republican,4
+Lake,251 Bally Peak,Attorney General,,Rob Bonta,Democratic,1
+Lake,301 Gravelly,Attorney General,,Michael E. Gates,Republican,22
+Lake,301 Gravelly,Attorney General,,Rob Bonta,Democratic,12
+Lake,311 Upper Lake,Attorney General,,Michael E. Gates,Republican,520
+Lake,311 Upper Lake,Attorney General,,Rob Bonta,Democratic,394
+Lake,321 Nice,Attorney General,,Michael E. Gates,Republican,340
+Lake,321 Nice,Attorney General,,Rob Bonta,Democratic,418
+Lake,325 Bartlett,Attorney General,,Michael E. Gates,Republican,8
+Lake,325 Bartlett,Attorney General,,Rob Bonta,Democratic,6
+Lake,331 Lucerne,Attorney General,,Michael E. Gates,Republican,410
+Lake,331 Lucerne,Attorney General,,Rob Bonta,Democratic,534
+Lake,341 Glenhaven,Attorney General,,Michael E. Gates,Republican,26
+Lake,341 Glenhaven,Attorney General,,Rob Bonta,Democratic,53
+Lake,351 Clearlake Oaks,Attorney General,,Michael E. Gates,Republican,561
+Lake,351 Clearlake Oaks,Attorney General,,Rob Bonta,Democratic,630
+Lake,361 Sulphur Park,Attorney General,,Michael E. Gates,Republican,67
+Lake,361 Sulphur Park,Attorney General,,Rob Bonta,Democratic,51
+Lake,363 Lakeshore Park,Attorney General,,Michael E. Gates,Republican,40
+Lake,363 Lakeshore Park,Attorney General,,Rob Bonta,Democratic,48
+Lake,401 Scotts Valley,Attorney General,,Michael E. Gates,Republican,335
+Lake,401 Scotts Valley,Attorney General,,Rob Bonta,Democratic,270
+Lake,405 North Lakeport,Attorney General,,Michael E. Gates,Republican,557
+Lake,405 North Lakeport,Attorney General,,Rob Bonta,Democratic,603
+Lake,411 Lakeport,Attorney General,,Michael E. Gates,Republican,430
+Lake,411 Lakeport,Attorney General,,Rob Bonta,Democratic,506
+Lake,415 Lakeport,Attorney General,,Michael E. Gates,Republican,432
+Lake,415 Lakeport,Attorney General,,Rob Bonta,Democratic,541
+Lake,431 Finley,Attorney General,,Michael E. Gates,Republican,404
+Lake,431 Finley,Attorney General,,Rob Bonta,Democratic,338
+Lake,441 Soda Bay,Attorney General,,Michael E. Gates,Republican,90
+Lake,441 Soda Bay,Attorney General,,Rob Bonta,Democratic,101
+Lake,461 Highland Springs,Attorney General,,Michael E. Gates,Republican,29
+Lake,461 Highland Springs,Attorney General,,Rob Bonta,Democratic,42
+Lake,511 Kelseyville,Attorney General,,Michael E. Gates,Republican,659
+Lake,511 Kelseyville,Attorney General,,Rob Bonta,Democratic,715
+Lake,521 Buckingham,Attorney General,,Michael E. Gates,Republican,477
+Lake,521 Buckingham,Attorney General,,Rob Bonta,Democratic,613
+Lake,533 Clearlake Riviera,Attorney General,,Michael E. Gates,Republican,571
+Lake,533 Clearlake Riviera,Attorney General,,Rob Bonta,Democratic,656
+Lake,541 Thurston Lake,Attorney General,,Michael E. Gates,Republican,33
+Lake,541 Thurston Lake,Attorney General,,Rob Bonta,Democratic,41
+Lake,551 Cobb,Attorney General,,Michael E. Gates,Republican,495
+Lake,551 Cobb,Attorney General,,Rob Bonta,Democratic,685
+Lake,563 Whispering Pine,Attorney General,,Michael E. Gates,Republican,74
+Lake,563 Whispering Pine,Attorney General,,Rob Bonta,Democratic,90
+Lake,567 Boggs Mtn East,Attorney General,,Michael E. Gates,Republican,8
+Lake,567 Boggs Mtn East,Attorney General,,Rob Bonta,Democratic,1
+Lake,101 CL Old Hwy,Insurance Commissioner,,Ben Allen,Democratic,180
+Lake,101 CL Old Hwy,Insurance Commissioner,,Jane Kim,Democratic,234
+Lake,111 Lower Lake,Insurance Commissioner,,Ben Allen,Democratic,100
+Lake,111 Lower Lake,Insurance Commissioner,,Jane Kim,Democratic,140
+Lake,113 Lower Lake South,Insurance Commissioner,,Ben Allen,Democratic,151
+Lake,113 Lower Lake South,Insurance Commissioner,,Jane Kim,Democratic,161
+Lake,125 Morgan Valley,Insurance Commissioner,,Ben Allen,Democratic,49
+Lake,125 Morgan Valley,Insurance Commissioner,,Jane Kim,Democratic,49
+Lake,127 Noble Ranch,Insurance Commissioner,,Ben Allen,Democratic,37
+Lake,127 Noble Ranch,Insurance Commissioner,,Jane Kim,Democratic,24
+Lake,131 Hidden Valley,Insurance Commissioner,,Ben Allen,Democratic,617
+Lake,131 Hidden Valley,Insurance Commissioner,,Jane Kim,Democratic,645
+Lake,139 Hidden Valley,Insurance Commissioner,,Ben Allen,Democratic,309
+Lake,139 Hidden Valley,Insurance Commissioner,,Jane Kim,Democratic,281
+Lake,153 Coyote Valley,Insurance Commissioner,,Ben Allen,Democratic,25
+Lake,153 Coyote Valley,Insurance Commissioner,,Jane Kim,Democratic,35
+Lake,161 Middletown,Insurance Commissioner,,Ben Allen,Democratic,295
+Lake,161 Middletown,Insurance Commissioner,,Jane Kim,Democratic,288
+Lake,211 Clearlake,Insurance Commissioner,,Ben Allen,Democratic,415
+Lake,211 Clearlake,Insurance Commissioner,,Jane Kim,Democratic,402
+Lake,217 Clearlake,Insurance Commissioner,,Ben Allen,Democratic,168
+Lake,217 Clearlake,Insurance Commissioner,,Jane Kim,Democratic,161
+Lake,221 Clearlake,Insurance Commissioner,,Ben Allen,Democratic,278
+Lake,221 Clearlake,Insurance Commissioner,,Jane Kim,Democratic,263
+Lake,225 Clearlake,Insurance Commissioner,,Ben Allen,Democratic,276
+Lake,225 Clearlake,Insurance Commissioner,,Jane Kim,Democratic,284
+Lake,251 Bally Peak,Insurance Commissioner,,Ben Allen,Democratic,4
+Lake,251 Bally Peak,Insurance Commissioner,,Jane Kim,Democratic,1
+Lake,301 Gravelly,Insurance Commissioner,,Ben Allen,Democratic,12
+Lake,301 Gravelly,Insurance Commissioner,,Jane Kim,Democratic,15
+Lake,311 Upper Lake,Insurance Commissioner,,Ben Allen,Democratic,373
+Lake,311 Upper Lake,Insurance Commissioner,,Jane Kim,Democratic,333
+Lake,321 Nice,Insurance Commissioner,,Ben Allen,Democratic,326
+Lake,321 Nice,Insurance Commissioner,,Jane Kim,Democratic,308
+Lake,325 Bartlett,Insurance Commissioner,,Ben Allen,Democratic,6
+Lake,325 Bartlett,Insurance Commissioner,,Jane Kim,Democratic,5
+Lake,331 Lucerne,Insurance Commissioner,,Ben Allen,Democratic,370
+Lake,331 Lucerne,Insurance Commissioner,,Jane Kim,Democratic,423
+Lake,341 Glenhaven,Insurance Commissioner,,Ben Allen,Democratic,46
+Lake,341 Glenhaven,Insurance Commissioner,,Jane Kim,Democratic,23
+Lake,351 Clearlake Oaks,Insurance Commissioner,,Ben Allen,Democratic,439
+Lake,351 Clearlake Oaks,Insurance Commissioner,,Jane Kim,Democratic,513
+Lake,361 Sulphur Park,Insurance Commissioner,,Ben Allen,Democratic,49
+Lake,361 Sulphur Park,Insurance Commissioner,,Jane Kim,Democratic,33
+Lake,363 Lakeshore Park,Insurance Commissioner,,Ben Allen,Democratic,39
+Lake,363 Lakeshore Park,Insurance Commissioner,,Jane Kim,Democratic,29
+Lake,401 Scotts Valley,Insurance Commissioner,,Ben Allen,Democratic,240
+Lake,401 Scotts Valley,Insurance Commissioner,,Jane Kim,Democratic,234
+Lake,405 North Lakeport,Insurance Commissioner,,Ben Allen,Democratic,477
+Lake,405 North Lakeport,Insurance Commissioner,,Jane Kim,Democratic,447
+Lake,411 Lakeport,Insurance Commissioner,,Ben Allen,Democratic,333
+Lake,411 Lakeport,Insurance Commissioner,,Jane Kim,Democratic,385
+Lake,415 Lakeport,Insurance Commissioner,,Ben Allen,Democratic,369
+Lake,415 Lakeport,Insurance Commissioner,,Jane Kim,Democratic,408
+Lake,431 Finley,Insurance Commissioner,,Ben Allen,Democratic,300
+Lake,431 Finley,Insurance Commissioner,,Jane Kim,Democratic,258
+Lake,441 Soda Bay,Insurance Commissioner,,Ben Allen,Democratic,78
+Lake,441 Soda Bay,Insurance Commissioner,,Jane Kim,Democratic,70
+Lake,461 Highland Springs,Insurance Commissioner,,Ben Allen,Democratic,36
+Lake,461 Highland Springs,Insurance Commissioner,,Jane Kim,Democratic,19
+Lake,511 Kelseyville,Insurance Commissioner,,Ben Allen,Democratic,591
+Lake,511 Kelseyville,Insurance Commissioner,,Jane Kim,Democratic,516
+Lake,521 Buckingham,Insurance Commissioner,,Ben Allen,Democratic,482
+Lake,521 Buckingham,Insurance Commissioner,,Jane Kim,Democratic,395
+Lake,533 Clearlake Riviera,Insurance Commissioner,,Ben Allen,Democratic,497
+Lake,533 Clearlake Riviera,Insurance Commissioner,,Jane Kim,Democratic,482
+Lake,541 Thurston Lake,Insurance Commissioner,,Ben Allen,Democratic,33
+Lake,541 Thurston Lake,Insurance Commissioner,,Jane Kim,Democratic,28
+Lake,551 Cobb,Insurance Commissioner,,Ben Allen,Democratic,484
+Lake,551 Cobb,Insurance Commissioner,,Jane Kim,Democratic,497
+Lake,563 Whispering Pine,Insurance Commissioner,,Ben Allen,Democratic,59
+Lake,563 Whispering Pine,Insurance Commissioner,,Jane Kim,Democratic,74
+Lake,567 Boggs Mtn East,Insurance Commissioner,,Ben Allen,Democratic,2
+Lake,567 Boggs Mtn East,Insurance Commissioner,,Jane Kim,Democratic,5
+Lake,101 CL Old Hwy,Board of Equalization,2,Sally J. Lieber,Democratic,241
+Lake,101 CL Old Hwy,Board of Equalization,2,John Pimentel,Democratic,162
+Lake,111 Lower Lake,Board of Equalization,2,Sally J. Lieber,Democratic,137
+Lake,111 Lower Lake,Board of Equalization,2,John Pimentel,Democratic,89
+Lake,113 Lower Lake South,Board of Equalization,2,Sally J. Lieber,Democratic,165
+Lake,113 Lower Lake South,Board of Equalization,2,John Pimentel,Democratic,132
+Lake,125 Morgan Valley,Board of Equalization,2,Sally J. Lieber,Democratic,60
+Lake,125 Morgan Valley,Board of Equalization,2,John Pimentel,Democratic,33
+Lake,127 Noble Ranch,Board of Equalization,2,Sally J. Lieber,Democratic,35
+Lake,127 Noble Ranch,Board of Equalization,2,John Pimentel,Democratic,22
+Lake,131 Hidden Valley,Board of Equalization,2,Sally J. Lieber,Democratic,741
+Lake,131 Hidden Valley,Board of Equalization,2,John Pimentel,Democratic,482
+Lake,139 Hidden Valley,Board of Equalization,2,Sally J. Lieber,Democratic,319
+Lake,139 Hidden Valley,Board of Equalization,2,John Pimentel,Democratic,252
+Lake,153 Coyote Valley,Board of Equalization,2,Sally J. Lieber,Democratic,24
+Lake,153 Coyote Valley,Board of Equalization,2,John Pimentel,Democratic,33
+Lake,161 Middletown,Board of Equalization,2,Sally J. Lieber,Democratic,301
+Lake,161 Middletown,Board of Equalization,2,John Pimentel,Democratic,256
+Lake,211 Clearlake,Board of Equalization,2,Sally J. Lieber,Democratic,501
+Lake,211 Clearlake,Board of Equalization,2,John Pimentel,Democratic,292
+Lake,217 Clearlake,Board of Equalization,2,Sally J. Lieber,Democratic,189
+Lake,217 Clearlake,Board of Equalization,2,John Pimentel,Democratic,126
+Lake,221 Clearlake,Board of Equalization,2,Sally J. Lieber,Democratic,294
+Lake,221 Clearlake,Board of Equalization,2,John Pimentel,Democratic,226
+Lake,225 Clearlake,Board of Equalization,2,Sally J. Lieber,Democratic,322
+Lake,225 Clearlake,Board of Equalization,2,John Pimentel,Democratic,226
+Lake,251 Bally Peak,Board of Equalization,2,Sally J. Lieber,Democratic,2
+Lake,251 Bally Peak,Board of Equalization,2,John Pimentel,Democratic,2
+Lake,301 Gravelly,Board of Equalization,2,Sally J. Lieber,Democratic,13
+Lake,301 Gravelly,Board of Equalization,2,John Pimentel,Democratic,11
+Lake,311 Upper Lake,Board of Equalization,2,Sally J. Lieber,Democratic,369
+Lake,311 Upper Lake,Board of Equalization,2,John Pimentel,Democratic,309
+Lake,321 Nice,Board of Equalization,2,Sally J. Lieber,Democratic,348
+Lake,321 Nice,Board of Equalization,2,John Pimentel,Democratic,258
+Lake,325 Bartlett,Board of Equalization,2,Sally J. Lieber,Democratic,3
+Lake,325 Bartlett,Board of Equalization,2,John Pimentel,Democratic,8
+Lake,331 Lucerne,Board of Equalization,2,Sally J. Lieber,Democratic,478
+Lake,331 Lucerne,Board of Equalization,2,John Pimentel,Democratic,298
+Lake,341 Glenhaven,Board of Equalization,2,Sally J. Lieber,Democratic,46
+Lake,341 Glenhaven,Board of Equalization,2,John Pimentel,Democratic,22
+Lake,351 Clearlake Oaks,Board of Equalization,2,Sally J. Lieber,Democratic,558
+Lake,351 Clearlake Oaks,Board of Equalization,2,John Pimentel,Democratic,360
+Lake,361 Sulphur Park,Board of Equalization,2,Sally J. Lieber,Democratic,54
+Lake,361 Sulphur Park,Board of Equalization,2,John Pimentel,Democratic,26
+Lake,363 Lakeshore Park,Board of Equalization,2,Sally J. Lieber,Democratic,39
+Lake,363 Lakeshore Park,Board of Equalization,2,John Pimentel,Democratic,27
+Lake,401 Scotts Valley,Board of Equalization,2,Sally J. Lieber,Democratic,273
+Lake,401 Scotts Valley,Board of Equalization,2,John Pimentel,Democratic,165
+Lake,405 North Lakeport,Board of Equalization,2,Sally J. Lieber,Democratic,547
+Lake,405 North Lakeport,Board of Equalization,2,John Pimentel,Democratic,351
+Lake,411 Lakeport,Board of Equalization,2,Sally J. Lieber,Democratic,416
+Lake,411 Lakeport,Board of Equalization,2,John Pimentel,Democratic,278
+Lake,415 Lakeport,Board of Equalization,2,Sally J. Lieber,Democratic,479
+Lake,415 Lakeport,Board of Equalization,2,John Pimentel,Democratic,277
+Lake,431 Finley,Board of Equalization,2,Sally J. Lieber,Democratic,309
+Lake,431 Finley,Board of Equalization,2,John Pimentel,Democratic,240
+Lake,441 Soda Bay,Board of Equalization,2,Sally J. Lieber,Democratic,79
+Lake,441 Soda Bay,Board of Equalization,2,John Pimentel,Democratic,58
+Lake,461 Highland Springs,Board of Equalization,2,Sally J. Lieber,Democratic,36
+Lake,461 Highland Springs,Board of Equalization,2,John Pimentel,Democratic,15
+Lake,511 Kelseyville,Board of Equalization,2,Sally J. Lieber,Democratic,635
+Lake,511 Kelseyville,Board of Equalization,2,John Pimentel,Democratic,442
+Lake,521 Buckingham,Board of Equalization,2,Sally J. Lieber,Democratic,537
+Lake,521 Buckingham,Board of Equalization,2,John Pimentel,Democratic,314
+Lake,533 Clearlake Riviera,Board of Equalization,2,Sally J. Lieber,Democratic,587
+Lake,533 Clearlake Riviera,Board of Equalization,2,John Pimentel,Democratic,351
+Lake,541 Thurston Lake,Board of Equalization,2,Sally J. Lieber,Democratic,40
+Lake,541 Thurston Lake,Board of Equalization,2,John Pimentel,Democratic,19
+Lake,551 Cobb,Board of Equalization,2,Sally J. Lieber,Democratic,620
+Lake,551 Cobb,Board of Equalization,2,John Pimentel,Democratic,318
+Lake,563 Whispering Pine,Board of Equalization,2,Sally J. Lieber,Democratic,83
+Lake,563 Whispering Pine,Board of Equalization,2,John Pimentel,Democratic,48
+Lake,567 Boggs Mtn East,Board of Equalization,2,Sally J. Lieber,Democratic,1
+Lake,567 Boggs Mtn East,Board of Equalization,2,John Pimentel,Democratic,5
+Lake,101 CL Old Hwy,U.S. House,1,Mike McGuire,Democratic,295
+Lake,101 CL Old Hwy,U.S. House,1,James Gallagher,Republican,221
+Lake,111 Lower Lake,U.S. House,1,Mike McGuire,Democratic,156
+Lake,111 Lower Lake,U.S. House,1,James Gallagher,Republican,171
+Lake,127 Noble Ranch,U.S. House,1,Mike McGuire,Democratic,40
+Lake,127 Noble Ranch,U.S. House,1,James Gallagher,Republican,36
+Lake,131 Hidden Valley,U.S. House,1,Mike McGuire,Democratic,871
+Lake,131 Hidden Valley,U.S. House,1,James Gallagher,Republican,721
+Lake,211 Clearlake,U.S. House,1,Mike McGuire,Democratic,573
+Lake,211 Clearlake,U.S. House,1,James Gallagher,Republican,401
+Lake,217 Clearlake,U.S. House,1,Mike McGuire,Democratic,221
+Lake,217 Clearlake,U.S. House,1,James Gallagher,Republican,156
+Lake,221 Clearlake,U.S. House,1,Mike McGuire,Democratic,368
+Lake,221 Clearlake,U.S. House,1,James Gallagher,Republican,286
+Lake,225 Clearlake,U.S. House,1,Mike McGuire,Democratic,428
+Lake,225 Clearlake,U.S. House,1,James Gallagher,Republican,234
+Lake,301 Gravelly,U.S. House,1,Mike McGuire,Democratic,12
+Lake,301 Gravelly,U.S. House,1,James Gallagher,Republican,20
+Lake,311 Upper Lake,U.S. House,1,Mike McGuire,Democratic,394
+Lake,311 Upper Lake,U.S. House,1,James Gallagher,Republican,520
+Lake,321 Nice,U.S. House,1,Mike McGuire,Democratic,422
+Lake,321 Nice,U.S. House,1,James Gallagher,Republican,337
+Lake,325 Bartlett,U.S. House,1,Mike McGuire,Democratic,5
+Lake,325 Bartlett,U.S. House,1,James Gallagher,Republican,9
+Lake,331 Lucerne,U.S. House,1,Mike McGuire,Democratic,537
+Lake,331 Lucerne,U.S. House,1,James Gallagher,Republican,411
+Lake,341 Glenhaven,U.S. House,1,Mike McGuire,Democratic,53
+Lake,341 Glenhaven,U.S. House,1,James Gallagher,Republican,27
+Lake,351 Clearlake Oaks,U.S. House,1,Mike McGuire,Democratic,650
+Lake,351 Clearlake Oaks,U.S. House,1,James Gallagher,Republican,546
+Lake,361 Sulphur Park,U.S. House,1,Mike McGuire,Democratic,54
+Lake,361 Sulphur Park,U.S. House,1,James Gallagher,Republican,63
+Lake,363 Lakeshore Park,U.S. House,1,Mike McGuire,Democratic,49
+Lake,363 Lakeshore Park,U.S. House,1,James Gallagher,Republican,39
+Lake,401 Scotts Valley,U.S. House,1,Mike McGuire,Democratic,288
+Lake,401 Scotts Valley,U.S. House,1,James Gallagher,Republican,319
+Lake,405 North Lakeport,U.S. House,1,Mike McGuire,Democratic,623
+Lake,405 North Lakeport,U.S. House,1,James Gallagher,Republican,544
+Lake,411 Lakeport,U.S. House,1,Mike McGuire,Democratic,514
+Lake,411 Lakeport,U.S. House,1,James Gallagher,Republican,422
+Lake,415 Lakeport,U.S. House,1,Mike McGuire,Democratic,549
+Lake,415 Lakeport,U.S. House,1,James Gallagher,Republican,431
+Lake,431 Finley,U.S. House,1,Mike McGuire,Democratic,348
+Lake,431 Finley,U.S. House,1,James Gallagher,Republican,405
+Lake,441 Soda Bay,U.S. House,1,Mike McGuire,Democratic,102
+Lake,441 Soda Bay,U.S. House,1,James Gallagher,Republican,89
+Lake,461 Highland Springs,U.S. House,1,Mike McGuire,Democratic,41
+Lake,461 Highland Springs,U.S. House,1,James Gallagher,Republican,30
+Lake,511 Kelseyville,U.S. House,1,Mike McGuire,Democratic,739
+Lake,511 Kelseyville,U.S. House,1,James Gallagher,Republican,632
+Lake,521 Buckingham,U.S. House,1,Mike McGuire,Democratic,637
+Lake,521 Buckingham,U.S. House,1,James Gallagher,Republican,449
+Lake,533 Clearlake Riviera,U.S. House,1,Mike McGuire,Democratic,663
+Lake,533 Clearlake Riviera,U.S. House,1,James Gallagher,Republican,558
+Lake,541 Thurston Lake,U.S. House,1,Mike McGuire,Democratic,41
+Lake,541 Thurston Lake,U.S. House,1,James Gallagher,Republican,35
+Lake,551 Cobb,U.S. House,1,Mike McGuire,Democratic,711
+Lake,551 Cobb,U.S. House,1,James Gallagher,Republican,475
+Lake,113 Lower Lake South,U.S. House,4,Mike Thompson,Democratic,127
+Lake,113 Lower Lake South,U.S. House,4,Eric Jones,Democratic,225
+Lake,125 Morgan Valley,U.S. House,4,Mike Thompson,Democratic,51
+Lake,125 Morgan Valley,U.S. House,4,Eric Jones,Democratic,64
+Lake,139 Hidden Valley,U.S. House,4,Mike Thompson,Democratic,246
+Lake,139 Hidden Valley,U.S. House,4,Eric Jones,Democratic,397
+Lake,153 Coyote Valley,U.S. House,4,Mike Thompson,Democratic,23
+Lake,153 Coyote Valley,U.S. House,4,Eric Jones,Democratic,44
+Lake,161 Middletown,U.S. House,4,Mike Thompson,Democratic,286
+Lake,161 Middletown,U.S. House,4,Eric Jones,Democratic,353
+Lake,251 Bally Peak,U.S. House,4,Mike Thompson,Democratic,3
+Lake,251 Bally Peak,U.S. House,4,Eric Jones,Democratic,2
+Lake,563 Whispering Pine,U.S. House,4,Mike Thompson,Democratic,64
+Lake,563 Whispering Pine,U.S. House,4,Eric Jones,Democratic,79
+Lake,567 Boggs Mtn East,U.S. House,4,Mike Thompson,Democratic,2
+Lake,567 Boggs Mtn East,U.S. House,4,Eric Jones,Democratic,5
+Lake,101 CL Old Hwy,State Senate,2,Tief Gibbs,Republican,218
+Lake,101 CL Old Hwy,State Senate,2,Damon Connolly,Democratic,292
+Lake,111 Lower Lake,State Senate,2,Tief Gibbs,Republican,178
+Lake,111 Lower Lake,State Senate,2,Damon Connolly,Democratic,149
+Lake,113 Lower Lake South,State Senate,2,Tief Gibbs,Republican,232
+Lake,113 Lower Lake South,State Senate,2,Damon Connolly,Democratic,183
+Lake,125 Morgan Valley,State Senate,2,Tief Gibbs,Republican,66
+Lake,125 Morgan Valley,State Senate,2,Damon Connolly,Democratic,69
+Lake,127 Noble Ranch,State Senate,2,Tief Gibbs,Republican,37
+Lake,127 Noble Ranch,State Senate,2,Damon Connolly,Democratic,39
+Lake,131 Hidden Valley,State Senate,2,Tief Gibbs,Republican,705
+Lake,131 Hidden Valley,State Senate,2,Damon Connolly,Democratic,857
+Lake,139 Hidden Valley,State Senate,2,Tief Gibbs,Republican,347
+Lake,139 Hidden Valley,State Senate,2,Damon Connolly,Democratic,363
+Lake,153 Coyote Valley,State Senate,2,Tief Gibbs,Republican,50
+Lake,153 Coyote Valley,State Senate,2,Damon Connolly,Democratic,24
+Lake,161 Middletown,State Senate,2,Tief Gibbs,Republican,335
+Lake,161 Middletown,State Senate,2,Damon Connolly,Democratic,378
+Lake,211 Clearlake,State Senate,2,Tief Gibbs,Republican,392
+Lake,211 Clearlake,State Senate,2,Damon Connolly,Democratic,570
+Lake,217 Clearlake,State Senate,2,Tief Gibbs,Republican,146
+Lake,217 Clearlake,State Senate,2,Damon Connolly,Democratic,228
+Lake,221 Clearlake,State Senate,2,Tief Gibbs,Republican,282
+Lake,221 Clearlake,State Senate,2,Damon Connolly,Democratic,365
+Lake,225 Clearlake,State Senate,2,Tief Gibbs,Republican,223
+Lake,225 Clearlake,State Senate,2,Damon Connolly,Democratic,433
+Lake,251 Bally Peak,State Senate,2,Tief Gibbs,Republican,4
+Lake,251 Bally Peak,State Senate,2,Damon Connolly,Democratic,1
+Lake,301 Gravelly,State Senate,2,Tief Gibbs,Republican,21
+Lake,301 Gravelly,State Senate,2,Damon Connolly,Democratic,13
+Lake,311 Upper Lake,State Senate,2,Tief Gibbs,Republican,516
+Lake,311 Upper Lake,State Senate,2,Damon Connolly,Democratic,392
+Lake,321 Nice,State Senate,2,Tief Gibbs,Republican,340
+Lake,321 Nice,State Senate,2,Damon Connolly,Democratic,409
+Lake,325 Bartlett,State Senate,2,Tief Gibbs,Republican,9
+Lake,325 Bartlett,State Senate,2,Damon Connolly,Democratic,5
+Lake,331 Lucerne,State Senate,2,Tief Gibbs,Republican,403
+Lake,331 Lucerne,State Senate,2,Damon Connolly,Democratic,544
+Lake,341 Glenhaven,State Senate,2,Tief Gibbs,Republican,26
+Lake,341 Glenhaven,State Senate,2,Damon Connolly,Democratic,51
+Lake,351 Clearlake Oaks,State Senate,2,Tief Gibbs,Republican,550
+Lake,351 Clearlake Oaks,State Senate,2,Damon Connolly,Democratic,630
+Lake,361 Sulphur Park,State Senate,2,Tief Gibbs,Republican,63
+Lake,361 Sulphur Park,State Senate,2,Damon Connolly,Democratic,53
+Lake,363 Lakeshore Park,State Senate,2,Tief Gibbs,Republican,38
+Lake,363 Lakeshore Park,State Senate,2,Damon Connolly,Democratic,47
+Lake,401 Scotts Valley,State Senate,2,Tief Gibbs,Republican,320
+Lake,401 Scotts Valley,State Senate,2,Damon Connolly,Democratic,278
+Lake,405 North Lakeport,State Senate,2,Tief Gibbs,Republican,543
+Lake,405 North Lakeport,State Senate,2,Damon Connolly,Democratic,609
+Lake,411 Lakeport,State Senate,2,Tief Gibbs,Republican,419
+Lake,411 Lakeport,State Senate,2,Damon Connolly,Democratic,509
+Lake,415 Lakeport,State Senate,2,Tief Gibbs,Republican,419
+Lake,415 Lakeport,State Senate,2,Damon Connolly,Democratic,539
+Lake,431 Finley,State Senate,2,Tief Gibbs,Republican,398
+Lake,431 Finley,State Senate,2,Damon Connolly,Democratic,342
+Lake,441 Soda Bay,State Senate,2,Tief Gibbs,Republican,91
+Lake,441 Soda Bay,State Senate,2,Damon Connolly,Democratic,97
+Lake,461 Highland Springs,State Senate,2,Tief Gibbs,Republican,30
+Lake,461 Highland Springs,State Senate,2,Damon Connolly,Democratic,39
+Lake,511 Kelseyville,State Senate,2,Tief Gibbs,Republican,632
+Lake,511 Kelseyville,State Senate,2,Damon Connolly,Democratic,724
+Lake,521 Buckingham,State Senate,2,Tief Gibbs,Republican,457
+Lake,521 Buckingham,State Senate,2,Damon Connolly,Democratic,625
+Lake,533 Clearlake Riviera,State Senate,2,Tief Gibbs,Republican,553
+Lake,533 Clearlake Riviera,State Senate,2,Damon Connolly,Democratic,664
+Lake,541 Thurston Lake,State Senate,2,Tief Gibbs,Republican,33
+Lake,541 Thurston Lake,State Senate,2,Damon Connolly,Democratic,41
+Lake,551 Cobb,State Senate,2,Tief Gibbs,Republican,480
+Lake,551 Cobb,State Senate,2,Damon Connolly,Democratic,691
+Lake,563 Whispering Pine,State Senate,2,Tief Gibbs,Republican,68
+Lake,563 Whispering Pine,State Senate,2,Damon Connolly,Democratic,90
+Lake,567 Boggs Mtn East,State Senate,2,Tief Gibbs,Republican,8
+Lake,567 Boggs Mtn East,State Senate,2,Damon Connolly,Democratic,1
+Lake,101 CL Old Hwy,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,377
+Lake,111 Lower Lake,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,204
+Lake,113 Lower Lake South,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,260
+Lake,125 Morgan Valley,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,84
+Lake,127 Noble Ranch,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,44
+Lake,131 Hidden Valley,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,1049
+Lake,139 Hidden Valley,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,476
+Lake,153 Coyote Valley,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,45
+Lake,161 Middletown,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,481
+Lake,211 Clearlake,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,691
+Lake,217 Clearlake,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,281
+Lake,221 Clearlake,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,474
+Lake,225 Clearlake,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,505
+Lake,251 Bally Peak,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,4
+Lake,301 Gravelly,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,18
+Lake,311 Upper Lake,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,571
+Lake,321 Nice,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,542
+Lake,325 Bartlett,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,7
+Lake,331 Lucerne,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,712
+Lake,341 Glenhaven,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,61
+Lake,351 Clearlake Oaks,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,806
+Lake,361 Sulphur Park,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,69
+Lake,363 Lakeshore Park,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,57
+Lake,401 Scotts Valley,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,363
+Lake,405 North Lakeport,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,815
+Lake,411 Lakeport,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,635
+Lake,415 Lakeport,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,649
+Lake,431 Finley,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,457
+Lake,441 Soda Bay,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,133
+Lake,461 Highland Springs,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,46
+Lake,511 Kelseyville,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,954
+Lake,521 Buckingham,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,765
+Lake,533 Clearlake Riviera,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,809
+Lake,541 Thurston Lake,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,52
+Lake,551 Cobb,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,810
+Lake,563 Whispering Pine,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,115
+Lake,567 Boggs Mtn East,State Assembly,4,Cecilia M. Aguiar-Curry,Democratic,4
+Lake,101 CL Old Hwy,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,218
+Lake,101 CL Old Hwy,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,210
+Lake,111 Lower Lake,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,134
+Lake,111 Lower Lake,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,142
+Lake,113 Lower Lake South,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,136
+Lake,113 Lower Lake South,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,200
+Lake,125 Morgan Valley,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,46
+Lake,125 Morgan Valley,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,59
+Lake,127 Noble Ranch,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,26
+Lake,127 Noble Ranch,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,27
+Lake,131 Hidden Valley,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,654
+Lake,131 Hidden Valley,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,579
+Lake,139 Hidden Valley,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,243
+Lake,139 Hidden Valley,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,304
+Lake,153 Coyote Valley,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,19
+Lake,153 Coyote Valley,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,39
+Lake,161 Middletown,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,275
+Lake,161 Middletown,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,278
+Lake,211 Clearlake,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,432
+Lake,211 Clearlake,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,378
+Lake,217 Clearlake,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,161
+Lake,217 Clearlake,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,152
+Lake,221 Clearlake,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,273
+Lake,221 Clearlake,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,262
+Lake,225 Clearlake,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,297
+Lake,225 Clearlake,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,250
+Lake,251 Bally Peak,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,3
+Lake,251 Bally Peak,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,1
+Lake,301 Gravelly,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,14
+Lake,301 Gravelly,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,11
+Lake,311 Upper Lake,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,347
+Lake,311 Upper Lake,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,393
+Lake,321 Nice,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,300
+Lake,321 Nice,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,332
+Lake,325 Bartlett,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,3
+Lake,325 Bartlett,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,7
+Lake,331 Lucerne,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,360
+Lake,331 Lucerne,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,423
+Lake,341 Glenhaven,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,40
+Lake,341 Glenhaven,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,26
+Lake,351 Clearlake Oaks,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,465
+Lake,351 Clearlake Oaks,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,478
+Lake,361 Sulphur Park,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,37
+Lake,361 Sulphur Park,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,50
+Lake,363 Lakeshore Park,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,31
+Lake,363 Lakeshore Park,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,24
+Lake,401 Scotts Valley,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,238
+Lake,401 Scotts Valley,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,233
+Lake,405 North Lakeport,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,495
+Lake,405 North Lakeport,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,472
+Lake,411 Lakeport,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,392
+Lake,411 Lakeport,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,368
+Lake,415 Lakeport,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,415
+Lake,415 Lakeport,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,395
+Lake,431 Finley,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,290
+Lake,431 Finley,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,301
+Lake,441 Soda Bay,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,77
+Lake,441 Soda Bay,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,74
+Lake,461 Highland Springs,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,20
+Lake,461 Highland Springs,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,25
+Lake,511 Kelseyville,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,578
+Lake,511 Kelseyville,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,514
+Lake,521 Buckingham,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,431
+Lake,521 Buckingham,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,372
+Lake,533 Clearlake Riviera,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,507
+Lake,533 Clearlake Riviera,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,441
+Lake,541 Thurston Lake,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,33
+Lake,541 Thurston Lake,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,29
+Lake,551 Cobb,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,509
+Lake,551 Cobb,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,412
+Lake,563 Whispering Pine,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,69
+Lake,563 Whispering Pine,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,59
+Lake,567 Boggs Mtn East,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,3
+Lake,567 Boggs Mtn East,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,3

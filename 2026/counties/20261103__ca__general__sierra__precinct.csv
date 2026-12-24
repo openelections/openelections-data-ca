@@ -1,0 +1,419 @@
+county,precinct,office,district,candidate,party,votes
+Sierra,Downieville,Governor,,Steve Hilton,Republican,97
+Sierra,Downieville,Governor,,Xavier Becerra,Democratic,51
+Sierra,Goodyears Bar,Governor,,Steve Hilton,Republican,19
+Sierra,Goodyears Bar,Governor,,Xavier Becerra,Democratic,20
+Sierra,Alleghany,Governor,,Steve Hilton,Republican,16
+Sierra,Alleghany,Governor,,Xavier Becerra,Democratic,8
+Sierra,Pike,Governor,,Steve Hilton,Republican,28
+Sierra,Pike,Governor,,Xavier Becerra,Democratic,44
+Sierra,Sierra City,Governor,,Steve Hilton,Republican,109
+Sierra,Sierra City,Governor,,Xavier Becerra,Democratic,94
+Sierra,Verdi,Governor,,Steve Hilton,Republican,19
+Sierra,Verdi,Governor,,Xavier Becerra,Democratic,40
+Sierra,Loyalton 2 Outside,Governor,,Steve Hilton,Republican,26
+Sierra,Loyalton 2 Outside,Governor,,Xavier Becerra,Democratic,7
+Sierra,Long Valley,Governor,,Steve Hilton,Republican,2
+Sierra,Long Valley,Governor,,Xavier Becerra,Democratic,1
+Sierra,Calpine,Governor,,Steve Hilton,Republican,104
+Sierra,Calpine,Governor,,Xavier Becerra,Democratic,57
+Sierra,Sattley,Governor,,Steve Hilton,Republican,21
+Sierra,Sattley,Governor,,Xavier Becerra,Democratic,9
+Sierra,Sierraville,Governor,,Steve Hilton,Republican,72
+Sierra,Sierraville,Governor,,Xavier Becerra,Democratic,74
+Sierra,Loyalton 3 Outside,Governor,,Steve Hilton,Republican,30
+Sierra,Loyalton 3 Outside,Governor,,Xavier Becerra,Democratic,12
+Sierra,Loyalton 4 East,Governor,,Steve Hilton,Republican,71
+Sierra,Loyalton 4 East,Governor,,Xavier Becerra,Democratic,28
+Sierra,Loyalton 4 West,Governor,,Steve Hilton,Republican,29
+Sierra,Loyalton 4 West,Governor,,Xavier Becerra,Democratic,15
+Sierra,Loyalton 4 South,Governor,,Steve Hilton,Republican,43
+Sierra,Loyalton 4 South,Governor,,Xavier Becerra,Democratic,22
+Sierra,Loyalton 5 West,Governor,,Steve Hilton,Republican,38
+Sierra,Loyalton 5 West,Governor,,Xavier Becerra,Democratic,25
+Sierra,Loyalton 5 Outside,Governor,,Steve Hilton,Republican,29
+Sierra,Loyalton 5 Outside,Governor,,Xavier Becerra,Democratic,9
+Sierra,Sierra Brooks No 1,Governor,,Steve Hilton,Republican,82
+Sierra,Sierra Brooks No 1,Governor,,Xavier Becerra,Democratic,29
+Sierra,Sierra Brooks No 2,Governor,,Steve Hilton,Republican,105
+Sierra,Sierra Brooks No 2,Governor,,Xavier Becerra,Democratic,36
+Sierra,Downieville,Lieutenant Governor,,Gloria Romero,Republican,98
+Sierra,Downieville,Lieutenant Governor,,Fiona Ma,Democratic,49
+Sierra,Goodyears Bar,Lieutenant Governor,,Gloria Romero,Republican,18
+Sierra,Goodyears Bar,Lieutenant Governor,,Fiona Ma,Democratic,21
+Sierra,Alleghany,Lieutenant Governor,,Gloria Romero,Republican,15
+Sierra,Alleghany,Lieutenant Governor,,Fiona Ma,Democratic,8
+Sierra,Pike,Lieutenant Governor,,Gloria Romero,Republican,27
+Sierra,Pike,Lieutenant Governor,,Fiona Ma,Democratic,45
+Sierra,Sierra City,Lieutenant Governor,,Gloria Romero,Republican,104
+Sierra,Sierra City,Lieutenant Governor,,Fiona Ma,Democratic,96
+Sierra,Verdi,Lieutenant Governor,,Gloria Romero,Republican,21
+Sierra,Verdi,Lieutenant Governor,,Fiona Ma,Democratic,36
+Sierra,Loyalton 2 Outside,Lieutenant Governor,,Gloria Romero,Republican,24
+Sierra,Loyalton 2 Outside,Lieutenant Governor,,Fiona Ma,Democratic,8
+Sierra,Long Valley,Lieutenant Governor,,Gloria Romero,Republican,2
+Sierra,Long Valley,Lieutenant Governor,,Fiona Ma,Democratic,1
+Sierra,Calpine,Lieutenant Governor,,Gloria Romero,Republican,103
+Sierra,Calpine,Lieutenant Governor,,Fiona Ma,Democratic,55
+Sierra,Sattley,Lieutenant Governor,,Gloria Romero,Republican,20
+Sierra,Sattley,Lieutenant Governor,,Fiona Ma,Democratic,10
+Sierra,Sierraville,Lieutenant Governor,,Gloria Romero,Republican,78
+Sierra,Sierraville,Lieutenant Governor,,Fiona Ma,Democratic,69
+Sierra,Loyalton 3 Outside,Lieutenant Governor,,Gloria Romero,Republican,27
+Sierra,Loyalton 3 Outside,Lieutenant Governor,,Fiona Ma,Democratic,15
+Sierra,Loyalton 4 East,Lieutenant Governor,,Gloria Romero,Republican,69
+Sierra,Loyalton 4 East,Lieutenant Governor,,Fiona Ma,Democratic,28
+Sierra,Loyalton 4 West,Lieutenant Governor,,Gloria Romero,Republican,28
+Sierra,Loyalton 4 West,Lieutenant Governor,,Fiona Ma,Democratic,15
+Sierra,Loyalton 4 South,Lieutenant Governor,,Gloria Romero,Republican,43
+Sierra,Loyalton 4 South,Lieutenant Governor,,Fiona Ma,Democratic,22
+Sierra,Loyalton 5 West,Lieutenant Governor,,Gloria Romero,Republican,39
+Sierra,Loyalton 5 West,Lieutenant Governor,,Fiona Ma,Democratic,24
+Sierra,Loyalton 5 Outside,Lieutenant Governor,,Gloria Romero,Republican,27
+Sierra,Loyalton 5 Outside,Lieutenant Governor,,Fiona Ma,Democratic,10
+Sierra,Sierra Brooks No 1,Lieutenant Governor,,Gloria Romero,Republican,76
+Sierra,Sierra Brooks No 1,Lieutenant Governor,,Fiona Ma,Democratic,30
+Sierra,Sierra Brooks No 2,Lieutenant Governor,,Gloria Romero,Republican,102
+Sierra,Sierra Brooks No 2,Lieutenant Governor,,Fiona Ma,Democratic,39
+Sierra,Downieville,Secretary of State,,Donald P. (Don) Wagner,Republican,95
+Sierra,Downieville,Secretary of State,,Shirley N. Weber,Democratic,52
+Sierra,Goodyears Bar,Secretary of State,,Donald P. (Don) Wagner,Republican,17
+Sierra,Goodyears Bar,Secretary of State,,Shirley N. Weber,Democratic,22
+Sierra,Alleghany,Secretary of State,,Donald P. (Don) Wagner,Republican,14
+Sierra,Alleghany,Secretary of State,,Shirley N. Weber,Democratic,8
+Sierra,Pike,Secretary of State,,Donald P. (Don) Wagner,Republican,28
+Sierra,Pike,Secretary of State,,Shirley N. Weber,Democratic,44
+Sierra,Sierra City,Secretary of State,,Donald P. (Don) Wagner,Republican,106
+Sierra,Sierra City,Secretary of State,,Shirley N. Weber,Democratic,93
+Sierra,Verdi,Secretary of State,,Donald P. (Don) Wagner,Republican,17
+Sierra,Verdi,Secretary of State,,Shirley N. Weber,Democratic,40
+Sierra,Loyalton 2 Outside,Secretary of State,,Donald P. (Don) Wagner,Republican,22
+Sierra,Loyalton 2 Outside,Secretary of State,,Shirley N. Weber,Democratic,9
+Sierra,Long Valley,Secretary of State,,Donald P. (Don) Wagner,Republican,2
+Sierra,Long Valley,Secretary of State,,Shirley N. Weber,Democratic,1
+Sierra,Calpine,Secretary of State,,Donald P. (Don) Wagner,Republican,102
+Sierra,Calpine,Secretary of State,,Shirley N. Weber,Democratic,57
+Sierra,Sattley,Secretary of State,,Donald P. (Don) Wagner,Republican,18
+Sierra,Sattley,Secretary of State,,Shirley N. Weber,Democratic,10
+Sierra,Sierraville,Secretary of State,,Donald P. (Don) Wagner,Republican,71
+Sierra,Sierraville,Secretary of State,,Shirley N. Weber,Democratic,76
+Sierra,Loyalton 3 Outside,Secretary of State,,Donald P. (Don) Wagner,Republican,30
+Sierra,Loyalton 3 Outside,Secretary of State,,Shirley N. Weber,Democratic,12
+Sierra,Loyalton 4 East,Secretary of State,,Donald P. (Don) Wagner,Republican,64
+Sierra,Loyalton 4 East,Secretary of State,,Shirley N. Weber,Democratic,33
+Sierra,Loyalton 4 West,Secretary of State,,Donald P. (Don) Wagner,Republican,26
+Sierra,Loyalton 4 West,Secretary of State,,Shirley N. Weber,Democratic,17
+Sierra,Loyalton 4 South,Secretary of State,,Donald P. (Don) Wagner,Republican,43
+Sierra,Loyalton 4 South,Secretary of State,,Shirley N. Weber,Democratic,22
+Sierra,Loyalton 5 West,Secretary of State,,Donald P. (Don) Wagner,Republican,37
+Sierra,Loyalton 5 West,Secretary of State,,Shirley N. Weber,Democratic,26
+Sierra,Loyalton 5 Outside,Secretary of State,,Donald P. (Don) Wagner,Republican,30
+Sierra,Loyalton 5 Outside,Secretary of State,,Shirley N. Weber,Democratic,8
+Sierra,Sierra Brooks No 1,Secretary of State,,Donald P. (Don) Wagner,Republican,76
+Sierra,Sierra Brooks No 1,Secretary of State,,Shirley N. Weber,Democratic,29
+Sierra,Sierra Brooks No 2,Secretary of State,,Donald P. (Don) Wagner,Republican,104
+Sierra,Sierra Brooks No 2,Secretary of State,,Shirley N. Weber,Democratic,37
+Sierra,Downieville,Controller,,Malia M. Cohen,Democratic,56
+Sierra,Downieville,Controller,,Herb W Morgan,Republican,91
+Sierra,Goodyears Bar,Controller,,Malia M. Cohen,Democratic,20
+Sierra,Goodyears Bar,Controller,,Herb W Morgan,Republican,19
+Sierra,Alleghany,Controller,,Malia M. Cohen,Democratic,9
+Sierra,Alleghany,Controller,,Herb W Morgan,Republican,14
+Sierra,Pike,Controller,,Malia M. Cohen,Democratic,45
+Sierra,Pike,Controller,,Herb W Morgan,Republican,27
+Sierra,Sierra City,Controller,,Malia M. Cohen,Democratic,100
+Sierra,Sierra City,Controller,,Herb W Morgan,Republican,99
+Sierra,Verdi,Controller,,Malia M. Cohen,Democratic,34
+Sierra,Verdi,Controller,,Herb W Morgan,Republican,21
+Sierra,Loyalton 2 Outside,Controller,,Malia M. Cohen,Democratic,8
+Sierra,Loyalton 2 Outside,Controller,,Herb W Morgan,Republican,23
+Sierra,Long Valley,Controller,,Malia M. Cohen,Democratic,0
+Sierra,Long Valley,Controller,,Herb W Morgan,Republican,3
+Sierra,Calpine,Controller,,Malia M. Cohen,Democratic,61
+Sierra,Calpine,Controller,,Herb W Morgan,Republican,97
+Sierra,Sattley,Controller,,Malia M. Cohen,Democratic,9
+Sierra,Sattley,Controller,,Herb W Morgan,Republican,19
+Sierra,Sierraville,Controller,,Malia M. Cohen,Democratic,78
+Sierra,Sierraville,Controller,,Herb W Morgan,Republican,68
+Sierra,Loyalton 3 Outside,Controller,,Malia M. Cohen,Democratic,11
+Sierra,Loyalton 3 Outside,Controller,,Herb W Morgan,Republican,31
+Sierra,Loyalton 4 East,Controller,,Malia M. Cohen,Democratic,32
+Sierra,Loyalton 4 East,Controller,,Herb W Morgan,Republican,64
+Sierra,Loyalton 4 West,Controller,,Malia M. Cohen,Democratic,18
+Sierra,Loyalton 4 West,Controller,,Herb W Morgan,Republican,25
+Sierra,Loyalton 4 South,Controller,,Malia M. Cohen,Democratic,24
+Sierra,Loyalton 4 South,Controller,,Herb W Morgan,Republican,40
+Sierra,Loyalton 5 West,Controller,,Malia M. Cohen,Democratic,27
+Sierra,Loyalton 5 West,Controller,,Herb W Morgan,Republican,36
+Sierra,Loyalton 5 Outside,Controller,,Malia M. Cohen,Democratic,9
+Sierra,Loyalton 5 Outside,Controller,,Herb W Morgan,Republican,29
+Sierra,Sierra Brooks No 1,Controller,,Malia M. Cohen,Democratic,26
+Sierra,Sierra Brooks No 1,Controller,,Herb W Morgan,Republican,80
+Sierra,Sierra Brooks No 2,Controller,,Malia M. Cohen,Democratic,39
+Sierra,Sierra Brooks No 2,Controller,,Herb W Morgan,Republican,100
+Sierra,Downieville,Treasurer,,Jennifer Hawks,Republican,97
+Sierra,Downieville,Treasurer,,Eleni Kounalakis,Democratic,49
+Sierra,Goodyears Bar,Treasurer,,Jennifer Hawks,Republican,18
+Sierra,Goodyears Bar,Treasurer,,Eleni Kounalakis,Democratic,21
+Sierra,Alleghany,Treasurer,,Jennifer Hawks,Republican,15
+Sierra,Alleghany,Treasurer,,Eleni Kounalakis,Democratic,8
+Sierra,Pike,Treasurer,,Jennifer Hawks,Republican,27
+Sierra,Pike,Treasurer,,Eleni Kounalakis,Democratic,45
+Sierra,Sierra City,Treasurer,,Jennifer Hawks,Republican,106
+Sierra,Sierra City,Treasurer,,Eleni Kounalakis,Democratic,95
+Sierra,Verdi,Treasurer,,Jennifer Hawks,Republican,18
+Sierra,Verdi,Treasurer,,Eleni Kounalakis,Democratic,39
+Sierra,Loyalton 2 Outside,Treasurer,,Jennifer Hawks,Republican,24
+Sierra,Loyalton 2 Outside,Treasurer,,Eleni Kounalakis,Democratic,8
+Sierra,Long Valley,Treasurer,,Jennifer Hawks,Republican,2
+Sierra,Long Valley,Treasurer,,Eleni Kounalakis,Democratic,1
+Sierra,Calpine,Treasurer,,Jennifer Hawks,Republican,103
+Sierra,Calpine,Treasurer,,Eleni Kounalakis,Democratic,56
+Sierra,Sattley,Treasurer,,Jennifer Hawks,Republican,19
+Sierra,Sattley,Treasurer,,Eleni Kounalakis,Democratic,10
+Sierra,Sierraville,Treasurer,,Jennifer Hawks,Republican,74
+Sierra,Sierraville,Treasurer,,Eleni Kounalakis,Democratic,73
+Sierra,Loyalton 3 Outside,Treasurer,,Jennifer Hawks,Republican,30
+Sierra,Loyalton 3 Outside,Treasurer,,Eleni Kounalakis,Democratic,12
+Sierra,Loyalton 4 East,Treasurer,,Jennifer Hawks,Republican,68
+Sierra,Loyalton 4 East,Treasurer,,Eleni Kounalakis,Democratic,28
+Sierra,Loyalton 4 West,Treasurer,,Jennifer Hawks,Republican,27
+Sierra,Loyalton 4 West,Treasurer,,Eleni Kounalakis,Democratic,17
+Sierra,Loyalton 4 South,Treasurer,,Jennifer Hawks,Republican,40
+Sierra,Loyalton 4 South,Treasurer,,Eleni Kounalakis,Democratic,23
+Sierra,Loyalton 5 West,Treasurer,,Jennifer Hawks,Republican,38
+Sierra,Loyalton 5 West,Treasurer,,Eleni Kounalakis,Democratic,24
+Sierra,Loyalton 5 Outside,Treasurer,,Jennifer Hawks,Republican,26
+Sierra,Loyalton 5 Outside,Treasurer,,Eleni Kounalakis,Democratic,11
+Sierra,Sierra Brooks No 1,Treasurer,,Jennifer Hawks,Republican,81
+Sierra,Sierra Brooks No 1,Treasurer,,Eleni Kounalakis,Democratic,26
+Sierra,Sierra Brooks No 2,Treasurer,,Jennifer Hawks,Republican,103
+Sierra,Sierra Brooks No 2,Treasurer,,Eleni Kounalakis,Democratic,37
+Sierra,Downieville,Attorney General,,Rob Bonta,Democratic,52
+Sierra,Downieville,Attorney General,,Michael E. Gates,Republican,95
+Sierra,Goodyears Bar,Attorney General,,Rob Bonta,Democratic,18
+Sierra,Goodyears Bar,Attorney General,,Michael E. Gates,Republican,21
+Sierra,Alleghany,Attorney General,,Rob Bonta,Democratic,8
+Sierra,Alleghany,Attorney General,,Michael E. Gates,Republican,15
+Sierra,Pike,Attorney General,,Rob Bonta,Democratic,45
+Sierra,Pike,Attorney General,,Michael E. Gates,Republican,27
+Sierra,Sierra City,Attorney General,,Rob Bonta,Democratic,93
+Sierra,Sierra City,Attorney General,,Michael E. Gates,Republican,108
+Sierra,Verdi,Attorney General,,Rob Bonta,Democratic,39
+Sierra,Verdi,Attorney General,,Michael E. Gates,Republican,20
+Sierra,Loyalton 2 Outside,Attorney General,,Rob Bonta,Democratic,10
+Sierra,Loyalton 2 Outside,Attorney General,,Michael E. Gates,Republican,21
+Sierra,Long Valley,Attorney General,,Rob Bonta,Democratic,1
+Sierra,Long Valley,Attorney General,,Michael E. Gates,Republican,2
+Sierra,Calpine,Attorney General,,Rob Bonta,Democratic,58
+Sierra,Calpine,Attorney General,,Michael E. Gates,Republican,100
+Sierra,Sattley,Attorney General,,Rob Bonta,Democratic,9
+Sierra,Sattley,Attorney General,,Michael E. Gates,Republican,20
+Sierra,Sierraville,Attorney General,,Rob Bonta,Democratic,75
+Sierra,Sierraville,Attorney General,,Michael E. Gates,Republican,72
+Sierra,Loyalton 3 Outside,Attorney General,,Rob Bonta,Democratic,12
+Sierra,Loyalton 3 Outside,Attorney General,,Michael E. Gates,Republican,30
+Sierra,Loyalton 4 East,Attorney General,,Rob Bonta,Democratic,29
+Sierra,Loyalton 4 East,Attorney General,,Michael E. Gates,Republican,69
+Sierra,Loyalton 4 West,Attorney General,,Rob Bonta,Democratic,18
+Sierra,Loyalton 4 West,Attorney General,,Michael E. Gates,Republican,26
+Sierra,Loyalton 4 South,Attorney General,,Rob Bonta,Democratic,23
+Sierra,Loyalton 4 South,Attorney General,,Michael E. Gates,Republican,41
+Sierra,Loyalton 5 West,Attorney General,,Rob Bonta,Democratic,24
+Sierra,Loyalton 5 West,Attorney General,,Michael E. Gates,Republican,39
+Sierra,Loyalton 5 Outside,Attorney General,,Rob Bonta,Democratic,8
+Sierra,Loyalton 5 Outside,Attorney General,,Michael E. Gates,Republican,30
+Sierra,Sierra Brooks No 1,Attorney General,,Rob Bonta,Democratic,27
+Sierra,Sierra Brooks No 1,Attorney General,,Michael E. Gates,Republican,84
+Sierra,Sierra Brooks No 2,Attorney General,,Rob Bonta,Democratic,36
+Sierra,Sierra Brooks No 2,Attorney General,,Michael E. Gates,Republican,106
+Sierra,Downieville,Insurance Commissioner,,Jane Kim,Democratic,58
+Sierra,Downieville,Insurance Commissioner,,Ben Allen,Democratic,48
+Sierra,Goodyears Bar,Insurance Commissioner,,Jane Kim,Democratic,10
+Sierra,Goodyears Bar,Insurance Commissioner,,Ben Allen,Democratic,17
+Sierra,Alleghany,Insurance Commissioner,,Jane Kim,Democratic,8
+Sierra,Alleghany,Insurance Commissioner,,Ben Allen,Democratic,5
+Sierra,Pike,Insurance Commissioner,,Jane Kim,Democratic,32
+Sierra,Pike,Insurance Commissioner,,Ben Allen,Democratic,26
+Sierra,Sierra City,Insurance Commissioner,,Jane Kim,Democratic,74
+Sierra,Sierra City,Insurance Commissioner,,Ben Allen,Democratic,83
+Sierra,Verdi,Insurance Commissioner,,Jane Kim,Democratic,19
+Sierra,Verdi,Insurance Commissioner,,Ben Allen,Democratic,25
+Sierra,Loyalton 2 Outside,Insurance Commissioner,,Jane Kim,Democratic,10
+Sierra,Loyalton 2 Outside,Insurance Commissioner,,Ben Allen,Democratic,8
+Sierra,Long Valley,Insurance Commissioner,,Jane Kim,Democratic,0
+Sierra,Long Valley,Insurance Commissioner,,Ben Allen,Democratic,3
+Sierra,Calpine,Insurance Commissioner,,Jane Kim,Democratic,60
+Sierra,Calpine,Insurance Commissioner,,Ben Allen,Democratic,57
+Sierra,Sattley,Insurance Commissioner,,Jane Kim,Democratic,5
+Sierra,Sattley,Insurance Commissioner,,Ben Allen,Democratic,18
+Sierra,Sierraville,Insurance Commissioner,,Jane Kim,Democratic,54
+Sierra,Sierraville,Insurance Commissioner,,Ben Allen,Democratic,73
+Sierra,Loyalton 3 Outside,Insurance Commissioner,,Jane Kim,Democratic,11
+Sierra,Loyalton 3 Outside,Insurance Commissioner,,Ben Allen,Democratic,14
+Sierra,Loyalton 4 East,Insurance Commissioner,,Jane Kim,Democratic,27
+Sierra,Loyalton 4 East,Insurance Commissioner,,Ben Allen,Democratic,40
+Sierra,Loyalton 4 West,Insurance Commissioner,,Jane Kim,Democratic,19
+Sierra,Loyalton 4 West,Insurance Commissioner,,Ben Allen,Democratic,19
+Sierra,Loyalton 4 South,Insurance Commissioner,,Jane Kim,Democratic,24
+Sierra,Loyalton 4 South,Insurance Commissioner,,Ben Allen,Democratic,19
+Sierra,Loyalton 5 West,Insurance Commissioner,,Jane Kim,Democratic,23
+Sierra,Loyalton 5 West,Insurance Commissioner,,Ben Allen,Democratic,21
+Sierra,Loyalton 5 Outside,Insurance Commissioner,,Jane Kim,Democratic,12
+Sierra,Loyalton 5 Outside,Insurance Commissioner,,Ben Allen,Democratic,18
+Sierra,Sierra Brooks No 1,Insurance Commissioner,,Jane Kim,Democratic,46
+Sierra,Sierra Brooks No 1,Insurance Commissioner,,Ben Allen,Democratic,31
+Sierra,Sierra Brooks No 2,Insurance Commissioner,,Jane Kim,Democratic,63
+Sierra,Sierra Brooks No 2,Insurance Commissioner,,Ben Allen,Democratic,37
+Sierra,Downieville,Board of Equalization,1,Shannon Grove,Republican,98
+Sierra,Downieville,Board of Equalization,1,Nelson Esparza,Democratic,47
+Sierra,Goodyears Bar,Board of Equalization,1,Shannon Grove,Republican,22
+Sierra,Goodyears Bar,Board of Equalization,1,Nelson Esparza,Democratic,17
+Sierra,Alleghany,Board of Equalization,1,Shannon Grove,Republican,14
+Sierra,Alleghany,Board of Equalization,1,Nelson Esparza,Democratic,8
+Sierra,Pike,Board of Equalization,1,Shannon Grove,Republican,28
+Sierra,Pike,Board of Equalization,1,Nelson Esparza,Democratic,41
+Sierra,Sierra City,Board of Equalization,1,Shannon Grove,Republican,99
+Sierra,Sierra City,Board of Equalization,1,Nelson Esparza,Democratic,97
+Sierra,Verdi,Board of Equalization,1,Shannon Grove,Republican,16
+Sierra,Verdi,Board of Equalization,1,Nelson Esparza,Democratic,37
+Sierra,Loyalton 2 Outside,Board of Equalization,1,Shannon Grove,Republican,21
+Sierra,Loyalton 2 Outside,Board of Equalization,1,Nelson Esparza,Democratic,9
+Sierra,Long Valley,Board of Equalization,1,Shannon Grove,Republican,1
+Sierra,Long Valley,Board of Equalization,1,Nelson Esparza,Democratic,2
+Sierra,Calpine,Board of Equalization,1,Shannon Grove,Republican,102
+Sierra,Calpine,Board of Equalization,1,Nelson Esparza,Democratic,56
+Sierra,Sattley,Board of Equalization,1,Shannon Grove,Republican,18
+Sierra,Sattley,Board of Equalization,1,Nelson Esparza,Democratic,10
+Sierra,Sierraville,Board of Equalization,1,Shannon Grove,Republican,72
+Sierra,Sierraville,Board of Equalization,1,Nelson Esparza,Democratic,73
+Sierra,Loyalton 3 Outside,Board of Equalization,1,Shannon Grove,Republican,28
+Sierra,Loyalton 3 Outside,Board of Equalization,1,Nelson Esparza,Democratic,10
+Sierra,Loyalton 4 East,Board of Equalization,1,Shannon Grove,Republican,66
+Sierra,Loyalton 4 East,Board of Equalization,1,Nelson Esparza,Democratic,29
+Sierra,Loyalton 4 West,Board of Equalization,1,Shannon Grove,Republican,28
+Sierra,Loyalton 4 West,Board of Equalization,1,Nelson Esparza,Democratic,15
+Sierra,Loyalton 4 South,Board of Equalization,1,Shannon Grove,Republican,41
+Sierra,Loyalton 4 South,Board of Equalization,1,Nelson Esparza,Democratic,22
+Sierra,Loyalton 5 West,Board of Equalization,1,Shannon Grove,Republican,39
+Sierra,Loyalton 5 West,Board of Equalization,1,Nelson Esparza,Democratic,24
+Sierra,Loyalton 5 Outside,Board of Equalization,1,Shannon Grove,Republican,28
+Sierra,Loyalton 5 Outside,Board of Equalization,1,Nelson Esparza,Democratic,9
+Sierra,Sierra Brooks No 1,Board of Equalization,1,Shannon Grove,Republican,78
+Sierra,Sierra Brooks No 1,Board of Equalization,1,Nelson Esparza,Democratic,27
+Sierra,Sierra Brooks No 2,Board of Equalization,1,Shannon Grove,Republican,102
+Sierra,Sierra Brooks No 2,Board of Equalization,1,Nelson Esparza,Democratic,38
+Sierra,Downieville,U.S. House,1,James Gallagher,Republican,99
+Sierra,Downieville,U.S. House,1,Mike McGuire,Democratic,47
+Sierra,Goodyears Bar,U.S. House,1,James Gallagher,Republican,19
+Sierra,Goodyears Bar,U.S. House,1,Mike McGuire,Democratic,20
+Sierra,Alleghany,U.S. House,1,James Gallagher,Republican,15
+Sierra,Alleghany,U.S. House,1,Mike McGuire,Democratic,8
+Sierra,Pike,U.S. House,1,James Gallagher,Republican,29
+Sierra,Pike,U.S. House,1,Mike McGuire,Democratic,43
+Sierra,Sierra City,U.S. House,1,James Gallagher,Republican,104
+Sierra,Sierra City,U.S. House,1,Mike McGuire,Democratic,96
+Sierra,Verdi,U.S. House,1,James Gallagher,Republican,16
+Sierra,Verdi,U.S. House,1,Mike McGuire,Democratic,39
+Sierra,Loyalton 2 Outside,U.S. House,1,James Gallagher,Republican,22
+Sierra,Loyalton 2 Outside,U.S. House,1,Mike McGuire,Democratic,10
+Sierra,Long Valley,U.S. House,1,James Gallagher,Republican,1
+Sierra,Long Valley,U.S. House,1,Mike McGuire,Democratic,2
+Sierra,Calpine,U.S. House,1,James Gallagher,Republican,108
+Sierra,Calpine,U.S. House,1,Mike McGuire,Democratic,55
+Sierra,Sattley,U.S. House,1,James Gallagher,Republican,19
+Sierra,Sattley,U.S. House,1,Mike McGuire,Democratic,9
+Sierra,Sierraville,U.S. House,1,James Gallagher,Republican,71
+Sierra,Sierraville,U.S. House,1,Mike McGuire,Democratic,74
+Sierra,Loyalton 3 Outside,U.S. House,1,James Gallagher,Republican,30
+Sierra,Loyalton 3 Outside,U.S. House,1,Mike McGuire,Democratic,11
+Sierra,Loyalton 4 East,U.S. House,1,James Gallagher,Republican,65
+Sierra,Loyalton 4 East,U.S. House,1,Mike McGuire,Democratic,31
+Sierra,Loyalton 4 West,U.S. House,1,James Gallagher,Republican,26
+Sierra,Loyalton 4 West,U.S. House,1,Mike McGuire,Democratic,17
+Sierra,Loyalton 4 South,U.S. House,1,James Gallagher,Republican,42
+Sierra,Loyalton 4 South,U.S. House,1,Mike McGuire,Democratic,22
+Sierra,Loyalton 5 West,U.S. House,1,James Gallagher,Republican,37
+Sierra,Loyalton 5 West,U.S. House,1,Mike McGuire,Democratic,26
+Sierra,Loyalton 5 Outside,U.S. House,1,James Gallagher,Republican,31
+Sierra,Loyalton 5 Outside,U.S. House,1,Mike McGuire,Democratic,7
+Sierra,Sierra Brooks No 1,U.S. House,1,James Gallagher,Republican,83
+Sierra,Sierra Brooks No 1,U.S. House,1,Mike McGuire,Democratic,25
+Sierra,Sierra Brooks No 2,U.S. House,1,James Gallagher,Republican,104
+Sierra,Sierra Brooks No 2,U.S. House,1,Mike McGuire,Democratic,38
+Sierra,Downieville,State Assembly,1,Heather Hadwick,Republican,109
+Sierra,Downieville,State Assembly,1,Dianna Margaret James,Democratic,36
+Sierra,Goodyears Bar,State Assembly,1,Heather Hadwick,Republican,22
+Sierra,Goodyears Bar,State Assembly,1,Dianna Margaret James,Democratic,17
+Sierra,Alleghany,State Assembly,1,Heather Hadwick,Republican,13
+Sierra,Alleghany,State Assembly,1,Dianna Margaret James,Democratic,10
+Sierra,Pike,State Assembly,1,Heather Hadwick,Republican,28
+Sierra,Pike,State Assembly,1,Dianna Margaret James,Democratic,43
+Sierra,Sierra City,State Assembly,1,Heather Hadwick,Republican,117
+Sierra,Sierra City,State Assembly,1,Dianna Margaret James,Democratic,80
+Sierra,Verdi,State Assembly,1,Heather Hadwick,Republican,17
+Sierra,Verdi,State Assembly,1,Dianna Margaret James,Democratic,37
+Sierra,Loyalton 2 Outside,State Assembly,1,Heather Hadwick,Republican,23
+Sierra,Loyalton 2 Outside,State Assembly,1,Dianna Margaret James,Democratic,8
+Sierra,Long Valley,State Assembly,1,Heather Hadwick,Republican,2
+Sierra,Long Valley,State Assembly,1,Dianna Margaret James,Democratic,1
+Sierra,Calpine,State Assembly,1,Heather Hadwick,Republican,106
+Sierra,Calpine,State Assembly,1,Dianna Margaret James,Democratic,54
+Sierra,Sattley,State Assembly,1,Heather Hadwick,Republican,20
+Sierra,Sattley,State Assembly,1,Dianna Margaret James,Democratic,8
+Sierra,Sierraville,State Assembly,1,Heather Hadwick,Republican,80
+Sierra,Sierraville,State Assembly,1,Dianna Margaret James,Democratic,64
+Sierra,Loyalton 3 Outside,State Assembly,1,Heather Hadwick,Republican,29
+Sierra,Loyalton 3 Outside,State Assembly,1,Dianna Margaret James,Democratic,11
+Sierra,Loyalton 4 East,State Assembly,1,Heather Hadwick,Republican,70
+Sierra,Loyalton 4 East,State Assembly,1,Dianna Margaret James,Democratic,27
+Sierra,Loyalton 4 West,State Assembly,1,Heather Hadwick,Republican,28
+Sierra,Loyalton 4 West,State Assembly,1,Dianna Margaret James,Democratic,14
+Sierra,Loyalton 4 South,State Assembly,1,Heather Hadwick,Republican,42
+Sierra,Loyalton 4 South,State Assembly,1,Dianna Margaret James,Democratic,22
+Sierra,Loyalton 5 West,State Assembly,1,Heather Hadwick,Republican,42
+Sierra,Loyalton 5 West,State Assembly,1,Dianna Margaret James,Democratic,21
+Sierra,Loyalton 5 Outside,State Assembly,1,Heather Hadwick,Republican,32
+Sierra,Loyalton 5 Outside,State Assembly,1,Dianna Margaret James,Democratic,6
+Sierra,Sierra Brooks No 1,State Assembly,1,Heather Hadwick,Republican,87
+Sierra,Sierra Brooks No 1,State Assembly,1,Dianna Margaret James,Democratic,22
+Sierra,Sierra Brooks No 2,State Assembly,1,Heather Hadwick,Republican,106
+Sierra,Sierra Brooks No 2,State Assembly,1,Dianna Margaret James,Democratic,36
+Sierra,Downieville,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,76
+Sierra,Downieville,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,44
+Sierra,Goodyears Bar,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,14
+Sierra,Goodyears Bar,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,17
+Sierra,Alleghany,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,11
+Sierra,Alleghany,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,7
+Sierra,Pike,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,29
+Sierra,Pike,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,32
+Sierra,Sierra City,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,75
+Sierra,Sierra City,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,82
+Sierra,Verdi,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,19
+Sierra,Verdi,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,27
+Sierra,Loyalton 2 Outside,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,16
+Sierra,Loyalton 2 Outside,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,7
+Sierra,Long Valley,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,2
+Sierra,Long Valley,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,0
+Sierra,Calpine,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,80
+Sierra,Calpine,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,50
+Sierra,Sattley,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,15
+Sierra,Sattley,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,9
+Sierra,Sierraville,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,61
+Sierra,Sierraville,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,68
+Sierra,Loyalton 3 Outside,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,22
+Sierra,Loyalton 3 Outside,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,10
+Sierra,Loyalton 4 East,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,53
+Sierra,Loyalton 4 East,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,19
+Sierra,Loyalton 4 West,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,21
+Sierra,Loyalton 4 West,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,18
+Sierra,Loyalton 4 South,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,38
+Sierra,Loyalton 4 South,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,17
+Sierra,Loyalton 5 West,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,36
+Sierra,Loyalton 5 West,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,16
+Sierra,Loyalton 5 Outside,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,23
+Sierra,Loyalton 5 Outside,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,8
+Sierra,Sierra Brooks No 1,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,61
+Sierra,Sierra Brooks No 1,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,26
+Sierra,Sierra Brooks No 2,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,91
+Sierra,Sierra Brooks No 2,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,32

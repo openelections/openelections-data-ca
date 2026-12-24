@@ -1,0 +1,507 @@
+county,precinct,office,district,candidate,party,votes,election_day,mail
+Yuba,8101,Governor,,Steve Hilton,Republican,367,56,311
+Yuba,8101,Governor,,Xavier Becerra,Democratic,491,70,421
+Yuba,8101,Lieutenant Governor,,Gloria Romero,Republican,386,60,326
+Yuba,8101,Lieutenant Governor,,Fiona Ma,Democratic,467,66,401
+Yuba,8101,Secretary of State,,Donald P. (Don) Wagner,Republican,362,56,306
+Yuba,8101,Secretary of State,,Shirley N. Weber,Democratic,489,68,421
+Yuba,8102,Governor,,Steve Hilton,Republican,625,100,525
+Yuba,8102,Governor,,Xavier Becerra,Democratic,808,99,709
+Yuba,8102,Lieutenant Governor,,Gloria Romero,Republican,635,105,530
+Yuba,8102,Lieutenant Governor,,Fiona Ma,Democratic,781,94,687
+Yuba,8102,Secretary of State,,Donald P. (Don) Wagner,Republican,613,95,518
+Yuba,8102,Secretary of State,,Shirley N. Weber,Democratic,799,104,695
+Yuba,8103,Governor,,Steve Hilton,Republican,764,80,684
+Yuba,8103,Governor,,Xavier Becerra,Democratic,778,98,680
+Yuba,8103,Lieutenant Governor,,Gloria Romero,Republican,760,75,685
+Yuba,8103,Lieutenant Governor,,Fiona Ma,Democratic,775,98,677
+Yuba,8103,Secretary of State,,Donald P. (Don) Wagner,Republican,739,76,663
+Yuba,8103,Secretary of State,,Shirley N. Weber,Democratic,797,99,698
+Yuba,8201,Governor,,Steve Hilton,Republican,174,27,147
+Yuba,8201,Governor,,Xavier Becerra,Democratic,227,45,182
+Yuba,8201,Lieutenant Governor,,Gloria Romero,Republican,178,31,147
+Yuba,8201,Lieutenant Governor,,Fiona Ma,Democratic,221,40,181
+Yuba,8201,Secretary of State,,Donald P. (Don) Wagner,Republican,166,26,140
+Yuba,8201,Secretary of State,,Shirley N. Weber,Democratic,231,45,186
+Yuba,8202,Governor,,Steve Hilton,Republican,609,67,542
+Yuba,8202,Governor,,Xavier Becerra,Democratic,484,65,419
+Yuba,8202,Lieutenant Governor,,Gloria Romero,Republican,609,69,540
+Yuba,8202,Lieutenant Governor,,Fiona Ma,Democratic,477,63,414
+Yuba,8202,Secretary of State,,Donald P. (Don) Wagner,Republican,587,68,519
+Yuba,8202,Secretary of State,,Shirley N. Weber,Democratic,498,66,432
+Yuba,8203,Governor,,Steve Hilton,Republican,1002,108,894
+Yuba,8203,Governor,,Xavier Becerra,Democratic,886,115,771
+Yuba,8203,Lieutenant Governor,,Gloria Romero,Republican,993,117,876
+Yuba,8203,Lieutenant Governor,,Fiona Ma,Democratic,885,108,777
+Yuba,8203,Secretary of State,,Donald P. (Don) Wagner,Republican,956,106,850
+Yuba,8203,Secretary of State,,Shirley N. Weber,Democratic,914,116,798
+Yuba,8204,Governor,,Steve Hilton,Republican,319,37,282
+Yuba,8204,Governor,,Xavier Becerra,Democratic,145,9,136
+Yuba,8204,Lieutenant Governor,,Gloria Romero,Republican,323,36,287
+Yuba,8204,Lieutenant Governor,,Fiona Ma,Democratic,134,9,125
+Yuba,8204,Secretary of State,,Donald P. (Don) Wagner,Republican,313,35,278
+Yuba,8204,Secretary of State,,Shirley N. Weber,Democratic,148,10,138
+Yuba,8301,Governor,,Steve Hilton,Republican,475,48,427
+Yuba,8301,Governor,,Xavier Becerra,Democratic,461,77,384
+Yuba,8301,Lieutenant Governor,,Gloria Romero,Republican,465,49,416
+Yuba,8301,Lieutenant Governor,,Fiona Ma,Democratic,463,75,388
+Yuba,8301,Secretary of State,,Donald P. (Don) Wagner,Republican,454,46,408
+Yuba,8301,Secretary of State,,Shirley N. Weber,Democratic,474,77,397
+Yuba,8302,Governor,,Steve Hilton,Republican,314,40,274
+Yuba,8302,Governor,,Xavier Becerra,Democratic,332,65,267
+Yuba,8302,Lieutenant Governor,,Gloria Romero,Republican,300,38,262
+Yuba,8302,Lieutenant Governor,,Fiona Ma,Democratic,337,63,274
+Yuba,8302,Secretary of State,,Donald P. (Don) Wagner,Republican,291,33,258
+Yuba,8302,Secretary of State,,Shirley N. Weber,Democratic,346,66,280
+Yuba,8303,Governor,,Steve Hilton,Republican,463,40,423
+Yuba,8303,Governor,,Xavier Becerra,Democratic,541,68,473
+Yuba,8303,Lieutenant Governor,,Gloria Romero,Republican,460,46,414
+Yuba,8303,Lieutenant Governor,,Fiona Ma,Democratic,534,62,472
+Yuba,8303,Secretary of State,,Donald P. (Don) Wagner,Republican,451,43,408
+Yuba,8303,Secretary of State,,Shirley N. Weber,Democratic,547,65,482
+Yuba,8304,Governor,,Steve Hilton,Republican,371,67,304
+Yuba,8304,Governor,,Xavier Becerra,Democratic,376,50,326
+Yuba,8304,Lieutenant Governor,,Gloria Romero,Republican,368,64,304
+Yuba,8304,Lieutenant Governor,,Fiona Ma,Democratic,373,51,322
+Yuba,8304,Secretary of State,,Donald P. (Don) Wagner,Republican,358,59,299
+Yuba,8304,Secretary of State,,Shirley N. Weber,Democratic,385,58,327
+Yuba,8401,Governor,,Steve Hilton,Republican,775,87,688
+Yuba,8401,Governor,,Xavier Becerra,Democratic,812,86,726
+Yuba,8401,Lieutenant Governor,,Gloria Romero,Republican,770,87,683
+Yuba,8401,Lieutenant Governor,,Fiona Ma,Democratic,803,84,719
+Yuba,8401,Secretary of State,,Donald P. (Don) Wagner,Republican,731,78,653
+Yuba,8401,Secretary of State,,Shirley N. Weber,Democratic,837,91,746
+Yuba,8402,Governor,,Steve Hilton,Republican,906,83,823
+Yuba,8402,Governor,,Xavier Becerra,Democratic,918,80,838
+Yuba,8402,Lieutenant Governor,,Gloria Romero,Republican,892,84,808
+Yuba,8402,Lieutenant Governor,,Fiona Ma,Democratic,904,77,827
+Yuba,8402,Secretary of State,,Donald P. (Don) Wagner,Republican,861,80,781
+Yuba,8402,Secretary of State,,Shirley N. Weber,Democratic,934,80,854
+Yuba,8403,Governor,,Steve Hilton,Republican,722,66,656
+Yuba,8403,Governor,,Xavier Becerra,Democratic,693,68,625
+Yuba,8403,Lieutenant Governor,,Gloria Romero,Republican,727,70,657
+Yuba,8403,Lieutenant Governor,,Fiona Ma,Democratic,668,64,604
+Yuba,8403,Secretary of State,,Donald P. (Don) Wagner,Republican,696,68,628
+Yuba,8403,Secretary of State,,Shirley N. Weber,Democratic,708,66,642
+Yuba,8404,Governor,,Steve Hilton,Republican,709,81,628
+Yuba,8404,Governor,,Xavier Becerra,Democratic,544,50,494
+Yuba,8404,Lieutenant Governor,,Gloria Romero,Republican,714,81,633
+Yuba,8404,Lieutenant Governor,,Fiona Ma,Democratic,535,48,487
+Yuba,8404,Secretary of State,,Donald P. (Don) Wagner,Republican,694,83,611
+Yuba,8404,Secretary of State,,Shirley N. Weber,Democratic,544,47,497
+Yuba,8405,Governor,,Steve Hilton,Republican,888,138,750
+Yuba,8405,Governor,,Xavier Becerra,Democratic,455,50,405
+Yuba,8405,Lieutenant Governor,,Gloria Romero,Republican,896,140,756
+Yuba,8405,Lieutenant Governor,,Fiona Ma,Democratic,437,48,389
+Yuba,8405,Secretary of State,,Donald P. (Don) Wagner,Republican,870,137,733
+Yuba,8405,Secretary of State,,Shirley N. Weber,Democratic,453,49,404
+Yuba,8501,Governor,,Steve Hilton,Republican,639,89,550
+Yuba,8501,Governor,,Xavier Becerra,Democratic,657,53,604
+Yuba,8501,Lieutenant Governor,,Gloria Romero,Republican,641,95,546
+Yuba,8501,Lieutenant Governor,,Fiona Ma,Democratic,638,48,590
+Yuba,8501,Secretary of State,,Donald P. (Don) Wagner,Republican,623,92,531
+Yuba,8501,Secretary of State,,Shirley N. Weber,Democratic,655,51,604
+Yuba,8502,Governor,,Steve Hilton,Republican,482,86,396
+Yuba,8502,Governor,,Xavier Becerra,Democratic,254,29,225
+Yuba,8502,Lieutenant Governor,,Gloria Romero,Republican,479,81,398
+Yuba,8502,Lieutenant Governor,,Fiona Ma,Democratic,251,32,219
+Yuba,8502,Secretary of State,,Donald P. (Don) Wagner,Republican,460,79,381
+Yuba,8502,Secretary of State,,Shirley N. Weber,Democratic,270,34,236
+Yuba,8503,Governor,,Steve Hilton,Republican,368,47,321
+Yuba,8503,Governor,,Xavier Becerra,Democratic,122,13,109
+Yuba,8503,Lieutenant Governor,,Gloria Romero,Republican,364,48,316
+Yuba,8503,Lieutenant Governor,,Fiona Ma,Democratic,124,14,110
+Yuba,8503,Secretary of State,,Donald P. (Don) Wagner,Republican,356,48,308
+Yuba,8503,Secretary of State,,Shirley N. Weber,Democratic,129,14,115
+Yuba,8504,Governor,,Steve Hilton,Republican,866,105,761
+Yuba,8504,Governor,,Xavier Becerra,Democratic,213,20,193
+Yuba,8504,Lieutenant Governor,,Gloria Romero,Republican,865,104,761
+Yuba,8504,Lieutenant Governor,,Fiona Ma,Democratic,209,21,188
+Yuba,8504,Secretary of State,,Donald P. (Don) Wagner,Republican,850,100,750
+Yuba,8504,Secretary of State,,Shirley N. Weber,Democratic,221,22,199
+Yuba,8505,Governor,,Steve Hilton,Republican,455,61,394
+Yuba,8505,Governor,,Xavier Becerra,Democratic,74,9,65
+Yuba,8505,Lieutenant Governor,,Gloria Romero,Republican,454,60,394
+Yuba,8505,Lieutenant Governor,,Fiona Ma,Democratic,69,9,60
+Yuba,8505,Secretary of State,,Donald P. (Don) Wagner,Republican,453,61,392
+Yuba,8505,Secretary of State,,Shirley N. Weber,Democratic,73,9,64
+Yuba,8506,Governor,,Steve Hilton,Republican,1123,160,963
+Yuba,8506,Governor,,Xavier Becerra,Democratic,379,26,353
+Yuba,8506,Lieutenant Governor,,Gloria Romero,Republican,1110,158,952
+Yuba,8506,Lieutenant Governor,,Fiona Ma,Democratic,377,25,352
+Yuba,8506,Secretary of State,,Donald P. (Don) Wagner,Republican,1109,162,947
+Yuba,8506,Secretary of State,,Shirley N. Weber,Democratic,381,23,358
+Yuba,8507,Governor,,Steve Hilton,Republican,319,17,302
+Yuba,8507,Governor,,Xavier Becerra,Democratic,144,9,135
+Yuba,8507,Lieutenant Governor,,Gloria Romero,Republican,314,16,298
+Yuba,8507,Lieutenant Governor,,Fiona Ma,Democratic,146,10,136
+Yuba,8507,Secretary of State,,Donald P. (Don) Wagner,Republican,316,17,299
+Yuba,8507,Secretary of State,,Shirley N. Weber,Democratic,144,10,134
+Yuba,8101,Controller,,Malia M. Cohen,Democratic,486,68,418
+Yuba,8101,Controller,,Herb W Morgan,Republican,363,56,307
+Yuba,8101,Treasurer,,Jennifer Hawks,Republican,366,57,309
+Yuba,8101,Treasurer,,Eleni Kounalakis,Democratic,490,68,422
+Yuba,8101,Attorney General,,Rob Bonta,Democratic,483,68,415
+Yuba,8101,Attorney General,,Michael E. Gates,Republican,367,56,311
+Yuba,8102,Controller,,Malia M. Cohen,Democratic,794,97,697
+Yuba,8102,Controller,,Herb W Morgan,Republican,608,101,507
+Yuba,8102,Treasurer,,Jennifer Hawks,Republican,630,103,527
+Yuba,8102,Treasurer,,Eleni Kounalakis,Democratic,771,96,675
+Yuba,8102,Attorney General,,Rob Bonta,Democratic,787,96,691
+Yuba,8102,Attorney General,,Michael E. Gates,Republican,617,101,516
+Yuba,8103,Controller,,Malia M. Cohen,Democratic,796,97,699
+Yuba,8103,Controller,,Herb W Morgan,Republican,737,77,660
+Yuba,8103,Treasurer,,Jennifer Hawks,Republican,741,78,663
+Yuba,8103,Treasurer,,Eleni Kounalakis,Democratic,781,94,687
+Yuba,8103,Attorney General,,Rob Bonta,Democratic,755,92,663
+Yuba,8103,Attorney General,,Michael E. Gates,Republican,767,80,687
+Yuba,8201,Controller,,Malia M. Cohen,Democratic,226,42,184
+Yuba,8201,Controller,,Herb W Morgan,Republican,167,28,139
+Yuba,8201,Treasurer,,Jennifer Hawks,Republican,173,28,145
+Yuba,8201,Treasurer,,Eleni Kounalakis,Democratic,224,43,181
+Yuba,8201,Attorney General,,Rob Bonta,Democratic,219,41,178
+Yuba,8201,Attorney General,,Michael E. Gates,Republican,176,29,147
+Yuba,8202,Controller,,Malia M. Cohen,Democratic,488,65,423
+Yuba,8202,Controller,,Herb W Morgan,Republican,593,69,524
+Yuba,8202,Treasurer,,Jennifer Hawks,Republican,593,68,525
+Yuba,8202,Treasurer,,Eleni Kounalakis,Democratic,481,65,416
+Yuba,8202,Attorney General,,Rob Bonta,Democratic,486,66,420
+Yuba,8202,Attorney General,,Michael E. Gates,Republican,588,65,523
+Yuba,8203,Controller,,Malia M. Cohen,Democratic,890,113,777
+Yuba,8203,Controller,,Herb W Morgan,Republican,972,108,864
+Yuba,8203,Treasurer,,Jennifer Hawks,Republican,969,111,858
+Yuba,8203,Treasurer,,Eleni Kounalakis,Democratic,896,111,785
+Yuba,8203,Attorney General,,Rob Bonta,Democratic,879,108,771
+Yuba,8203,Attorney General,,Michael E. Gates,Republican,981,112,869
+Yuba,8204,Controller,,Malia M. Cohen,Democratic,146,9,137
+Yuba,8204,Controller,,Herb W Morgan,Republican,313,36,277
+Yuba,8204,Treasurer,,Jennifer Hawks,Republican,315,36,279
+Yuba,8204,Treasurer,,Eleni Kounalakis,Democratic,142,9,133
+Yuba,8204,Attorney General,,Rob Bonta,Democratic,141,10,131
+Yuba,8204,Attorney General,,Michael E. Gates,Republican,319,36,283
+Yuba,8301,Controller,,Malia M. Cohen,Democratic,472,77,395
+Yuba,8301,Controller,,Herb W Morgan,Republican,456,46,410
+Yuba,8301,Treasurer,,Jennifer Hawks,Republican,472,46,426
+Yuba,8301,Treasurer,,Eleni Kounalakis,Democratic,457,74,383
+Yuba,8301,Attorney General,,Rob Bonta,Democratic,459,78,381
+Yuba,8301,Attorney General,,Michael E. Gates,Republican,470,44,426
+Yuba,8302,Controller,,Malia M. Cohen,Democratic,337,62,275
+Yuba,8302,Controller,,Herb W Morgan,Republican,299,37,262
+Yuba,8302,Treasurer,,Jennifer Hawks,Republican,307,41,266
+Yuba,8302,Treasurer,,Eleni Kounalakis,Democratic,326,60,266
+Yuba,8302,Attorney General,,Rob Bonta,Democratic,334,66,268
+Yuba,8302,Attorney General,,Michael E. Gates,Republican,298,33,265
+Yuba,8303,Controller,,Malia M. Cohen,Democratic,534,65,469
+Yuba,8303,Controller,,Herb W Morgan,Republican,457,41,416
+Yuba,8303,Treasurer,,Jennifer Hawks,Republican,461,42,419
+Yuba,8303,Treasurer,,Eleni Kounalakis,Democratic,530,65,465
+Yuba,8303,Attorney General,,Rob Bonta,Democratic,527,64,463
+Yuba,8303,Attorney General,,Michael E. Gates,Republican,462,44,418
+Yuba,8304,Controller,,Malia M. Cohen,Democratic,383,55,328
+Yuba,8304,Controller,,Herb W Morgan,Republican,359,61,298
+Yuba,8304,Treasurer,,Jennifer Hawks,Republican,363,63,300
+Yuba,8304,Treasurer,,Eleni Kounalakis,Democratic,375,53,322
+Yuba,8304,Attorney General,,Rob Bonta,Democratic,375,52,323
+Yuba,8304,Attorney General,,Michael E. Gates,Republican,367,63,304
+Yuba,8401,Controller,,Malia M. Cohen,Democratic,827,94,733
+Yuba,8401,Controller,,Herb W Morgan,Republican,731,73,658
+Yuba,8401,Treasurer,,Jennifer Hawks,Republican,763,79,684
+Yuba,8401,Treasurer,,Eleni Kounalakis,Democratic,790,87,703
+Yuba,8401,Attorney General,,Rob Bonta,Democratic,799,87,712
+Yuba,8401,Attorney General,,Michael E. Gates,Republican,758,80,678
+Yuba,8402,Controller,,Malia M. Cohen,Democratic,922,77,845
+Yuba,8402,Controller,,Herb W Morgan,Republican,872,80,792
+Yuba,8402,Treasurer,,Jennifer Hawks,Republican,887,83,804
+Yuba,8402,Treasurer,,Eleni Kounalakis,Democratic,896,76,820
+Yuba,8402,Attorney General,,Rob Bonta,Democratic,896,79,817
+Yuba,8402,Attorney General,,Michael E. Gates,Republican,889,80,809
+Yuba,8403,Controller,,Malia M. Cohen,Democratic,691,62,629
+Yuba,8403,Controller,,Herb W Morgan,Republican,705,71,634
+Yuba,8403,Treasurer,,Jennifer Hawks,Republican,715,73,642
+Yuba,8403,Treasurer,,Eleni Kounalakis,Democratic,685,61,624
+Yuba,8403,Attorney General,,Rob Bonta,Democratic,676,64,612
+Yuba,8403,Attorney General,,Michael E. Gates,Republican,721,71,650
+Yuba,8404,Controller,,Malia M. Cohen,Democratic,551,48,503
+Yuba,8404,Controller,,Herb W Morgan,Republican,688,81,607
+Yuba,8404,Treasurer,,Jennifer Hawks,Republican,707,81,626
+Yuba,8404,Treasurer,,Eleni Kounalakis,Democratic,526,47,479
+Yuba,8404,Attorney General,,Rob Bonta,Democratic,526,45,481
+Yuba,8404,Attorney General,,Michael E. Gates,Republican,704,83,621
+Yuba,8405,Controller,,Malia M. Cohen,Democratic,466,51,415
+Yuba,8405,Controller,,Herb W Morgan,Republican,861,136,725
+Yuba,8405,Treasurer,,Jennifer Hawks,Republican,870,137,733
+Yuba,8405,Treasurer,,Eleni Kounalakis,Democratic,450,46,404
+Yuba,8405,Attorney General,,Rob Bonta,Democratic,455,50,405
+Yuba,8405,Attorney General,,Michael E. Gates,Republican,871,136,735
+Yuba,8501,Controller,,Malia M. Cohen,Democratic,658,54,604
+Yuba,8501,Controller,,Herb W Morgan,Republican,617,90,527
+Yuba,8501,Treasurer,,Jennifer Hawks,Republican,630,90,540
+Yuba,8501,Treasurer,,Eleni Kounalakis,Democratic,640,53,587
+Yuba,8501,Attorney General,,Rob Bonta,Democratic,643,51,592
+Yuba,8501,Attorney General,,Michael E. Gates,Republican,633,91,542
+Yuba,8502,Controller,,Malia M. Cohen,Democratic,260,34,226
+Yuba,8502,Controller,,Herb W Morgan,Republican,469,76,393
+Yuba,8502,Treasurer,,Jennifer Hawks,Republican,475,84,391
+Yuba,8502,Treasurer,,Eleni Kounalakis,Democratic,254,31,223
+Yuba,8502,Attorney General,,Rob Bonta,Democratic,251,30,221
+Yuba,8502,Attorney General,,Michael E. Gates,Republican,477,84,393
+Yuba,8503,Controller,,Malia M. Cohen,Democratic,124,13,111
+Yuba,8503,Controller,,Herb W Morgan,Republican,358,49,309
+Yuba,8503,Treasurer,,Jennifer Hawks,Republican,360,50,310
+Yuba,8503,Treasurer,,Eleni Kounalakis,Democratic,119,12,107
+Yuba,8503,Attorney General,,Rob Bonta,Democratic,122,13,109
+Yuba,8503,Attorney General,,Michael E. Gates,Republican,360,49,311
+Yuba,8504,Controller,,Malia M. Cohen,Democratic,228,24,204
+Yuba,8504,Controller,,Herb W Morgan,Republican,843,98,745
+Yuba,8504,Treasurer,,Jennifer Hawks,Republican,859,102,757
+Yuba,8504,Treasurer,,Eleni Kounalakis,Democratic,208,20,188
+Yuba,8504,Attorney General,,Rob Bonta,Democratic,212,20,192
+Yuba,8504,Attorney General,,Michael E. Gates,Republican,857,103,754
+Yuba,8505,Controller,,Malia M. Cohen,Democratic,67,7,60
+Yuba,8505,Controller,,Herb W Morgan,Republican,456,61,395
+Yuba,8505,Treasurer,,Jennifer Hawks,Republican,450,59,391
+Yuba,8505,Treasurer,,Eleni Kounalakis,Democratic,74,11,63
+Yuba,8505,Attorney General,,Rob Bonta,Democratic,72,8,64
+Yuba,8505,Attorney General,,Michael E. Gates,Republican,454,63,391
+Yuba,8506,Controller,,Malia M. Cohen,Democratic,366,21,345
+Yuba,8506,Controller,,Herb W Morgan,Republican,1115,163,952
+Yuba,8506,Treasurer,,Jennifer Hawks,Republican,1116,159,957
+Yuba,8506,Treasurer,,Eleni Kounalakis,Democratic,372,23,349
+Yuba,8506,Attorney General,,Rob Bonta,Democratic,372,25,347
+Yuba,8506,Attorney General,,Michael E. Gates,Republican,1110,157,953
+Yuba,8507,Controller,,Malia M. Cohen,Democratic,147,9,138
+Yuba,8507,Controller,,Herb W Morgan,Republican,306,15,291
+Yuba,8507,Treasurer,,Jennifer Hawks,Republican,309,18,291
+Yuba,8507,Treasurer,,Eleni Kounalakis,Democratic,148,9,139
+Yuba,8507,Attorney General,,Rob Bonta,Democratic,147,10,137
+Yuba,8507,Attorney General,,Michael E. Gates,Republican,307,17,290
+Yuba,8101,Insurance Commissioner,,Jane Kim,Democratic,444,56,388
+Yuba,8101,Insurance Commissioner,,Ben Allen,Democratic,290,50,240
+Yuba,8102,Insurance Commissioner,,Jane Kim,Democratic,721,89,632
+Yuba,8102,Insurance Commissioner,,Ben Allen,Democratic,464,77,387
+Yuba,8103,Insurance Commissioner,,Jane Kim,Democratic,799,78,721
+Yuba,8103,Insurance Commissioner,,Ben Allen,Democratic,464,63,401
+Yuba,8201,Insurance Commissioner,,Jane Kim,Democratic,209,33,176
+Yuba,8201,Insurance Commissioner,,Ben Allen,Democratic,135,25,110
+Yuba,8202,Insurance Commissioner,,Jane Kim,Democratic,498,69,429
+Yuba,8202,Insurance Commissioner,,Ben Allen,Democratic,382,46,336
+Yuba,8203,Insurance Commissioner,,Jane Kim,Democratic,846,101,745
+Yuba,8203,Insurance Commissioner,,Ben Allen,Democratic,637,79,558
+Yuba,8204,Insurance Commissioner,,Jane Kim,Democratic,181,18,163
+Yuba,8204,Insurance Commissioner,,Ben Allen,Democratic,133,11,122
+Yuba,8301,Insurance Commissioner,,Jane Kim,Democratic,459,69,390
+Yuba,8301,Insurance Commissioner,,Ben Allen,Democratic,267,36,231
+Yuba,8302,Insurance Commissioner,,Jane Kim,Democratic,325,54,271
+Yuba,8302,Insurance Commissioner,,Ben Allen,Democratic,200,27,173
+Yuba,8303,Insurance Commissioner,,Jane Kim,Democratic,501,59,442
+Yuba,8303,Insurance Commissioner,,Ben Allen,Democratic,323,35,288
+Yuba,8304,Insurance Commissioner,,Jane Kim,Democratic,398,54,344
+Yuba,8304,Insurance Commissioner,,Ben Allen,Democratic,198,34,164
+Yuba,8401,Insurance Commissioner,,Jane Kim,Democratic,809,91,718
+Yuba,8401,Insurance Commissioner,,Ben Allen,Democratic,489,57,432
+Yuba,8402,Insurance Commissioner,,Jane Kim,Democratic,901,76,825
+Yuba,8402,Insurance Commissioner,,Ben Allen,Democratic,555,44,511
+Yuba,8403,Insurance Commissioner,,Jane Kim,Democratic,713,62,651
+Yuba,8403,Insurance Commissioner,,Ben Allen,Democratic,424,41,383
+Yuba,8404,Insurance Commissioner,,Jane Kim,Democratic,545,58,487
+Yuba,8404,Insurance Commissioner,,Ben Allen,Democratic,412,37,375
+Yuba,8405,Insurance Commissioner,,Jane Kim,Democratic,526,70,456
+Yuba,8405,Insurance Commissioner,,Ben Allen,Democratic,424,61,363
+Yuba,8501,Insurance Commissioner,,Jane Kim,Democratic,582,47,535
+Yuba,8501,Insurance Commissioner,,Ben Allen,Democratic,406,47,359
+Yuba,8502,Insurance Commissioner,,Jane Kim,Democratic,311,40,271
+Yuba,8502,Insurance Commissioner,,Ben Allen,Democratic,227,35,192
+Yuba,8503,Insurance Commissioner,,Jane Kim,Democratic,154,18,136
+Yuba,8503,Insurance Commissioner,,Ben Allen,Democratic,163,23,140
+Yuba,8504,Insurance Commissioner,,Jane Kim,Democratic,371,44,327
+Yuba,8504,Insurance Commissioner,,Ben Allen,Democratic,360,43,317
+Yuba,8505,Insurance Commissioner,,Jane Kim,Democratic,148,20,128
+Yuba,8505,Insurance Commissioner,,Ben Allen,Democratic,175,27,148
+Yuba,8506,Insurance Commissioner,,Jane Kim,Democratic,533,49,484
+Yuba,8506,Insurance Commissioner,,Ben Allen,Democratic,526,74,452
+Yuba,8507,Insurance Commissioner,,Jane Kim,Democratic,169,9,160
+Yuba,8507,Insurance Commissioner,,Ben Allen,Democratic,134,11,123
+Yuba,8101,Board of Equalization,1,Shannon Grove,Republican,358,53,305
+Yuba,8101,Board of Equalization,1,Nelson Esparza,Democratic,490,71,419
+Yuba,8102,Board of Equalization,1,Shannon Grove,Republican,599,99,500
+Yuba,8102,Board of Equalization,1,Nelson Esparza,Democratic,784,98,686
+Yuba,8103,Board of Equalization,1,Shannon Grove,Republican,743,74,669
+Yuba,8103,Board of Equalization,1,Nelson Esparza,Democratic,768,97,671
+Yuba,8201,Board of Equalization,1,Shannon Grove,Republican,173,25,148
+Yuba,8201,Board of Equalization,1,Nelson Esparza,Democratic,222,46,176
+Yuba,8202,Board of Equalization,1,Shannon Grove,Republican,579,65,514
+Yuba,8202,Board of Equalization,1,Nelson Esparza,Democratic,487,67,420
+Yuba,8203,Board of Equalization,1,Shannon Grove,Republican,966,111,855
+Yuba,8203,Board of Equalization,1,Nelson Esparza,Democratic,875,109,766
+Yuba,8204,Board of Equalization,1,Shannon Grove,Republican,313,36,277
+Yuba,8204,Board of Equalization,1,Nelson Esparza,Democratic,138,9,129
+Yuba,8301,Board of Equalization,1,Shannon Grove,Republican,450,44,406
+Yuba,8301,Board of Equalization,1,Nelson Esparza,Democratic,468,77,391
+Yuba,8302,Board of Equalization,1,Shannon Grove,Republican,298,35,263
+Yuba,8302,Board of Equalization,1,Nelson Esparza,Democratic,332,63,269
+Yuba,8303,Board of Equalization,1,Shannon Grove,Republican,452,42,410
+Yuba,8303,Board of Equalization,1,Nelson Esparza,Democratic,527,63,464
+Yuba,8304,Board of Equalization,1,Shannon Grove,Republican,354,59,295
+Yuba,8304,Board of Equalization,1,Nelson Esparza,Democratic,375,56,319
+Yuba,8401,Board of Equalization,1,Shannon Grove,Republican,729,79,650
+Yuba,8401,Board of Equalization,1,Nelson Esparza,Democratic,802,85,717
+Yuba,8402,Board of Equalization,1,Shannon Grove,Republican,854,81,773
+Yuba,8402,Board of Equalization,1,Nelson Esparza,Democratic,896,77,819
+Yuba,8403,Board of Equalization,1,Shannon Grove,Republican,709,70,639
+Yuba,8403,Board of Equalization,1,Nelson Esparza,Democratic,671,60,611
+Yuba,8404,Board of Equalization,1,Shannon Grove,Republican,686,81,605
+Yuba,8404,Board of Equalization,1,Nelson Esparza,Democratic,519,44,475
+Yuba,8405,Board of Equalization,1,Shannon Grove,Republican,840,133,707
+Yuba,8405,Board of Equalization,1,Nelson Esparza,Democratic,461,49,412
+Yuba,8501,Board of Equalization,1,Shannon Grove,Republican,610,88,522
+Yuba,8501,Board of Equalization,1,Nelson Esparza,Democratic,644,52,592
+Yuba,8502,Board of Equalization,1,Shannon Grove,Republican,473,84,389
+Yuba,8502,Board of Equalization,1,Nelson Esparza,Democratic,253,32,221
+Yuba,8503,Board of Equalization,1,Shannon Grove,Republican,359,50,309
+Yuba,8503,Board of Equalization,1,Nelson Esparza,Democratic,116,11,105
+Yuba,8504,Board of Equalization,1,Shannon Grove,Republican,835,95,740
+Yuba,8504,Board of Equalization,1,Nelson Esparza,Democratic,216,22,194
+Yuba,8505,Board of Equalization,1,Shannon Grove,Republican,448,62,386
+Yuba,8505,Board of Equalization,1,Nelson Esparza,Democratic,71,9,62
+Yuba,8506,Board of Equalization,1,Shannon Grove,Republican,1093,157,936
+Yuba,8506,Board of Equalization,1,Nelson Esparza,Democratic,373,23,350
+Yuba,8507,Board of Equalization,1,Shannon Grove,Republican,298,15,283
+Yuba,8507,Board of Equalization,1,Nelson Esparza,Democratic,145,8,137
+Yuba,8101,U.S. House,4,Eric Jones,Democratic,523,83,440
+Yuba,8101,U.S. House,4,Mike Thompson,Democratic,229,30,199
+Yuba,8102,U.S. House,4,Eric Jones,Democratic,842,96,746
+Yuba,8102,U.S. House,4,Mike Thompson,Democratic,391,68,323
+Yuba,8103,U.S. House,4,Eric Jones,Democratic,928,115,813
+Yuba,8103,U.S. House,4,Mike Thompson,Democratic,402,39,363
+Yuba,8201,U.S. House,4,Eric Jones,Democratic,254,41,213
+Yuba,8201,U.S. House,4,Mike Thompson,Democratic,98,18,80
+Yuba,8202,U.S. House,4,Eric Jones,Democratic,610,78,532
+Yuba,8202,U.S. House,4,Mike Thompson,Democratic,273,38,235
+Yuba,8203,U.S. House,4,Eric Jones,Democratic,1031,120,911
+Yuba,8203,U.S. House,4,Mike Thompson,Democratic,519,66,453
+Yuba,8204,U.S. House,4,Eric Jones,Democratic,241,24,217
+Yuba,8204,U.S. House,4,Mike Thompson,Democratic,112,14,98
+Yuba,8301,U.S. House,4,Eric Jones,Democratic,547,76,471
+Yuba,8301,U.S. House,4,Mike Thompson,Democratic,213,31,182
+Yuba,8302,U.S. House,4,Eric Jones,Democratic,389,57,332
+Yuba,8302,U.S. House,4,Mike Thompson,Democratic,158,26,132
+Yuba,8303,U.S. House,4,Eric Jones,Democratic,579,68,511
+Yuba,8303,U.S. House,4,Mike Thompson,Democratic,269,25,244
+Yuba,8304,U.S. House,4,Eric Jones,Democratic,441,58,383
+Yuba,8304,U.S. House,4,Mike Thompson,Democratic,182,34,148
+Yuba,8401,U.S. House,4,Eric Jones,Democratic,905,106,799
+Yuba,8401,U.S. House,4,Mike Thompson,Democratic,434,44,390
+Yuba,8402,U.S. House,4,Eric Jones,Democratic,992,70,922
+Yuba,8402,U.S. House,4,Mike Thompson,Democratic,543,60,483
+Yuba,8403,U.S. House,4,Eric Jones,Democratic,801,84,717
+Yuba,8403,U.S. House,4,Mike Thompson,Democratic,388,30,358
+Yuba,8404,U.S. House,4,Eric Jones,Democratic,607,62,545
+Yuba,8404,U.S. House,4,Mike Thompson,Democratic,396,40,356
+Yuba,8405,U.S. House,4,Eric Jones,Democratic,707,94,613
+Yuba,8405,U.S. House,4,Mike Thompson,Democratic,306,44,262
+Yuba,8501,U.S. House,4,Eric Jones,Democratic,711,66,645
+Yuba,8501,U.S. House,4,Mike Thompson,Democratic,350,36,314
+Yuba,8502,U.S. House,4,Eric Jones,Democratic,374,53,321
+Yuba,8502,U.S. House,4,Mike Thompson,Democratic,187,27,160
+Yuba,8503,U.S. House,4,Eric Jones,Democratic,240,37,203
+Yuba,8503,U.S. House,4,Mike Thompson,Democratic,114,14,100
+Yuba,8504,U.S. House,4,Eric Jones,Democratic,469,59,410
+Yuba,8504,U.S. House,4,Mike Thompson,Democratic,314,34,280
+Yuba,8505,U.S. House,4,Eric Jones,Democratic,225,37,188
+Yuba,8505,U.S. House,4,Mike Thompson,Democratic,138,18,120
+Yuba,8506,U.S. House,4,Eric Jones,Democratic,756,88,668
+Yuba,8506,U.S. House,4,Mike Thompson,Democratic,417,50,367
+Yuba,8507,U.S. House,4,Eric Jones,Democratic,219,13,206
+Yuba,8507,U.S. House,4,Mike Thompson,Democratic,115,5,110
+Yuba,8101,State Assembly,3,Dom Belza,Republican,378,52,326
+Yuba,8101,State Assembly,3,"James ""Jamie"" Johansson",Republican,322,49,273
+Yuba,8102,State Assembly,3,Dom Belza,Republican,646,92,554
+Yuba,8102,State Assembly,3,"James ""Jamie"" Johansson",Republican,519,84,435
+Yuba,8103,State Assembly,3,Dom Belza,Republican,815,95,720
+Yuba,8103,State Assembly,3,"James ""Jamie"" Johansson",Republican,510,59,451
+Yuba,8201,State Assembly,3,Dom Belza,Republican,194,34,160
+Yuba,8201,State Assembly,3,"James ""Jamie"" Johansson",Republican,146,25,121
+Yuba,8202,State Assembly,3,Dom Belza,Republican,621,75,546
+Yuba,8202,State Assembly,3,"James ""Jamie"" Johansson",Republican,346,44,302
+Yuba,8203,State Assembly,3,Dom Belza,Republican,1087,112,975
+Yuba,8203,State Assembly,3,"James ""Jamie"" Johansson",Republican,548,70,478
+Yuba,8204,State Assembly,3,Dom Belza,Republican,262,27,235
+Yuba,8204,State Assembly,3,"James ""Jamie"" Johansson",Republican,155,18,137
+Yuba,8301,State Assembly,3,Dom Belza,Republican,483,57,426
+Yuba,8301,State Assembly,3,"James ""Jamie"" Johansson",Republican,324,46,278
+Yuba,8302,State Assembly,3,Dom Belza,Republican,284,34,250
+Yuba,8302,State Assembly,3,"James ""Jamie"" Johansson",Republican,260,46,214
+Yuba,8303,State Assembly,3,Dom Belza,Republican,504,51,453
+Yuba,8303,State Assembly,3,"James ""Jamie"" Johansson",Republican,326,40,286
+Yuba,8304,State Assembly,3,Dom Belza,Republican,355,65,290
+Yuba,8304,State Assembly,3,"James ""Jamie"" Johansson",Republican,281,43,238
+Yuba,8401,State Assembly,3,Dom Belza,Republican,751,93,658
+Yuba,8401,State Assembly,3,"James ""Jamie"" Johansson",Republican,537,56,481
+Yuba,8402,State Assembly,3,Dom Belza,Republican,824,84,740
+Yuba,8402,State Assembly,3,"James ""Jamie"" Johansson",Republican,653,50,603
+Yuba,8403,State Assembly,3,Dom Belza,Republican,737,79,658
+Yuba,8403,State Assembly,3,"James ""Jamie"" Johansson",Republican,426,40,386
+Yuba,8404,State Assembly,3,Dom Belza,Republican,617,71,546
+Yuba,8404,State Assembly,3,"James ""Jamie"" Johansson",Republican,443,38,405
+Yuba,8405,State Assembly,3,Dom Belza,Republican,731,94,637
+Yuba,8405,State Assembly,3,"James ""Jamie"" Johansson",Republican,447,77,370
+Yuba,8501,State Assembly,3,Dom Belza,Republican,588,67,521
+Yuba,8501,State Assembly,3,"James ""Jamie"" Johansson",Republican,475,60,415
+Yuba,8502,State Assembly,3,Dom Belza,Republican,325,53,272
+Yuba,8502,State Assembly,3,"James ""Jamie"" Johansson",Republican,316,50,266
+Yuba,8503,State Assembly,3,Dom Belza,Republican,295,42,253
+Yuba,8503,State Assembly,3,"James ""Jamie"" Johansson",Republican,146,17,129
+Yuba,8504,State Assembly,3,Dom Belza,Republican,676,81,595
+Yuba,8504,State Assembly,3,"James ""Jamie"" Johansson",Republican,327,38,289
+Yuba,8505,State Assembly,3,Dom Belza,Republican,367,53,314
+Yuba,8505,State Assembly,3,"James ""Jamie"" Johansson",Republican,133,16,117
+Yuba,8506,State Assembly,3,Dom Belza,Republican,944,132,812
+Yuba,8506,State Assembly,3,"James ""Jamie"" Johansson",Republican,388,44,344
+Yuba,8507,State Assembly,3,Dom Belza,Republican,267,16,251
+Yuba,8507,State Assembly,3,"James ""Jamie"" Johansson",Republican,134,6,128
+Yuba,8101,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,365,54,311
+Yuba,8101,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,361,49,312
+Yuba,8102,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,638,95,543
+Yuba,8102,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,581,76,505
+Yuba,8103,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,725,78,647
+Yuba,8103,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,590,72,518
+Yuba,8201,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,181,31,150
+Yuba,8201,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,165,29,136
+Yuba,8202,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,544,62,482
+Yuba,8202,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,379,56,323
+Yuba,8203,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,903,97,806
+Yuba,8203,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,659,79,580
+Yuba,8204,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,262,26,236
+Yuba,8204,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,109,9,100
+Yuba,8301,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,430,41,389
+Yuba,8301,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,349,60,289
+Yuba,8302,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,283,41,242
+Yuba,8302,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,280,44,236
+Yuba,8303,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,455,35,420
+Yuba,8303,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,400,58,342
+Yuba,8304,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,317,50,267
+Yuba,8304,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,315,42,273
+Yuba,8401,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,742,76,666
+Yuba,8401,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,545,63,482
+Yuba,8402,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,759,69,690
+Yuba,8402,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,657,56,601
+Yuba,8403,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,665,63,602
+Yuba,8403,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,559,49,510
+Yuba,8404,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,607,54,553
+Yuba,8404,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,408,47,361
+Yuba,8405,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,732,102,630
+Yuba,8405,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,369,53,316
+Yuba,8501,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,603,72,531
+Yuba,8501,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,391,31,360
+Yuba,8502,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,367,56,311
+Yuba,8502,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,199,26,173
+Yuba,8503,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,284,38,246
+Yuba,8503,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,119,13,106
+Yuba,8504,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,628,71,557
+Yuba,8504,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,236,28,208
+Yuba,8505,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,324,46,278
+Yuba,8505,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,108,11,97
+Yuba,8506,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,878,103,775
+Yuba,8506,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,322,37,285
+Yuba,8507,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,251,15,236
+Yuba,8507,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,115,4,111

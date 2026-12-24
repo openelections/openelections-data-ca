@@ -1,0 +1,457 @@
+county,precinct,office,district,candidate,party,votes,election_day,mail
+Del Norte,PRECINCT 01,Governor,,Steve Hilton,Republican,201,26,175
+Del Norte,PRECINCT 01,Governor,,Xavier Becerra,Democratic,249,13,236
+Del Norte,PRECINCT 02,Governor,,Steve Hilton,Republican,194,16,178
+Del Norte,PRECINCT 02,Governor,,Xavier Becerra,Democratic,199,25,174
+Del Norte,PRECINCT 03,Governor,,Steve Hilton,Republican,166,18,148
+Del Norte,PRECINCT 03,Governor,,Xavier Becerra,Democratic,182,23,159
+Del Norte,PRECINCT 04,Governor,,Steve Hilton,Republican,105,11,94
+Del Norte,PRECINCT 04,Governor,,Xavier Becerra,Democratic,154,14,140
+Del Norte,PRECINCT 05,Governor,,Steve Hilton,Republican,110,10,100
+Del Norte,PRECINCT 05,Governor,,Xavier Becerra,Democratic,154,13,141
+Del Norte,PRECINCT 06,Governor,,Steve Hilton,Republican,122,17,105
+Del Norte,PRECINCT 06,Governor,,Xavier Becerra,Democratic,155,10,145
+Del Norte,PRECINCT 07,Governor,,Steve Hilton,Republican,302,35,267
+Del Norte,PRECINCT 07,Governor,,Xavier Becerra,Democratic,287,19,268
+Del Norte,PRECINCT 08,Governor,,Steve Hilton,Republican,164,21,143
+Del Norte,PRECINCT 08,Governor,,Xavier Becerra,Democratic,167,23,144
+Del Norte,PRECINCT 09,Governor,,Steve Hilton,Republican,238,43,195
+Del Norte,PRECINCT 09,Governor,,Xavier Becerra,Democratic,112,17,95
+Del Norte,PRECINCT 10,Governor,,Steve Hilton,Republican,282,37,245
+Del Norte,PRECINCT 10,Governor,,Xavier Becerra,Democratic,279,20,259
+Del Norte,PRECINCT 11,Governor,,Steve Hilton,Republican,368,39,329
+Del Norte,PRECINCT 11,Governor,,Xavier Becerra,Democratic,239,18,221
+Del Norte,PRECINCT 12,Governor,,Steve Hilton,Republican,157,28,129
+Del Norte,PRECINCT 12,Governor,,Xavier Becerra,Democratic,186,14,172
+Del Norte,PRECINCT 13,Governor,,Steve Hilton,Republican,163,22,141
+Del Norte,PRECINCT 13,Governor,,Xavier Becerra,Democratic,120,12,108
+Del Norte,PRECINCT 14,Governor,,Steve Hilton,Republican,718,78,640
+Del Norte,PRECINCT 14,Governor,,Xavier Becerra,Democratic,386,31,355
+Del Norte,PRECINCT 15,Governor,,Steve Hilton,Republican,480,56,424
+Del Norte,PRECINCT 15,Governor,,Xavier Becerra,Democratic,243,29,214
+Del Norte,PRECINCT 16,Governor,,Steve Hilton,Republican,358,53,305
+Del Norte,PRECINCT 16,Governor,,Xavier Becerra,Democratic,253,44,209
+Del Norte,PRECINCT 17,Governor,,Steve Hilton,Republican,399,75,324
+Del Norte,PRECINCT 17,Governor,,Xavier Becerra,Democratic,283,22,261
+Del Norte,PRECINCT 18,Governor,,Steve Hilton,Republican,143,39,104
+Del Norte,PRECINCT 18,Governor,,Xavier Becerra,Democratic,158,47,111
+Del Norte,PRECINCT 19,Governor,,Steve Hilton,Republican,2,0,2
+Del Norte,PRECINCT 19,Governor,,Xavier Becerra,Democratic,0,0,0
+Del Norte,PRECINCT 01,Lieutenant Governor,,Gloria Romero,Republican,191,25,166
+Del Norte,PRECINCT 01,Lieutenant Governor,,Fiona Ma,Democratic,258,14,244
+Del Norte,PRECINCT 02,Lieutenant Governor,,Gloria Romero,Republican,190,15,175
+Del Norte,PRECINCT 02,Lieutenant Governor,,Fiona Ma,Democratic,202,26,176
+Del Norte,PRECINCT 03,Lieutenant Governor,,Gloria Romero,Republican,162,18,144
+Del Norte,PRECINCT 03,Lieutenant Governor,,Fiona Ma,Democratic,186,23,163
+Del Norte,PRECINCT 04,Lieutenant Governor,,Gloria Romero,Republican,104,10,94
+Del Norte,PRECINCT 04,Lieutenant Governor,,Fiona Ma,Democratic,155,15,140
+Del Norte,PRECINCT 05,Lieutenant Governor,,Gloria Romero,Republican,108,10,98
+Del Norte,PRECINCT 05,Lieutenant Governor,,Fiona Ma,Democratic,157,13,144
+Del Norte,PRECINCT 06,Lieutenant Governor,,Gloria Romero,Republican,120,17,103
+Del Norte,PRECINCT 06,Lieutenant Governor,,Fiona Ma,Democratic,154,10,144
+Del Norte,PRECINCT 07,Lieutenant Governor,,Gloria Romero,Republican,293,33,260
+Del Norte,PRECINCT 07,Lieutenant Governor,,Fiona Ma,Democratic,294,21,273
+Del Norte,PRECINCT 08,Lieutenant Governor,,Gloria Romero,Republican,169,22,147
+Del Norte,PRECINCT 08,Lieutenant Governor,,Fiona Ma,Democratic,163,22,141
+Del Norte,PRECINCT 09,Lieutenant Governor,,Gloria Romero,Republican,238,43,195
+Del Norte,PRECINCT 09,Lieutenant Governor,,Fiona Ma,Democratic,112,17,95
+Del Norte,PRECINCT 10,Lieutenant Governor,,Gloria Romero,Republican,279,34,245
+Del Norte,PRECINCT 10,Lieutenant Governor,,Fiona Ma,Democratic,278,21,257
+Del Norte,PRECINCT 11,Lieutenant Governor,,Gloria Romero,Republican,366,39,327
+Del Norte,PRECINCT 11,Lieutenant Governor,,Fiona Ma,Democratic,236,17,219
+Del Norte,PRECINCT 12,Lieutenant Governor,,Gloria Romero,Republican,155,27,128
+Del Norte,PRECINCT 12,Lieutenant Governor,,Fiona Ma,Democratic,189,16,173
+Del Norte,PRECINCT 13,Lieutenant Governor,,Gloria Romero,Republican,162,20,142
+Del Norte,PRECINCT 13,Lieutenant Governor,,Fiona Ma,Democratic,120,13,107
+Del Norte,PRECINCT 14,Lieutenant Governor,,Gloria Romero,Republican,715,75,640
+Del Norte,PRECINCT 14,Lieutenant Governor,,Fiona Ma,Democratic,385,34,351
+Del Norte,PRECINCT 15,Lieutenant Governor,,Gloria Romero,Republican,470,58,412
+Del Norte,PRECINCT 15,Lieutenant Governor,,Fiona Ma,Democratic,254,29,225
+Del Norte,PRECINCT 16,Lieutenant Governor,,Gloria Romero,Republican,356,54,302
+Del Norte,PRECINCT 16,Lieutenant Governor,,Fiona Ma,Democratic,251,43,208
+Del Norte,PRECINCT 17,Lieutenant Governor,,Gloria Romero,Republican,395,69,326
+Del Norte,PRECINCT 17,Lieutenant Governor,,Fiona Ma,Democratic,279,27,252
+Del Norte,PRECINCT 18,Lieutenant Governor,,Gloria Romero,Republican,138,38,100
+Del Norte,PRECINCT 18,Lieutenant Governor,,Fiona Ma,Democratic,164,47,117
+Del Norte,PRECINCT 19,Lieutenant Governor,,Gloria Romero,Republican,2,0,2
+Del Norte,PRECINCT 19,Lieutenant Governor,,Fiona Ma,Democratic,0,0,0
+Del Norte,PRECINCT 01,Secretary of State,,Donald P. (Don) Wagner,Republican,191,25,166
+Del Norte,PRECINCT 01,Secretary of State,,Shirley N. Weber,Democratic,258,14,244
+Del Norte,PRECINCT 02,Secretary of State,,Donald P. (Don) Wagner,Republican,184,15,169
+Del Norte,PRECINCT 02,Secretary of State,,Shirley N. Weber,Democratic,207,26,181
+Del Norte,PRECINCT 03,Secretary of State,,Donald P. (Don) Wagner,Republican,157,18,139
+Del Norte,PRECINCT 03,Secretary of State,,Shirley N. Weber,Democratic,190,23,167
+Del Norte,PRECINCT 04,Secretary of State,,Donald P. (Don) Wagner,Republican,102,12,90
+Del Norte,PRECINCT 04,Secretary of State,,Shirley N. Weber,Democratic,156,13,143
+Del Norte,PRECINCT 05,Secretary of State,,Donald P. (Don) Wagner,Republican,102,10,92
+Del Norte,PRECINCT 05,Secretary of State,,Shirley N. Weber,Democratic,162,13,149
+Del Norte,PRECINCT 06,Secretary of State,,Donald P. (Don) Wagner,Republican,117,15,102
+Del Norte,PRECINCT 06,Secretary of State,,Shirley N. Weber,Democratic,158,11,147
+Del Norte,PRECINCT 07,Secretary of State,,Donald P. (Don) Wagner,Republican,288,31,257
+Del Norte,PRECINCT 07,Secretary of State,,Shirley N. Weber,Democratic,298,23,275
+Del Norte,PRECINCT 08,Secretary of State,,Donald P. (Don) Wagner,Republican,164,22,142
+Del Norte,PRECINCT 08,Secretary of State,,Shirley N. Weber,Democratic,167,22,145
+Del Norte,PRECINCT 09,Secretary of State,,Donald P. (Don) Wagner,Republican,235,44,191
+Del Norte,PRECINCT 09,Secretary of State,,Shirley N. Weber,Democratic,114,16,98
+Del Norte,PRECINCT 10,Secretary of State,,Donald P. (Don) Wagner,Republican,275,35,240
+Del Norte,PRECINCT 10,Secretary of State,,Shirley N. Weber,Democratic,278,21,257
+Del Norte,PRECINCT 11,Secretary of State,,Donald P. (Don) Wagner,Republican,360,37,323
+Del Norte,PRECINCT 11,Secretary of State,,Shirley N. Weber,Democratic,241,18,223
+Del Norte,PRECINCT 12,Secretary of State,,Donald P. (Don) Wagner,Republican,154,27,127
+Del Norte,PRECINCT 12,Secretary of State,,Shirley N. Weber,Democratic,189,15,174
+Del Norte,PRECINCT 13,Secretary of State,,Donald P. (Don) Wagner,Republican,155,21,134
+Del Norte,PRECINCT 13,Secretary of State,,Shirley N. Weber,Democratic,126,12,114
+Del Norte,PRECINCT 14,Secretary of State,,Donald P. (Don) Wagner,Republican,697,77,620
+Del Norte,PRECINCT 14,Secretary of State,,Shirley N. Weber,Democratic,403,32,371
+Del Norte,PRECINCT 15,Secretary of State,,Donald P. (Don) Wagner,Republican,469,57,412
+Del Norte,PRECINCT 15,Secretary of State,,Shirley N. Weber,Democratic,249,29,220
+Del Norte,PRECINCT 16,Secretary of State,,Donald P. (Don) Wagner,Republican,349,53,296
+Del Norte,PRECINCT 16,Secretary of State,,Shirley N. Weber,Democratic,255,44,211
+Del Norte,PRECINCT 17,Secretary of State,,Donald P. (Don) Wagner,Republican,387,67,320
+Del Norte,PRECINCT 17,Secretary of State,,Shirley N. Weber,Democratic,285,28,257
+Del Norte,PRECINCT 18,Secretary of State,,Donald P. (Don) Wagner,Republican,135,37,98
+Del Norte,PRECINCT 18,Secretary of State,,Shirley N. Weber,Democratic,166,48,118
+Del Norte,PRECINCT 19,Secretary of State,,Donald P. (Don) Wagner,Republican,2,0,2
+Del Norte,PRECINCT 19,Secretary of State,,Shirley N. Weber,Democratic,0,0,0
+Del Norte,PRECINCT 01,Controller,,Malia M. Cohen,Democratic,255,14,241
+Del Norte,PRECINCT 01,Controller,,Herb W Morgan,Republican,190,25,165
+Del Norte,PRECINCT 02,Controller,,Malia M. Cohen,Democratic,203,26,177
+Del Norte,PRECINCT 02,Controller,,Herb W Morgan,Republican,183,15,168
+Del Norte,PRECINCT 03,Controller,,Malia M. Cohen,Democratic,184,22,162
+Del Norte,PRECINCT 03,Controller,,Herb W Morgan,Republican,155,19,136
+Del Norte,PRECINCT 04,Controller,,Malia M. Cohen,Democratic,154,14,140
+Del Norte,PRECINCT 04,Controller,,Herb W Morgan,Republican,98,10,88
+Del Norte,PRECINCT 05,Controller,,Malia M. Cohen,Democratic,158,11,147
+Del Norte,PRECINCT 05,Controller,,Herb W Morgan,Republican,103,12,91
+Del Norte,PRECINCT 06,Controller,,Malia M. Cohen,Democratic,154,10,144
+Del Norte,PRECINCT 06,Controller,,Herb W Morgan,Republican,120,17,103
+Del Norte,PRECINCT 07,Controller,,Malia M. Cohen,Democratic,288,20,268
+Del Norte,PRECINCT 07,Controller,,Herb W Morgan,Republican,291,34,257
+Del Norte,PRECINCT 08,Controller,,Malia M. Cohen,Democratic,158,22,136
+Del Norte,PRECINCT 08,Controller,,Herb W Morgan,Republican,167,22,145
+Del Norte,PRECINCT 09,Controller,,Malia M. Cohen,Democratic,113,17,96
+Del Norte,PRECINCT 09,Controller,,Herb W Morgan,Republican,231,42,189
+Del Norte,PRECINCT 10,Controller,,Malia M. Cohen,Democratic,275,20,255
+Del Norte,PRECINCT 10,Controller,,Herb W Morgan,Republican,273,36,237
+Del Norte,PRECINCT 11,Controller,,Malia M. Cohen,Democratic,227,16,211
+Del Norte,PRECINCT 11,Controller,,Herb W Morgan,Republican,361,40,321
+Del Norte,PRECINCT 12,Controller,,Malia M. Cohen,Democratic,188,18,170
+Del Norte,PRECINCT 12,Controller,,Herb W Morgan,Republican,151,24,127
+Del Norte,PRECINCT 13,Controller,,Malia M. Cohen,Democratic,129,13,116
+Del Norte,PRECINCT 13,Controller,,Herb W Morgan,Republican,149,20,129
+Del Norte,PRECINCT 14,Controller,,Malia M. Cohen,Democratic,391,32,359
+Del Norte,PRECINCT 14,Controller,,Herb W Morgan,Republican,689,76,613
+Del Norte,PRECINCT 15,Controller,,Malia M. Cohen,Democratic,255,34,221
+Del Norte,PRECINCT 15,Controller,,Herb W Morgan,Republican,454,53,401
+Del Norte,PRECINCT 16,Controller,,Malia M. Cohen,Democratic,244,43,201
+Del Norte,PRECINCT 16,Controller,,Herb W Morgan,Republican,351,54,297
+Del Norte,PRECINCT 17,Controller,,Malia M. Cohen,Democratic,282,25,257
+Del Norte,PRECINCT 17,Controller,,Herb W Morgan,Republican,381,69,312
+Del Norte,PRECINCT 18,Controller,,Malia M. Cohen,Democratic,152,42,110
+Del Norte,PRECINCT 18,Controller,,Herb W Morgan,Republican,141,43,98
+Del Norte,PRECINCT 19,Controller,,Malia M. Cohen,Democratic,0,0,0
+Del Norte,PRECINCT 19,Controller,,Herb W Morgan,Republican,2,0,2
+Del Norte,PRECINCT 01,Treasurer,,Jennifer Hawks,Republican,191,25,166
+Del Norte,PRECINCT 01,Treasurer,,Eleni Kounalakis,Democratic,256,14,242
+Del Norte,PRECINCT 02,Treasurer,,Jennifer Hawks,Republican,185,15,170
+Del Norte,PRECINCT 02,Treasurer,,Eleni Kounalakis,Democratic,201,26,175
+Del Norte,PRECINCT 03,Treasurer,,Jennifer Hawks,Republican,164,19,145
+Del Norte,PRECINCT 03,Treasurer,,Eleni Kounalakis,Democratic,182,21,161
+Del Norte,PRECINCT 04,Treasurer,,Jennifer Hawks,Republican,103,12,91
+Del Norte,PRECINCT 04,Treasurer,,Eleni Kounalakis,Democratic,154,12,142
+Del Norte,PRECINCT 05,Treasurer,,Jennifer Hawks,Republican,105,10,95
+Del Norte,PRECINCT 05,Treasurer,,Eleni Kounalakis,Democratic,156,13,143
+Del Norte,PRECINCT 06,Treasurer,,Jennifer Hawks,Republican,118,16,102
+Del Norte,PRECINCT 06,Treasurer,,Eleni Kounalakis,Democratic,153,11,142
+Del Norte,PRECINCT 07,Treasurer,,Jennifer Hawks,Republican,289,31,258
+Del Norte,PRECINCT 07,Treasurer,,Eleni Kounalakis,Democratic,293,22,271
+Del Norte,PRECINCT 08,Treasurer,,Jennifer Hawks,Republican,173,23,150
+Del Norte,PRECINCT 08,Treasurer,,Eleni Kounalakis,Democratic,156,21,135
+Del Norte,PRECINCT 09,Treasurer,,Jennifer Hawks,Republican,234,44,190
+Del Norte,PRECINCT 09,Treasurer,,Eleni Kounalakis,Democratic,112,16,96
+Del Norte,PRECINCT 10,Treasurer,,Jennifer Hawks,Republican,278,36,242
+Del Norte,PRECINCT 10,Treasurer,,Eleni Kounalakis,Democratic,274,20,254
+Del Norte,PRECINCT 11,Treasurer,,Jennifer Hawks,Republican,370,37,333
+Del Norte,PRECINCT 11,Treasurer,,Eleni Kounalakis,Democratic,226,18,208
+Del Norte,PRECINCT 12,Treasurer,,Jennifer Hawks,Republican,155,27,128
+Del Norte,PRECINCT 12,Treasurer,,Eleni Kounalakis,Democratic,186,15,171
+Del Norte,PRECINCT 13,Treasurer,,Jennifer Hawks,Republican,163,20,143
+Del Norte,PRECINCT 13,Treasurer,,Eleni Kounalakis,Democratic,118,13,105
+Del Norte,PRECINCT 14,Treasurer,,Jennifer Hawks,Republican,712,75,637
+Del Norte,PRECINCT 14,Treasurer,,Eleni Kounalakis,Democratic,383,34,349
+Del Norte,PRECINCT 15,Treasurer,,Jennifer Hawks,Republican,462,58,404
+Del Norte,PRECINCT 15,Treasurer,,Eleni Kounalakis,Democratic,249,28,221
+Del Norte,PRECINCT 16,Treasurer,,Jennifer Hawks,Republican,351,52,299
+Del Norte,PRECINCT 16,Treasurer,,Eleni Kounalakis,Democratic,245,45,200
+Del Norte,PRECINCT 17,Treasurer,,Jennifer Hawks,Republican,387,68,319
+Del Norte,PRECINCT 17,Treasurer,,Eleni Kounalakis,Democratic,283,27,256
+Del Norte,PRECINCT 18,Treasurer,,Jennifer Hawks,Republican,140,37,103
+Del Norte,PRECINCT 18,Treasurer,,Eleni Kounalakis,Democratic,160,47,113
+Del Norte,PRECINCT 19,Treasurer,,Jennifer Hawks,Republican,2,0,2
+Del Norte,PRECINCT 19,Treasurer,,Eleni Kounalakis,Democratic,0,0,0
+Del Norte,PRECINCT 01,Attorney General,,Rob Bonta,Democratic,245,14,231
+Del Norte,PRECINCT 01,Attorney General,,Michael E. Gates,Republican,203,25,178
+Del Norte,PRECINCT 02,Attorney General,,Rob Bonta,Democratic,202,25,177
+Del Norte,PRECINCT 02,Attorney General,,Michael E. Gates,Republican,186,15,171
+Del Norte,PRECINCT 03,Attorney General,,Rob Bonta,Democratic,175,22,153
+Del Norte,PRECINCT 03,Attorney General,,Michael E. Gates,Republican,171,19,152
+Del Norte,PRECINCT 04,Attorney General,,Rob Bonta,Democratic,149,12,137
+Del Norte,PRECINCT 04,Attorney General,,Michael E. Gates,Republican,109,12,97
+Del Norte,PRECINCT 05,Attorney General,,Rob Bonta,Democratic,151,13,138
+Del Norte,PRECINCT 05,Attorney General,,Michael E. Gates,Republican,109,10,99
+Del Norte,PRECINCT 06,Attorney General,,Rob Bonta,Democratic,152,10,142
+Del Norte,PRECINCT 06,Attorney General,,Michael E. Gates,Republican,124,17,107
+Del Norte,PRECINCT 07,Attorney General,,Rob Bonta,Democratic,286,19,267
+Del Norte,PRECINCT 07,Attorney General,,Michael E. Gates,Republican,297,34,263
+Del Norte,PRECINCT 08,Attorney General,,Rob Bonta,Democratic,165,22,143
+Del Norte,PRECINCT 08,Attorney General,,Michael E. Gates,Republican,163,22,141
+Del Norte,PRECINCT 09,Attorney General,,Rob Bonta,Democratic,108,17,91
+Del Norte,PRECINCT 09,Attorney General,,Michael E. Gates,Republican,238,43,195
+Del Norte,PRECINCT 10,Attorney General,,Rob Bonta,Democratic,278,23,255
+Del Norte,PRECINCT 10,Attorney General,,Michael E. Gates,Republican,277,33,244
+Del Norte,PRECINCT 11,Attorney General,,Rob Bonta,Democratic,229,18,211
+Del Norte,PRECINCT 11,Attorney General,,Michael E. Gates,Republican,367,36,331
+Del Norte,PRECINCT 12,Attorney General,,Rob Bonta,Democratic,186,15,171
+Del Norte,PRECINCT 12,Attorney General,,Michael E. Gates,Republican,158,27,131
+Del Norte,PRECINCT 13,Attorney General,,Rob Bonta,Democratic,123,11,112
+Del Norte,PRECINCT 13,Attorney General,,Michael E. Gates,Republican,157,22,135
+Del Norte,PRECINCT 14,Attorney General,,Rob Bonta,Democratic,372,29,343
+Del Norte,PRECINCT 14,Attorney General,,Michael E. Gates,Republican,722,79,643
+Del Norte,PRECINCT 15,Attorney General,,Rob Bonta,Democratic,246,33,213
+Del Norte,PRECINCT 15,Attorney General,,Michael E. Gates,Republican,467,54,413
+Del Norte,PRECINCT 16,Attorney General,,Rob Bonta,Democratic,250,45,205
+Del Norte,PRECINCT 16,Attorney General,,Michael E. Gates,Republican,351,52,299
+Del Norte,PRECINCT 17,Attorney General,,Rob Bonta,Democratic,272,24,248
+Del Norte,PRECINCT 17,Attorney General,,Michael E. Gates,Republican,393,69,324
+Del Norte,PRECINCT 18,Attorney General,,Rob Bonta,Democratic,160,47,113
+Del Norte,PRECINCT 18,Attorney General,,Michael E. Gates,Republican,139,38,101
+Del Norte,PRECINCT 19,Attorney General,,Rob Bonta,Democratic,0,0,0
+Del Norte,PRECINCT 19,Attorney General,,Michael E. Gates,Republican,2,0,2
+Del Norte,PRECINCT 01,Insurance Commissioner,,Jane Kim,Democratic,162,15,147
+Del Norte,PRECINCT 01,Insurance Commissioner,,Ben Allen,Democratic,195,17,178
+Del Norte,PRECINCT 02,Insurance Commissioner,,Jane Kim,Democratic,166,19,147
+Del Norte,PRECINCT 02,Insurance Commissioner,,Ben Allen,Democratic,119,13,106
+Del Norte,PRECINCT 03,Insurance Commissioner,,Jane Kim,Democratic,146,20,126
+Del Norte,PRECINCT 03,Insurance Commissioner,,Ben Allen,Democratic,132,17,115
+Del Norte,PRECINCT 04,Insurance Commissioner,,Jane Kim,Democratic,108,8,100
+Del Norte,PRECINCT 04,Insurance Commissioner,,Ben Allen,Democratic,102,9,93
+Del Norte,PRECINCT 05,Insurance Commissioner,,Jane Kim,Democratic,91,8,83
+Del Norte,PRECINCT 05,Insurance Commissioner,,Ben Allen,Democratic,119,8,111
+Del Norte,PRECINCT 06,Insurance Commissioner,,Jane Kim,Democratic,102,10,92
+Del Norte,PRECINCT 06,Insurance Commissioner,,Ben Allen,Democratic,111,12,99
+Del Norte,PRECINCT 07,Insurance Commissioner,,Jane Kim,Democratic,187,11,176
+Del Norte,PRECINCT 07,Insurance Commissioner,,Ben Allen,Democratic,259,28,231
+Del Norte,PRECINCT 08,Insurance Commissioner,,Jane Kim,Democratic,130,12,118
+Del Norte,PRECINCT 08,Insurance Commissioner,,Ben Allen,Democratic,129,21,108
+Del Norte,PRECINCT 09,Insurance Commissioner,,Jane Kim,Democratic,113,19,94
+Del Norte,PRECINCT 09,Insurance Commissioner,,Ben Allen,Democratic,130,26,104
+Del Norte,PRECINCT 10,Insurance Commissioner,,Jane Kim,Democratic,201,18,183
+Del Norte,PRECINCT 10,Insurance Commissioner,,Ben Allen,Democratic,226,27,199
+Del Norte,PRECINCT 11,Insurance Commissioner,,Jane Kim,Democratic,240,24,216
+Del Norte,PRECINCT 11,Insurance Commissioner,,Ben Allen,Democratic,202,17,185
+Del Norte,PRECINCT 12,Insurance Commissioner,,Jane Kim,Democratic,120,13,107
+Del Norte,PRECINCT 12,Insurance Commissioner,,Ben Allen,Democratic,149,19,130
+Del Norte,PRECINCT 13,Insurance Commissioner,,Jane Kim,Democratic,115,9,106
+Del Norte,PRECINCT 13,Insurance Commissioner,,Ben Allen,Democratic,123,18,105
+Del Norte,PRECINCT 14,Insurance Commissioner,,Jane Kim,Democratic,373,41,332
+Del Norte,PRECINCT 14,Insurance Commissioner,,Ben Allen,Democratic,384,44,340
+Del Norte,PRECINCT 15,Insurance Commissioner,,Jane Kim,Democratic,251,23,228
+Del Norte,PRECINCT 15,Insurance Commissioner,,Ben Allen,Democratic,254,38,216
+Del Norte,PRECINCT 16,Insurance Commissioner,,Jane Kim,Democratic,217,37,180
+Del Norte,PRECINCT 16,Insurance Commissioner,,Ben Allen,Democratic,222,37,185
+Del Norte,PRECINCT 17,Insurance Commissioner,,Jane Kim,Democratic,239,32,207
+Del Norte,PRECINCT 17,Insurance Commissioner,,Ben Allen,Democratic,256,33,223
+Del Norte,PRECINCT 18,Insurance Commissioner,,Jane Kim,Democratic,129,38,91
+Del Norte,PRECINCT 18,Insurance Commissioner,,Ben Allen,Democratic,107,36,71
+Del Norte,PRECINCT 19,Insurance Commissioner,,Jane Kim,Democratic,0,0,0
+Del Norte,PRECINCT 19,Insurance Commissioner,,Ben Allen,Democratic,2,0,2
+Del Norte,PRECINCT 01,Board of Equalization,2,John Pimentel,Democratic,132,17,115
+Del Norte,PRECINCT 01,Board of Equalization,2,Sally J. Lieber,Democratic,212,15,197
+Del Norte,PRECINCT 02,Board of Equalization,2,John Pimentel,Democratic,103,13,90
+Del Norte,PRECINCT 02,Board of Equalization,2,Sally J. Lieber,Democratic,174,20,154
+Del Norte,PRECINCT 03,Board of Equalization,2,John Pimentel,Democratic,111,14,97
+Del Norte,PRECINCT 03,Board of Equalization,2,Sally J. Lieber,Democratic,157,20,137
+Del Norte,PRECINCT 04,Board of Equalization,2,John Pimentel,Democratic,72,7,65
+Del Norte,PRECINCT 04,Board of Equalization,2,Sally J. Lieber,Democratic,131,9,122
+Del Norte,PRECINCT 05,Board of Equalization,2,John Pimentel,Democratic,87,5,82
+Del Norte,PRECINCT 05,Board of Equalization,2,Sally J. Lieber,Democratic,119,12,107
+Del Norte,PRECINCT 06,Board of Equalization,2,John Pimentel,Democratic,78,11,67
+Del Norte,PRECINCT 06,Board of Equalization,2,Sally J. Lieber,Democratic,128,8,120
+Del Norte,PRECINCT 07,Board of Equalization,2,John Pimentel,Democratic,172,23,149
+Del Norte,PRECINCT 07,Board of Equalization,2,Sally J. Lieber,Democratic,264,14,250
+Del Norte,PRECINCT 08,Board of Equalization,2,John Pimentel,Democratic,100,13,87
+Del Norte,PRECINCT 08,Board of Equalization,2,Sally J. Lieber,Democratic,149,17,132
+Del Norte,PRECINCT 09,Board of Equalization,2,John Pimentel,Democratic,123,32,91
+Del Norte,PRECINCT 09,Board of Equalization,2,Sally J. Lieber,Democratic,106,10,96
+Del Norte,PRECINCT 10,Board of Equalization,2,John Pimentel,Democratic,177,20,157
+Del Norte,PRECINCT 10,Board of Equalization,2,Sally J. Lieber,Democratic,243,25,218
+Del Norte,PRECINCT 11,Board of Equalization,2,John Pimentel,Democratic,198,23,175
+Del Norte,PRECINCT 11,Board of Equalization,2,Sally J. Lieber,Democratic,228,18,210
+Del Norte,PRECINCT 12,Board of Equalization,2,John Pimentel,Democratic,104,14,90
+Del Norte,PRECINCT 12,Board of Equalization,2,Sally J. Lieber,Democratic,151,15,136
+Del Norte,PRECINCT 13,Board of Equalization,2,John Pimentel,Democratic,129,14,115
+Del Norte,PRECINCT 13,Board of Equalization,2,Sally J. Lieber,Democratic,103,13,90
+Del Norte,PRECINCT 14,Board of Equalization,2,John Pimentel,Democratic,336,40,296
+Del Norte,PRECINCT 14,Board of Equalization,2,Sally J. Lieber,Democratic,381,40,341
+Del Norte,PRECINCT 15,Board of Equalization,2,John Pimentel,Democratic,242,41,201
+Del Norte,PRECINCT 15,Board of Equalization,2,Sally J. Lieber,Democratic,238,19,219
+Del Norte,PRECINCT 16,Board of Equalization,2,John Pimentel,Democratic,197,39,158
+Del Norte,PRECINCT 16,Board of Equalization,2,Sally J. Lieber,Democratic,229,30,199
+Del Norte,PRECINCT 17,Board of Equalization,2,John Pimentel,Democratic,238,48,190
+Del Norte,PRECINCT 17,Board of Equalization,2,Sally J. Lieber,Democratic,241,17,224
+Del Norte,PRECINCT 18,Board of Equalization,2,John Pimentel,Democratic,97,40,57
+Del Norte,PRECINCT 18,Board of Equalization,2,Sally J. Lieber,Democratic,134,33,101
+Del Norte,PRECINCT 19,Board of Equalization,2,John Pimentel,Democratic,2,0,2
+Del Norte,PRECINCT 19,Board of Equalization,2,Sally J. Lieber,Democratic,0,0,0
+Del Norte,PRECINCT 01,U.S. House,2,Jared Huffman,Democratic,264,17,247
+Del Norte,PRECINCT 01,U.S. House,2,Robin Littau,Republican,181,23,158
+Del Norte,PRECINCT 02,U.S. House,2,Jared Huffman,Democratic,209,26,183
+Del Norte,PRECINCT 02,U.S. House,2,Robin Littau,Republican,182,14,168
+Del Norte,PRECINCT 03,U.S. House,2,Jared Huffman,Democratic,189,21,168
+Del Norte,PRECINCT 03,U.S. House,2,Robin Littau,Republican,157,19,138
+Del Norte,PRECINCT 04,U.S. House,2,Jared Huffman,Democratic,161,15,146
+Del Norte,PRECINCT 04,U.S. House,2,Robin Littau,Republican,96,10,86
+Del Norte,PRECINCT 05,U.S. House,2,Jared Huffman,Democratic,160,11,149
+Del Norte,PRECINCT 05,U.S. House,2,Robin Littau,Republican,104,11,93
+Del Norte,PRECINCT 06,U.S. House,2,Jared Huffman,Democratic,154,10,144
+Del Norte,PRECINCT 06,U.S. House,2,Robin Littau,Republican,117,17,100
+Del Norte,PRECINCT 07,U.S. House,2,Jared Huffman,Democratic,305,20,285
+Del Norte,PRECINCT 07,U.S. House,2,Robin Littau,Republican,279,32,247
+Del Norte,PRECINCT 08,U.S. House,2,Jared Huffman,Democratic,173,26,147
+Del Norte,PRECINCT 08,U.S. House,2,Robin Littau,Republican,154,18,136
+Del Norte,PRECINCT 09,U.S. House,2,Jared Huffman,Democratic,115,13,102
+Del Norte,PRECINCT 09,U.S. House,2,Robin Littau,Republican,234,46,188
+Del Norte,PRECINCT 10,U.S. House,2,Jared Huffman,Democratic,292,23,269
+Del Norte,PRECINCT 10,U.S. House,2,Robin Littau,Republican,262,33,229
+Del Norte,PRECINCT 11,U.S. House,2,Jared Huffman,Democratic,247,21,226
+Del Norte,PRECINCT 11,U.S. House,2,Robin Littau,Republican,348,35,313
+Del Norte,PRECINCT 12,U.S. House,2,Jared Huffman,Democratic,197,17,180
+Del Norte,PRECINCT 12,U.S. House,2,Robin Littau,Republican,145,24,121
+Del Norte,PRECINCT 13,U.S. House,2,Jared Huffman,Democratic,127,12,115
+Del Norte,PRECINCT 13,U.S. House,2,Robin Littau,Republican,151,21,130
+Del Norte,PRECINCT 14,U.S. House,2,Jared Huffman,Democratic,406,37,369
+Del Norte,PRECINCT 14,U.S. House,2,Robin Littau,Republican,681,72,609
+Del Norte,PRECINCT 15,U.S. House,2,Jared Huffman,Democratic,267,31,236
+Del Norte,PRECINCT 15,U.S. House,2,Robin Littau,Republican,447,55,392
+Del Norte,PRECINCT 16,U.S. House,2,Jared Huffman,Democratic,261,46,215
+Del Norte,PRECINCT 16,U.S. House,2,Robin Littau,Republican,344,50,294
+Del Norte,PRECINCT 17,U.S. House,2,Jared Huffman,Democratic,298,28,270
+Del Norte,PRECINCT 17,U.S. House,2,Robin Littau,Republican,373,66,307
+Del Norte,PRECINCT 18,U.S. House,2,Jared Huffman,Democratic,163,47,116
+Del Norte,PRECINCT 18,U.S. House,2,Robin Littau,Republican,134,37,97
+Del Norte,PRECINCT 19,U.S. House,2,Jared Huffman,Democratic,0,0,0
+Del Norte,PRECINCT 19,U.S. House,2,Robin Littau,Republican,2,0,2
+Del Norte,PRECINCT 01,State Senate,2,Damon Connolly,Democratic,256,16,240
+Del Norte,PRECINCT 01,State Senate,2,Tief Gibbs,Republican,188,24,164
+Del Norte,PRECINCT 02,State Senate,2,Damon Connolly,Democratic,206,25,181
+Del Norte,PRECINCT 02,State Senate,2,Tief Gibbs,Republican,183,15,168
+Del Norte,PRECINCT 03,State Senate,2,Damon Connolly,Democratic,182,23,159
+Del Norte,PRECINCT 03,State Senate,2,Tief Gibbs,Republican,164,18,146
+Del Norte,PRECINCT 04,State Senate,2,Damon Connolly,Democratic,158,14,144
+Del Norte,PRECINCT 04,State Senate,2,Tief Gibbs,Republican,101,10,91
+Del Norte,PRECINCT 05,State Senate,2,Damon Connolly,Democratic,153,12,141
+Del Norte,PRECINCT 05,State Senate,2,Tief Gibbs,Republican,110,11,99
+Del Norte,PRECINCT 06,State Senate,2,Damon Connolly,Democratic,154,11,143
+Del Norte,PRECINCT 06,State Senate,2,Tief Gibbs,Republican,118,15,103
+Del Norte,PRECINCT 07,State Senate,2,Damon Connolly,Democratic,293,19,274
+Del Norte,PRECINCT 07,State Senate,2,Tief Gibbs,Republican,289,33,256
+Del Norte,PRECINCT 08,State Senate,2,Damon Connolly,Democratic,163,23,140
+Del Norte,PRECINCT 08,State Senate,2,Tief Gibbs,Republican,164,21,143
+Del Norte,PRECINCT 09,State Senate,2,Damon Connolly,Democratic,109,16,93
+Del Norte,PRECINCT 09,State Senate,2,Tief Gibbs,Republican,240,44,196
+Del Norte,PRECINCT 10,State Senate,2,Damon Connolly,Democratic,279,19,260
+Del Norte,PRECINCT 10,State Senate,2,Tief Gibbs,Republican,273,37,236
+Del Norte,PRECINCT 11,State Senate,2,Damon Connolly,Democratic,233,18,215
+Del Norte,PRECINCT 11,State Senate,2,Tief Gibbs,Republican,361,37,324
+Del Norte,PRECINCT 12,State Senate,2,Damon Connolly,Democratic,191,16,175
+Del Norte,PRECINCT 12,State Senate,2,Tief Gibbs,Republican,150,26,124
+Del Norte,PRECINCT 13,State Senate,2,Damon Connolly,Democratic,121,12,109
+Del Norte,PRECINCT 13,State Senate,2,Tief Gibbs,Republican,157,21,136
+Del Norte,PRECINCT 14,State Senate,2,Damon Connolly,Democratic,388,34,354
+Del Norte,PRECINCT 14,State Senate,2,Tief Gibbs,Republican,697,73,624
+Del Norte,PRECINCT 15,State Senate,2,Damon Connolly,Democratic,247,32,215
+Del Norte,PRECINCT 15,State Senate,2,Tief Gibbs,Republican,462,54,408
+Del Norte,PRECINCT 16,State Senate,2,Damon Connolly,Democratic,260,47,213
+Del Norte,PRECINCT 16,State Senate,2,Tief Gibbs,Republican,335,49,286
+Del Norte,PRECINCT 17,State Senate,2,Damon Connolly,Democratic,288,25,263
+Del Norte,PRECINCT 17,State Senate,2,Tief Gibbs,Republican,381,69,312
+Del Norte,PRECINCT 18,State Senate,2,Damon Connolly,Democratic,162,48,114
+Del Norte,PRECINCT 18,State Senate,2,Tief Gibbs,Republican,135,36,99
+Del Norte,PRECINCT 19,State Senate,2,Damon Connolly,Democratic,0,0,0
+Del Norte,PRECINCT 19,State Senate,2,Tief Gibbs,Republican,2,0,2
+Del Norte,PRECINCT 01,State Assembly,2,Michael Greer,Republican,190,24,166
+Del Norte,PRECINCT 01,State Assembly,2,Chris Rogers,Democratic,254,16,238
+Del Norte,PRECINCT 02,State Assembly,2,Michael Greer,Republican,183,17,166
+Del Norte,PRECINCT 02,State Assembly,2,Chris Rogers,Democratic,203,23,180
+Del Norte,PRECINCT 03,State Assembly,2,Michael Greer,Republican,158,16,142
+Del Norte,PRECINCT 03,State Assembly,2,Chris Rogers,Democratic,176,24,152
+Del Norte,PRECINCT 04,State Assembly,2,Michael Greer,Republican,100,11,89
+Del Norte,PRECINCT 04,State Assembly,2,Chris Rogers,Democratic,153,13,140
+Del Norte,PRECINCT 05,State Assembly,2,Michael Greer,Republican,111,11,100
+Del Norte,PRECINCT 05,State Assembly,2,Chris Rogers,Democratic,148,9,139
+Del Norte,PRECINCT 06,State Assembly,2,Michael Greer,Republican,117,16,101
+Del Norte,PRECINCT 06,State Assembly,2,Chris Rogers,Democratic,151,10,141
+Del Norte,PRECINCT 07,State Assembly,2,Michael Greer,Republican,285,32,253
+Del Norte,PRECINCT 07,State Assembly,2,Chris Rogers,Democratic,291,20,271
+Del Norte,PRECINCT 08,State Assembly,2,Michael Greer,Republican,164,19,145
+Del Norte,PRECINCT 08,State Assembly,2,Chris Rogers,Democratic,163,23,140
+Del Norte,PRECINCT 09,State Assembly,2,Michael Greer,Republican,238,41,197
+Del Norte,PRECINCT 09,State Assembly,2,Chris Rogers,Democratic,106,18,88
+Del Norte,PRECINCT 10,State Assembly,2,Michael Greer,Republican,274,35,239
+Del Norte,PRECINCT 10,State Assembly,2,Chris Rogers,Democratic,274,21,253
+Del Norte,PRECINCT 11,State Assembly,2,Michael Greer,Republican,362,36,326
+Del Norte,PRECINCT 11,State Assembly,2,Chris Rogers,Democratic,228,17,211
+Del Norte,PRECINCT 12,State Assembly,2,Michael Greer,Republican,152,26,126
+Del Norte,PRECINCT 12,State Assembly,2,Chris Rogers,Democratic,186,16,170
+Del Norte,PRECINCT 13,State Assembly,2,Michael Greer,Republican,151,21,130
+Del Norte,PRECINCT 13,State Assembly,2,Chris Rogers,Democratic,123,12,111
+Del Norte,PRECINCT 14,State Assembly,2,Michael Greer,Republican,685,73,612
+Del Norte,PRECINCT 14,State Assembly,2,Chris Rogers,Democratic,394,33,361
+Del Norte,PRECINCT 15,State Assembly,2,Michael Greer,Republican,463,57,406
+Del Norte,PRECINCT 15,State Assembly,2,Chris Rogers,Democratic,248,30,218
+Del Norte,PRECINCT 16,State Assembly,2,Michael Greer,Republican,343,55,288
+Del Norte,PRECINCT 16,State Assembly,2,Chris Rogers,Democratic,249,40,209
+Del Norte,PRECINCT 17,State Assembly,2,Michael Greer,Republican,390,68,322
+Del Norte,PRECINCT 17,State Assembly,2,Chris Rogers,Democratic,277,24,253
+Del Norte,PRECINCT 18,State Assembly,2,Michael Greer,Republican,135,39,96
+Del Norte,PRECINCT 18,State Assembly,2,Chris Rogers,Democratic,157,45,112
+Del Norte,PRECINCT 19,State Assembly,2,Michael Greer,Republican,2,0,2
+Del Norte,PRECINCT 19,State Assembly,2,Chris Rogers,Democratic,0,0,0
+Del Norte,PRECINCT 01,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,180,22,158
+Del Norte,PRECINCT 01,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,192,12,180
+Del Norte,PRECINCT 02,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,158,14,144
+Del Norte,PRECINCT 02,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,171,22,149
+Del Norte,PRECINCT 03,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,163,17,146
+Del Norte,PRECINCT 03,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,142,18,124
+Del Norte,PRECINCT 04,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,122,10,112
+Del Norte,PRECINCT 04,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,100,8,92
+Del Norte,PRECINCT 05,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,103,13,90
+Del Norte,PRECINCT 05,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,119,10,109
+Del Norte,PRECINCT 06,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,141,12,129
+Del Norte,PRECINCT 06,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,103,11,92
+Del Norte,PRECINCT 07,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,260,25,235
+Del Norte,PRECINCT 07,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,245,23,222
+Del Norte,PRECINCT 08,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,138,21,117
+Del Norte,PRECINCT 08,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,126,15,111
+Del Norte,PRECINCT 09,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,167,25,142
+Del Norte,PRECINCT 09,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,107,21,86
+Del Norte,PRECINCT 10,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,232,26,206
+Del Norte,PRECINCT 10,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,231,18,213
+Del Norte,PRECINCT 11,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,278,30,248
+Del Norte,PRECINCT 11,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,224,21,203
+Del Norte,PRECINCT 12,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,140,24,116
+Del Norte,PRECINCT 12,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,133,9,124
+Del Norte,PRECINCT 13,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,131,23,108
+Del Norte,PRECINCT 13,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,110,9,101
+Del Norte,PRECINCT 14,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,578,52,526
+Del Norte,PRECINCT 14,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,340,37,303
+Del Norte,PRECINCT 15,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,375,43,332
+Del Norte,PRECINCT 15,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,200,31,169
+Del Norte,PRECINCT 16,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,305,53,252
+Del Norte,PRECINCT 16,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,214,36,178
+Del Norte,PRECINCT 17,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,343,52,291
+Del Norte,PRECINCT 17,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,216,30,186
+Del Norte,PRECINCT 18,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,132,37,95
+Del Norte,PRECINCT 18,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,108,32,76
+Del Norte,PRECINCT 19,Superintendent of Public Instruction,,Sonja Shaw,Non-Partisan,2,0,2
+Del Norte,PRECINCT 19,Superintendent of Public Instruction,,Richard Barrera,Non-Partisan,0,0,0
