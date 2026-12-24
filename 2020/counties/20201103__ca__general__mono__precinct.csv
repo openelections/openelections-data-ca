@@ -1,30 +1,30 @@
 county,precinct,office,district,party,candidate,votes,election_day,mail
-Mono,01 Antelope,,,,Registered,627,,
-Mono,03 Bridgeport,,,,Registered,446,,
-Mono,04 Tri-Valle,,,,Registered,731,,
-Mono,05 June Lake,,,,Registered,425,,
-Mono,06 Lee Vinig,,,,Registered,310,,
-Mono,07 Long Valley,,,,Registered,909,,
-Mono,08 Mammoth Meadow,,,,Registered,543,,
-Mono,09 Mammoth Minaret,,,,Registered,1059,,
-Mono,10 Mammoth Pinecrest,,,,Registered,754,,
-Mono,11 Swall Meadows,,,,Registered,302,,
-Mono,12 Mammoth View,,,,Registered,1080,,
-Mono,13 Old Mammoth,,,,Registered,654,,
-Mono,MONO CA,,,,Registered,7840,,
-Mono,01 Antelope,,,,Ballots Cast,542,136,406
-Mono,03 Bridgeport,,,,Ballots Cast,388,94,294
-Mono,04 Tri-Valle,,,,Ballots Cast,649,106,543
-Mono,05 June Lake,,,,Ballots Cast,392,83,309
-Mono,06 Lee Vinig,,,,Ballots Cast,270,2,268
-Mono,07 Long Valley,,,,Ballots Cast,816,170,646
-Mono,08 Mammoth Meadow,,,,Ballots Cast,473,81,392
-Mono,09 Mammoth Minaret,,,,Ballots Cast,927,117,810
-Mono,10 Mammoth Pinecrest,,,,Ballots Cast,644,84,560
-Mono,11 Swall Meadows,,,,Ballots Cast,279,3,276
-Mono,12 Mammoth View,,,,Ballots Cast,889,179,710
-Mono,13 Old Mammoth,,,,Ballots Cast,559,88,471
-Mono,MONO CA,,,,Ballots Cast,6828,1143,5685
+Mono,01 Antelope,Registered Voters,,,,627,,
+Mono,03 Bridgeport,Registered Voters,,,,446,,
+Mono,04 Tri-Valle,Registered Voters,,,,731,,
+Mono,05 June Lake,Registered Voters,,,,425,,
+Mono,06 Lee Vinig,Registered Voters,,,,310,,
+Mono,07 Long Valley,Registered Voters,,,,909,,
+Mono,08 Mammoth Meadow,Registered Voters,,,,543,,
+Mono,09 Mammoth Minaret,Registered Voters,,,,1059,,
+Mono,10 Mammoth Pinecrest,Registered Voters,,,,754,,
+Mono,11 Swall Meadows,Registered Voters,,,,302,,
+Mono,12 Mammoth View,Registered Voters,,,,1080,,
+Mono,13 Old Mammoth,Registered Voters,,,,654,,
+Mono,MONO CA,Registered Voters,,,,7840,,
+Mono,01 Antelope,Ballots Cast,,,,542,136,406
+Mono,03 Bridgeport,Ballots Cast,,,,388,94,294
+Mono,04 Tri-Valle,Ballots Cast,,,,649,106,543
+Mono,05 June Lake,Ballots Cast,,,,392,83,309
+Mono,06 Lee Vinig,Ballots Cast,,,,270,2,268
+Mono,07 Long Valley,Ballots Cast,,,,816,170,646
+Mono,08 Mammoth Meadow,Ballots Cast,,,,473,81,392
+Mono,09 Mammoth Minaret,Ballots Cast,,,,927,117,810
+Mono,10 Mammoth Pinecrest,Ballots Cast,,,,644,84,560
+Mono,11 Swall Meadows,Ballots Cast,,,,279,3,276
+Mono,12 Mammoth View,Ballots Cast,,,,889,179,710
+Mono,13 Old Mammoth,Ballots Cast,,,,559,88,471
+Mono,MONO CA,Ballots Cast,,,,6828,1143,5685
 Mono,01 Antelope,President,,DEM,Joe Biden,210,36,174
 Mono,03 Bridgeport,President,,DEM,Joe Biden,149,25,124
 Mono,04 Tri-Valle,President,,DEM,Joe Biden,234,24,210
